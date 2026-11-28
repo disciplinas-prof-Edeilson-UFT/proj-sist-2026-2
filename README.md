@@ -163,46 +163,61 @@ Cada projeto contém uma descrição da solução, suas principais funcionalidad
 
 ---
 
-### 7.1. 🚀 Grupo 1 — ÖRTÖÖ Assistência Veicular
+### 7.1. ♻️ Grupo 1 — Mech: Assistência veicular
 
-<div align="center">
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="assets/grupo-1/Logo-Mech-old.jpeg" alt="Mech: Assistência veicular" width="640">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>Mech: Assistência veicular</strong><br>
+    </td>
+  </tr>
+</table>
 
-<img src="assets/grupo-1/Ortoo_Logo.jpeg" alt="ÖRTÖÖ Assistência Veicular" width="480">
+<p align="center">
+  <a href="https://github.com/viniciussdudu/Ortoo-Assistencia-veicular"><strong>Explorar o repositório</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/viniciussdudu/Ortoo-Assistencia-veicular/blob/main/Docs/Como_Executar.md">Executar o projeto</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/viniciussdudu/Ortoo-Assistencia-veicular/blob/main/Docs/Guia_Tecnico.md">Documentação técnica</a>
+</p>
 
-**ÖRTÖÖ Assistência Veicular**
+#### 🛞 Sobre o projeto
 
-</div>
+Mech: Assistência veicular é uma plataforma de assistência veicular sob demanda que conecta, por meio da geolocalização, pessoas que enfrentam imprevistos durante seus trajetos a prestadores de serviços próximos.
 
-#### 📝 Sobre o projeto
 
-O **ÖRTÖÖ** é uma plataforma de assistência veicular sob demanda que conecta, por meio da geolocalização, pessoas que enfrentam imprevistos durante seus trajetos a prestadores de serviços próximos.
 
 #### 🧭 Da solicitação ao atendimento
 
 | Etapa | O que o sistema oferece |
-|---|---|
-| **01 · Criar uma conta** | Cadastro, autenticação via JWT e gerenciamento de perfis (Motorista/Cliente e Mecânico/Prestador), com validação de documentos (CPF/CNPJ). |
-| **02 · Oferta de serviços** | Gerenciamento de serviços e categorias prestadas (guincho, mecânica, troca de pneu etc.), com definição de valores e raio de atendimento em km. |
+| :--- | :--- |
+| **01 · Criar uma conta** | Cadastro, autenticação via JWT e gerenciamento de perfis (Motorista/Cliente e Mecânico/Prestador) com validação de documentos (CPF/CNPJ). |
+| **02 · Oferta de serviços** | Gerenciamento de serviços e categorias prestadas (guincho, mecânica, troca de pneu, etc.), com definição de valores e raio de atendimento em km. |
 | **03 · Localização e chamada** | Monitoramento via GPS em tempo real, busca de prestadores por categoria no mapa e criação de solicitações de socorro com coordenadas de origem. |
-| **04 · Pagamento e aceite** | Checkout integrado com suporte a PIX, cartão (Stripe) e dinheiro; liberação de aceite de chamados e canal de chat direto entre cliente e mecânico. |
-| **05 · Acompanhamento em tempo real** | Linha do tempo do status do atendimento (*Pendente*, *Aceito*, *A caminho*, *Em atendimento*, *Concluído*), com rastreamento do mecânico no mapa até a finalização. |
+| **04 · Pagamento e aceite** | Checkout integrado com suporte a PIX, Cartão (Stripe) e Dinheiro; liberação de aceite de chamados e canal de chat direto entre cliente e mecânico. |
+| **05 · Acompanhamento em tempo real** | Linha do tempo do status do atendimento (*Pendente*, *Aceito*, *A caminho*, *Em atendimento*, *Concluído*) com rastreamento do mecânico no mapa até a finalização. |
 
 **Gestão da plataforma:** painel e APIs para controle de solicitações, conciliação de transações e atualização de disponibilidades dos prestadores em tempo real.
 
 #### 🛠️ Tecnologias
 
 | Camada | Tecnologias utilizadas |
-|---|---|
+| :--- | :--- |
 | **Interface (Mobile)** | `React Native` · `Expo` · `Expo Router` · `TypeScript` · `React Native Maps` |
 | **API Backend** | `Node.js` · `Express` · `JWT` · `REST API` |
 | **Banco de dados** | `MySQL` |
-| **Pagamentos** | `Stripe API` (cartões) · `PIX / Dinheiro` |
+| **Pagamentos** | `Stripe API` (Cartões) · `PIX / Dinheiro` |
 | **Serviços e Geolocalização** | `Expo Location` · `Fetch API` |
 
-#### 👥 Integrantes
+#### 👥 Nossa equipe
 
 | Integrante | GitHub |
-|---|---|
+| :--- | :--- |
 | **Vinicius Silveira** | [@viniciussdudu](https://github.com/viniciussdudu) |
 | **Klaus Henrique** | [@Klaus1215](https://github.com/Klaus1215) |
 | **Daniel Vinicius** | [@DrEggman00](https://github.com/DrEggman00) |
@@ -210,18 +225,34 @@ O **ÖRTÖÖ** é uma plataforma de assistência veicular sob demanda que conect
 | **Thiago Soares** | [@Soares314](https://github.com/Soares314) |
 | **Samara Coelho** | [@SamaraCdS-UFT](https://github.com/SamaraCdS-UFT) |
 
-#### 📦 Repositório e documentação
+#### 📚 Conheça o sistema
 
-| Recurso | Link |
-|---|---|
+| Recurso | Onde acessar |
+| :--- | :--- |
 | **Código-fonte** | [Repositório oficial](https://github.com/viniciussdudu/Ortoo-Assistencia-veicular) |
-| **Executar o projeto** | [Acessar repositório](https://github.com/viniciussdudu/Ortoo-Assistencia-veicular) |
-| **Documentação técnica** | [Acessar repositório](https://github.com/viniciussdudu/Ortoo-Assistencia-veicular) |
+| **Vídeo do pitch Desafio Supernova** | [pitch](https://www.youtube.com/watch?v=LCB_4JCf6Do) |
 | **Landing page** | Link a disponibilizar |
+| **Configuração e execução local** | [Guia de instalação](https://github.com/viniciussdudu/Ortoo-Assistencia-veicular/blob/main/Docs/Como_Executar.md) |
+| **Apresentação comercial** | Link a disponibilizar |
+| **Apresentação Técnica** | Link a disponibilizar |
+| **APK do projeto** | [Mech: Assistência veicular](https://github.com/viniciussdudu/Ortoo-Assistencia-veicular/releases/tag/V1.0.0) |
+
+<details>
+  <summary><strong>🎬 Apresentação e demonstração</strong></summary>
+
+Vídeo demonstrativo e apresentação do projeto: **a disponibilizar**.
+
+</details>
 
 #### 📸 Registro da equipe
 
-*Adicione aqui a fotografia da equipe ÖRTÖÖ.*
+> **Espaço reservado para a foto do grupo.**
+>
+> O registro da equipe ÖRTÖÖ será adicionado aqui.
+
+<!-- Ao adicionar a foto em assets/grupo-1/, substitua o aviso acima pela imagem:
+![ÖRTÖÖ](assets/grupo-1/equipe.jpg)
+-->
 
 ---
 
