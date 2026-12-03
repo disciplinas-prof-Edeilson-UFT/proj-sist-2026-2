@@ -324,7 +324,7 @@ A plataforma atende pessoas em obras ou reformas, profissionais e empresas da co
 ### 7.3. ♻️ Grupo 3 — ReviraApp
 
 <div align="center">
-  <img src="assets/grupo-3/quatiMagnifico.png" alt="ReviraApp" width="480">
+  <img src="assets/grupo-3/quatiMagnifico.png" alt="ReviraApp" width="240">
 
   **ReviraApp**
 
