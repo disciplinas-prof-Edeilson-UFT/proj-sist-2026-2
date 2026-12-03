@@ -27,7 +27,7 @@
 | 7️⃣ | [Projetos Desenvolvidos](#secao-7) |
 | ↳ | [Grupo 1 — Mech: Assistência veicular](#grupo-1) |
 | ↳ | [Grupo 2 — Obra Circular](#grupo-2) |
-| ↳ | [Grupo 3 — Projeto a definir](#grupo-3) |
+| ↳ | [Grupo 3 — ReviraApp](#grupo-3) |
 | ↳ | [Grupo 4 — SaveYourTime](#grupo-4) |
 | ↳ | [Grupo 5 — The Instrumentalist](#grupo-5) |
 | ↳ | [Grupo 6 — Projeto a definir](#grupo-6) |
@@ -321,44 +321,87 @@ A plataforma atende pessoas em obras ou reformas, profissionais e empresas da co
 ---
 
 <a name="grupo-3"></a>
-### 7.3. 🚀 Grupo 3 — Projeto a definir
+### 7.3. ♻️ Grupo 3 — ReviraApp
+
+<div align="center">
+  <img src="assets/grupo-3/quatiMagnifico.png" alt="ReviraApp" width="480">
+
+  **ReviraApp**
+
+  *O lixo só é lixo quando não tem destino.*
+</div>
+
+<p align="center">
+  <a href="https://github.com/antoniotrauthmann/revira_app_ps"><strong>Explorar o repositório</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/antoniotrauthmann/revira_app_ps#como-rodar-o-projeto">Executar o projeto</a>
+</p>
 
 #### 📝 Sobre o projeto
 
-Apresente o sistema, seu propósito, o problema que busca resolver e o público-alvo.
+O **ReviraApp** é um conjunto de soluções voltado à gestão de resíduos recicláveis nas cidades brasileiras. A proposta integra um aplicativo de celular a pontos de coleta inteligentes: máquinas que identificam o material depositado, compactam os resíduos e creditam pontos diretamente na conta do usuário. Os pontos acumulados podem ser trocados por cupons de desconto ou convertidos em dinheiro.
 
-#### 🎯 Objetivos e funcionalidades
+O aplicativo também reúne um mapa interativo dos pontos de coleta e um marketplace para a negociação de materiais recicláveis entre usuários. A plataforma trabalha com quatro materiais: garrafas PET, latas de alumínio, vidro e papel.
 
-- Funcionalidade principal do sistema.
-- Funcionalidade secundária.
-- Recursos adicionais oferecidos aos usuários.
+> **Nosso propósito:** dar destino ao que hoje é descartado, transformando resíduos recicláveis em benefícios para a população e em matéria-prima para a indústria.
 
-#### 🛠️ Tecnologias utilizadas
+#### 🧭 Do descarte à recompensa
 
-`Tecnologia 1` · `Tecnologia 2` · `Tecnologia 3`
+| Etapa | O que o sistema oferece |
+|---|---|
+| **01 · Criar uma conta** | Cadastro, autenticação e gerenciamento de perfil e endereços, com recuperação de senha por código enviado por e-mail. |
+| **02 · Encontrar um ponto de coleta** | Mapa interativo com os pontos de coleta da cidade atual ou de outras cidades, com filtro por material, disponível no celular e no navegador. |
+| **03 · Depositar o material** | Nos pontos de coleta, as máquinas identificam o material reciclável, compactam os resíduos e creditam os pontos na conta do usuário. |
+| **04 · Acompanhar e resgatar** | Monitoramento de pontos, cupons e valores recebidos, com troca dos pontos por cupons de desconto ou dinheiro. |
+| **05 · Negociar materiais** | Marketplace para anunciar, comprar e vender lotes de recicláveis, com chat entre usuários, favoritos e avaliação de vendedores. |
+
+#### 🎯 Público-alvo
+
+O ReviraApp atende pessoas de todas as idades, com foco em jovens e adultos de 18 a 59 anos que valorizam práticas sustentáveis e desejam reduzir o volume de resíduos descartados que poderiam retornar à cadeia produtiva. A iniciativa busca estimular uma sociedade mais comprometida com o meio ambiente.
+
+#### 💡 Proposta de valor
+
+| Público | Benefícios |
+|---|---|
+| **Cidadãos e consumidores** | Transformação dos recicláveis do dia a dia em benefícios financeiros diretos, como saldo em dinheiro ou cupons de desconto, com praticidade para localizar pontos de coleta no mapa ou negociar lotes acumulados pelo aplicativo. |
+| **Pequenos comércios e empresas** | Redução de custos com o descarte de resíduos, como papelão, plástico e metais, e monetização de estoques parados por meio da venda direta no marketplace, além da possibilidade de atrair novos clientes oferecendo cupons de desconto na plataforma. |
+| **Catadores, cooperativas e indústrias recicladoras** | Acesso constante, previsível e rastreável a matéria-prima já triada, tanto pela negociação direta no aplicativo quanto pela coleta consolidada e compactada nas máquinas, reduzindo a ociosidade operacional e ampliando a margem de lucro. |
+
+**Possíveis parceiros:** cooperativas de reciclagem e associações de catadores; indústrias recicladoras e sucateiros; supermercados, shoppings e redes varejistas; prefeituras e secretarias municipais de meio ambiente; ONGs ambientais e instituições de ensino, como a UFT.
+
+#### 🛠️ Tecnologias
+
+| Camada | Tecnologias utilizadas |
+|---|---|
+| **Interface (Mobile / Web)** | `React Native` · `Expo SDK 57` · `Expo Router` · `TypeScript` · `React Native Maps` · `Leaflet` |
+| **API Backend** | `Node.js` · `Express` · `REST API` · `bcrypt` · `Nodemailer` |
+| **Banco de dados** | `MySQL` · `XAMPP` |
+| **Serviços e Geolocalização** | `Expo Location` · `Expo Notifications` · `Expo Image Picker` · `OpenStreetMap` |
 
 #### 👥 Integrantes
 
 | Integrante | GitHub |
 |---|---|
-| Nome do integrante 1 | [@usuario](#) |
-| Nome do integrante 2 | [@usuario](#) |
-| Nome do integrante 3 | [@usuario](#) |
-| Nome do integrante 4 | [@usuario](#) |
+| **Gabriel Henrique** | [@GabrielColdebella](https://github.com/GabrielColdebella) |
+| **Hiago Freitas** | [@HiagoFreitas0](https://github.com/HiagoFreitas0) |
+| **Samuel Felipe** | [@felipe-sena39](https://github.com/felipe-sena39) |
+| **Antônio Andrade** | [@antoniotrauthmann](https://github.com/antoniotrauthmann) |
+| **João Igor** | [@JIgor08](https://github.com/JIgor08) |
 
 #### 📦 Repositório e documentação
 
 | Recurso | Link |
 |---|---|
-| **Repositório oficial** | A disponibilizar |
-| **Landing page / Sistema** | A disponibilizar |
-| **Vídeo demonstrativo** | A disponibilizar |
-| **Apresentação final** | A disponibilizar |
-| **Documentação técnica** | A disponibilizar |
+| **Código-fonte** | [Repositório oficial](https://github.com/antoniotrauthmann/revira_app_ps) |
+| **Configuração e execução local** | [Guia de instalação](https://github.com/antoniotrauthmann/revira_app_ps#como-rodar-o-projeto) |
+| **Documentação técnica** | Link a disponibilizar |
+| **Landing page** | Link a disponibilizar |
+| **Apresentação do pitch** | Material a disponibilizar |
+| **Apresentação técnica** | Material a disponibilizar |
 
 #### 📸 Registro da equipe
 
-*Adicione aqui a fotografia da equipe.*
+*Adicione aqui a fotografia da equipe ReviraApp.*
 
 ---
 
