@@ -3,6 +3,7 @@
 # 🚀 Projeto de Sistemas — 2026/2
 
 ### Universidade Federal do Tocantins (UFT) · Câmpus de Palmas
+
 ### Bacharelado em Ciência da Computação
 
 ![Curso](https://img.shields.io/badge/Curso-Ci%C3%AAncia_da_Computa%C3%A7%C3%A3o-1B3A5B?style=for-the-badge)
@@ -17,27 +18,27 @@
 
 | # | Seção |
 |---|---|
-| 1️⃣ | [Sobre a Disciplina](#1--sobre-a-disciplina) |
-| 2️⃣ | [Professor Responsável](#2--professor-responsável) |
-| 3️⃣ | [Notícias e Reconhecimentos](#3--notícias-e-reconhecimentos) |
-| 4️⃣ | [Participação em Competições e Eventos](#4--participação-em-competições-e-eventos) |
-| 5️⃣ | [Mentorias e Apresentação de Pitch](#5--mentorias-e-apresentação-de-pitch) |
-| 6️⃣ | [Projeto de Sistemas](#6--projeto-de-sistemas) |
-| 7️⃣ | [Projetos Desenvolvidos](#7--projetos-desenvolvidos) |
-| ↳ | [Grupo 1 — ÖRTÖÖ Assistência Veicular](#71--grupo-1-örtöö-assistência-veicular) |
-| ↳ | [Grupo 2 — Obra Circular](#72--grupo-2-obra-circular) |
-| ↳ | [Grupo 3 — Projeto a definir](#73--grupo-3-projeto-a-definir) |
-| ↳ | [Grupo 4 — SaveYourTime](#74--grupo-4-saveyourtime) |
-| ↳ | [Grupo 5 — Projeto a definir](#75--grupo-5-projeto-a-definir) |
-| ↳ | [Grupo 6 — Projeto a definir](#76--grupo-6-projeto-a-definir) |
-| ↳ | [Grupo 7 — Projeto a definir](#76--grupo-6-projeto-a-definir) |
-| 8️⃣ | [Parceiros e Apoio Institucional](#8--parceiros-e-apoio-institucional) |
-| 9️⃣ | [Registros e Fotografias](#9--registros-e-fotografias) |
-| 🔟 | [Relatos dos Alunos](#10--relatos-dos-alunos) |
-| 1️⃣1️⃣ | [Documentos Importantes](#11--documentos-importantes) |
+| 1️⃣ | [Sobre a Disciplina](#secao-1) |
+| 2️⃣ | [Professor Responsável](#secao-2) |
+| 3️⃣ | [Notícias e Reconhecimentos](#secao-3) |
+| 4️⃣ | [Participação em Competições e Eventos](#secao-4) |
+| 5️⃣ | [Mentorias e Apresentação de Pitch](#secao-5) |
+| 6️⃣ | [Projeto de Sistemas](#secao-6) |
+| 7️⃣ | [Projetos Desenvolvidos](#secao-7) |
+| ↳ | [Grupo 1 — Mech: Assistência veicular](#grupo-1) |
+| ↳ | [Grupo 2 — Obra Circular](#grupo-2) |
+| ↳ | [Grupo 3 — Projeto a definir](#grupo-3) |
+| ↳ | [Grupo 4 — SaveYourTime](#grupo-4) |
+| ↳ | [Grupo 5 — The Instrumentalist](#grupo-5) |
+| ↳ | [Grupo 6 — Projeto a definir](#grupo-6) |
+| 8️⃣ | [Parceiros e Apoio Institucional](#secao-8) |
+| 9️⃣ | [Registros e Fotografias](#secao-9) |
+| 🔟 | [Relatos dos Alunos](#secao-10) |
+| 1️⃣1️⃣ | [Documentos Importantes](#secao-11) |
 
 ---
 
+<a name="secao-1"></a>
 ## 1. 📘 Sobre a Disciplina
 
 A disciplina **Projeto de Sistemas** integra a formação dos estudantes do curso de Bacharelado em Ciência da Computação da Universidade Federal do Tocantins (UFT), Câmpus de Palmas.
@@ -61,6 +62,7 @@ A disciplina também incentiva competências relacionadas à comunicação, ao t
 
 ---
 
+<a name="secao-2"></a>
 ## 2. 👤 Professor Responsável
 
 ### Edeilson Milhomem da Silva
@@ -77,6 +79,7 @@ Coordena o Laboratório EPIC de Aprendizagem Colaborativa, espaço dedicado à i
 
 ---
 
+<a name="secao-3"></a>
 ## 3. 📰 Notícias e Reconhecimentos
 
 Espaço destinado à divulgação de notícias, publicações institucionais, eventos acadêmicos, reconhecimentos e outras iniciativas relacionadas à disciplina e aos projetos desenvolvidos.
@@ -99,6 +102,7 @@ Espaço destinado à divulgação de notícias, publicações institucionais, ev
 
 ---
 
+<a name="secao-4"></a>
 ## 4. 🏆 Participação em Competições e Eventos
 
 Esta seção reúne informações sobre a participação dos projetos em competições, feiras, eventos acadêmicos, demonstrações públicas e iniciativas de inovação e empreendedorismo.
@@ -123,6 +127,7 @@ Esta seção reúne informações sobre a participação dos projetos em competi
 
 ---
 
+<a name="secao-5"></a>
 ## 5. 🎤 Mentorias e Apresentação de Pitch
 
 Ao longo da disciplina, esta seção documentará atividades de mentoria, apresentações de propostas, sessões de feedback e treinamentos destinados ao aprimoramento dos projetos.
@@ -135,6 +140,7 @@ Essas atividades contribuem para o desenvolvimento da capacidade de comunicaçã
 
 ---
 
+<a name="secao-6"></a>
 ## 6. 💡 Projeto de Sistemas
 
 A disciplina propõe o desenvolvimento de projetos que integrem conhecimentos técnicos, planejamento e compreensão das necessidades dos usuários.
@@ -155,28 +161,23 @@ Os projetos também poderão ser apresentados por meio de demonstrações, víde
 
 ---
 
+<a name="secao-7"></a>
 ## 7. 🛠 Projetos Desenvolvidos
 
-Esta seção apresenta os projetos desenvolvidos pelos grupos durante a disciplina **Projeto de Sistemas — 2026/1**.
+Esta seção apresenta os projetos desenvolvidos pelos grupos durante a disciplina **Projeto de Sistemas — 2026/2**.
 
 Cada projeto contém uma descrição da solução, suas principais funcionalidades, as tecnologias utilizadas, os integrantes da equipe e os links para o repositório, a demonstração e a documentação produzida.
 
 ---
 
+<a name="grupo-1"></a>
 ### 7.1. ♻️ Grupo 1 — Mech: Assistência veicular
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="assets/grupo-1/Logo-Mech-old.jpeg" alt="Mech: Assistência veicular" width="640">
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <strong>Mech: Assistência veicular</strong><br>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="assets/grupo-1/Logo-Mech-old.jpeg" alt="Mech: Assistência veicular" width="640">
+
+  **Mech: Assistência veicular**
+</div>
 
 <p align="center">
   <a href="https://github.com/viniciussdudu/Ortoo-Assistencia-veicular"><strong>Explorar o repositório</strong></a>
@@ -190,12 +191,10 @@ Cada projeto contém uma descrição da solução, suas principais funcionalidad
 
 Mech: Assistência veicular é uma plataforma de assistência veicular sob demanda que conecta, por meio da geolocalização, pessoas que enfrentam imprevistos durante seus trajetos a prestadores de serviços próximos.
 
-
-
 #### 🧭 Da solicitação ao atendimento
 
 | Etapa | O que o sistema oferece |
-| :--- | :--- |
+|---|---|
 | **01 · Criar uma conta** | Cadastro, autenticação via JWT e gerenciamento de perfis (Motorista/Cliente e Mecânico/Prestador) com validação de documentos (CPF/CNPJ). |
 | **02 · Oferta de serviços** | Gerenciamento de serviços e categorias prestadas (guincho, mecânica, troca de pneu, etc.), com definição de valores e raio de atendimento em km. |
 | **03 · Localização e chamada** | Monitoramento via GPS em tempo real, busca de prestadores por categoria no mapa e criação de solicitações de socorro com coordenadas de origem. |
@@ -207,7 +206,7 @@ Mech: Assistência veicular é uma plataforma de assistência veicular sob deman
 #### 🛠️ Tecnologias
 
 | Camada | Tecnologias utilizadas |
-| :--- | :--- |
+|---|---|
 | **Interface (Mobile)** | `React Native` · `Expo` · `Expo Router` · `TypeScript` · `React Native Maps` |
 | **API Backend** | `Node.js` · `Express` · `JWT` · `REST API` |
 | **Banco de dados** | `MySQL` |
@@ -217,7 +216,7 @@ Mech: Assistência veicular é uma plataforma de assistência veicular sob deman
 #### 👥 Nossa equipe
 
 | Integrante | GitHub |
-| :--- | :--- |
+|---|---|
 | **Vinicius Silveira** | [@viniciussdudu](https://github.com/viniciussdudu) |
 | **Klaus Henrique** | [@Klaus1215](https://github.com/Klaus1215) |
 | **Daniel Vinicius** | [@DrEggman00](https://github.com/DrEggman00) |
@@ -228,43 +227,42 @@ Mech: Assistência veicular é uma plataforma de assistência veicular sob deman
 #### 📚 Conheça o sistema
 
 | Recurso | Onde acessar |
-| :--- | :--- |
+|---|---|
 | **Código-fonte** | [Repositório oficial](https://github.com/viniciussdudu/Ortoo-Assistencia-veicular) |
-| **Vídeo do pitch Desafio Supernova** | [pitch](https://www.youtube.com/watch?v=LCB_4JCf6Do) |
+| **Vídeo do pitch Desafio Supernova** | [Assistir ao pitch](https://www.youtube.com/watch?v=LCB_4JCf6Do) |
 | **Landing page** | Link a disponibilizar |
 | **Configuração e execução local** | [Guia de instalação](https://github.com/viniciussdudu/Ortoo-Assistencia-veicular/blob/main/Docs/Como_Executar.md) |
 | **Apresentação comercial** | Link a disponibilizar |
-| **Apresentação Técnica** | Link a disponibilizar |
+| **Apresentação técnica** | Link a disponibilizar |
 | **APK do projeto** | [Mech: Assistência veicular](https://github.com/viniciussdudu/Ortoo-Assistencia-veicular/releases/tag/V1.0.0) |
 
 <details>
   <summary><strong>🎬 Apresentação e demonstração</strong></summary>
 
-Vídeo demonstrativo e apresentação do projeto: **a disponibilizar**.
-
+  Vídeo demonstrativo e apresentação do projeto: **a disponibilizar**.
 </details>
 
 #### 📸 Registro da equipe
 
 > **Espaço reservado para a foto do grupo.**
 >
-> O registro da equipe ÖRTÖÖ será adicionado aqui.
+> O registro da equipe Mech será adicionado aqui.
 
 <!-- Ao adicionar a foto em assets/grupo-1/, substitua o aviso acima pela imagem:
-![ÖRTÖÖ](assets/grupo-1/equipe.jpg)
+![Equipe Mech](assets/grupo-1/equipe.jpg)
 -->
 
 ---
 
+<a name="grupo-2"></a>
 ### 7.2. ♻️ Grupo 2 — Obra Circular
 
 <div align="center">
+  <img src="assets/grupo-2/Obra%20Circular_%20Constru%C3%A7%C3%A3o%20Sustent%C3%A1vel.png" alt="Obra Circular" width="480">
 
-<img src="assets/grupo-2/Obra%20Circular_%20Constru%C3%A7%C3%A3o%20Sustent%C3%A1vel.png" alt="Obra Circular" width="480">
+  **Obra Circular**
 
-**Obra Circular**  
-*Construir também é reaproveitar.*
-
+  *Construir também é reaproveitar.*
 </div>
 
 #### 📝 Sobre o projeto
@@ -322,6 +320,7 @@ A plataforma atende pessoas em obras ou reformas, profissionais e empresas da co
 
 ---
 
+<a name="grupo-3"></a>
 ### 7.3. 🚀 Grupo 3 — Projeto a definir
 
 #### 📝 Sobre o projeto
@@ -363,15 +362,15 @@ Apresente o sistema, seu propósito, o problema que busca resolver e o público-
 
 ---
 
+<a name="grupo-4"></a>
 ### 7.4. ⏳ Grupo 4 — SaveYourTime
 
 <div align="center">
+  <img src="assets/grupo-4/SaveYourTime_Logo.png" alt="SaveYourTime" width="480">
 
-<img src="assets/grupo-4/SaveYourTime_Logo.png" alt="SaveYourTime" width="480">
+  **SaveYourTime**
 
-**SaveYourTime**  
-*Transformando preços em tempo de vida.*
-
+  *Transformando preços em tempo de vida.*
 </div>
 
 #### 📝 Sobre o projeto
@@ -426,47 +425,80 @@ A plataforma atua na prevenção de compras por impulso, no combate ao desperdí
 
 ---
 
-### 7.5. 🚀 Grupo 5 — Projeto a definir
+<a name="grupo-5"></a>
+### 7.5. 🎼 Grupo 5 — The Instrumentalist
+
+<div align="center">
+  <img src="assets/grupo-5/The_Instrumentalist.png" alt="The Instrumentalist" width="240">
+
+  **The Instrumentalist**
+
+  *Aprender música é aprender a dizer o que se sente.*
+</div>
+
+<p align="center">
+  <a href="https://github.com/The-Instrumentalist/The_instrumentalist"><strong>Explorar o repositório</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://the-instrumentalist.github.io/">Conhecer o site</a>
+</p>
 
 #### 📝 Sobre o projeto
 
-Apresente o sistema, seu propósito, o problema que busca resolver e o público-alvo.
+O **The Instrumentalist** é uma plataforma de ensino de música, com site e aplicativo de celular. O aluno assiste às aulas, **pratica tocando no microfone** e recebe na hora um relatório do que acertou, do que errou e do que precisa melhorar.
 
-#### 🎯 Objetivos e funcionalidades
+O progresso vira XP, nível, sequência de dias e conquistas, em um ambiente que reúne comunidade, assistente de dúvidas e área do professor. A plataforma atende iniciantes, músicos intermediários e avançados, além de professores e instituições.
 
-- Funcionalidade principal do sistema.
-- Funcionalidade secundária.
-- Recursos adicionais oferecidos aos usuários.
+> **Nosso propósito:** democratizar o conhecimento musical, tornando a teoria e a prática acessíveis, interativas e divertidas, e valorizando a música como forma de expressão, comunicação e acolhimento.
 
-#### 🛠️ Tecnologias utilizadas
+**Instrumentos:** violão, guitarra, piano, ukulele, violino, bateria, canto e composição.
 
-`Tecnologia 1` · `Tecnologia 2` · `Tecnologia 3`
+#### 🧭 Funcionalidades
+
+| Módulo | O que o sistema oferece |
+|---|---|
+| **01 · Prática com microfone** | Exercícios de notas e acordes (em sequência livre ou seguindo a música, com metrônomo). Ao final, o aluno recebe um relatório com acertos, tempo, avisos e uma dica. O áudio é analisado no próprio aparelho e nunca é enviado. |
+| **02 · Jornada gamificada** | XP por conteúdo concluído e por prática válida, níveis, sequência diária de estudo e conquistas. |
+| **03 · Aulas em vários formatos** | Player com suporte a vídeo e áudio enviados, YouTube, Vimeo e PDF, com trilhas de aulas, músicas e partituras para cada instrumento. |
+| **04 · IA que ajuda a aprender** | Auxilia o professor pré-identificando acordes e notas da aula e ajuda na correção dos exercícios práticos, analisando o desempenho do aluno e sugerindo melhorias. |
+| **05 · Comunidade e assistente** | Troca de experiências, comparação de progresso e assistente de dúvidas. |
+| **06 · Área do professor** | Recursos para planejar aulas e criar atividades. |
+
+#### 🛠️ Tecnologias
+
+| Camada | Tecnologias utilizadas |
+|---|---|
+| **Interface (Web / Mobile)** | `HTML` · `CSS` · `TypeScript` · `Expo SDK 57` · `Expo Router` · `React Native` |
+| **API / Backend** | `Python 3.10+` · `http.server (biblioteca padrão)` |
+| **Banco de dados** | `Supabase` · `PostgreSQL` · `pgvector` · `Row Level Security` |
+| **Pagamentos e IA** | `Mercado Pago (cartão)` · `Pix Banco do Brasil` · `NVIDIA NIM (RAG)` |
 
 #### 👥 Integrantes
 
 | Integrante | GitHub |
 |---|---|
-| Nome do integrante 1 | [@usuario](#) |
-| Nome do integrante 2 | [@usuario](#) |
-| Nome do integrante 3 | [@usuario](#) |
-| Nome do integrante 4 | [@usuario](#) |
+| Anna Beatriz Moura de Oliveira |[@bibimoura](https://github.com/bibimoura)|
+| Cauê Piragé Dias de Oliveira |[@Pirangue](https://github.com/Pirangue)| 
+| João Gabriel Lustosa Novaes Gomes |[@JoaogabX123](https://github.com/JoaogabX123)|
+| Maria Luiza Pinheiro Higashi |[@Higashi-Maria](https://github.com/Higashi-Maria)|
+| Kayran Marcos Silva Galdino |[@KayranSilva](https://github.com/KayranSilva)|
 
 #### 📦 Repositório e documentação
 
 | Recurso | Link |
 |---|---|
-| **Repositório oficial** | A disponibilizar |
-| **Landing page / Sistema** | A disponibilizar |
-| **Vídeo demonstrativo** | A disponibilizar |
-| **Apresentação final** | A disponibilizar |
-| **Documentação técnica** | A disponibilizar |
+| **Código-fonte** | [Repositório oficial](https://github.com/The-Instrumentalist/The_instrumentalist) |
+| **Landing page** | [Acesse aqui](https://the-instrumentalist.github.io/) |
+| **Apresentação técnica** | [Acesse aqui](https://canva.link/pufafwu4dvs306j) |
+| **Apresentação do Pitch** | A disponibilizar |
+| **Vídeo do Pitch** | A disponibilizar |
 
 #### 📸 Registro da equipe
 
-*Adicione aqui a fotografia da equipe.*
+*Adicione aqui a fotografia da equipe The Instrumentalist.*
 
 ---
 
+<a name="grupo-6"></a>
 ### 7.6. 🚀 Grupo 6 — Projeto a definir
 
 #### 📝 Sobre o projeto
@@ -508,6 +540,7 @@ Apresente o sistema, seu propósito, o problema que busca resolver e o público-
 
 ---
 
+<a name="secao-8"></a>
 ## 8. 🤝 Parceiros e Apoio Institucional
 
 Espaço destinado à apresentação de instituições, empresas, profissionais, mentores e demais parceiros que contribuíram para a realização das atividades e o desenvolvimento dos projetos.
@@ -524,6 +557,7 @@ Espaço destinado à apresentação de instituições, empresas, profissionais, 
 
 ---
 
+<a name="secao-9"></a>
 ## 9. ⭐ Registros e Fotografias
 
 Galeria destinada a reunir os registros das atividades realizadas durante a disciplina, incluindo apresentações, reuniões, demonstrações dos sistemas, mentorias, eventos e momentos de integração entre os grupos.
@@ -532,20 +566,22 @@ Adicione as fotografias abaixo, utilizando os caminhos dos arquivos armazenados 
 
 ---
 
+<a name="secao-10"></a>
 ## 10. 💬 Relatos dos Alunos
 
-Espaço destinado aos depoimentos dos estudantes sobre a experiência na disciplina **Projeto de Sistemas — 2026/1**, destacando os aprendizados, os desafios enfrentados, o trabalho em equipe e as contribuições da experiência para a formação acadêmica e profissional.
+Espaço destinado aos depoimentos dos estudantes sobre a experiência na disciplina **Projeto de Sistemas — 2026/2**, destacando os aprendizados, os desafios enfrentados, o trabalho em equipe e as contribuições da experiência para a formação acadêmica e profissional.
 
-> 💬 _"Insira aqui o depoimento do estudante, relatando sua experiência com o desenvolvimento do projeto, os principais desafios e os aprendizados obtidos ao longo da disciplina."_
+> 💬 *"Insira aqui o depoimento do estudante, relatando sua experiência com o desenvolvimento do projeto, os principais desafios e os aprendizados obtidos ao longo do semestre."*
 >
 > — **Nome do estudante** · Grupo correspondente
 
-> 💬 _"Insira aqui outro depoimento sobre a experiência de desenvolver uma solução, trabalhar em equipe e apresentar os resultados do projeto."_
+> 💬 *"Insira aqui outro depoimento sobre a experiência de desenvolver uma solução, trabalhar em equipe e apresentar os resultados do projeto."*
 >
 > — **Nome do estudante** · Grupo correspondente
 
 ---
 
+<a name="secao-11"></a>
 ## 11. 📂 Documentos Importantes
 
 Esta seção reúne os documentos relacionados ao planejamento, à execução, à documentação e à apresentação dos projetos desenvolvidos na disciplina.
@@ -565,7 +601,8 @@ Esta seção reúne os documentos relacionados ao planejamento, à execução, �
 
 ### 🎓 Projeto de Sistemas — 2026/2
 
-**Universidade Federal do Tocantins (UFT) · Câmpus de Palmas**  
+**Universidade Federal do Tocantins (UFT) · Câmpus de Palmas**
+
 Bacharelado em Ciência da Computação
 
 </div>
