@@ -620,6 +620,9 @@ O nome vem de *aluno* + *lumina* (luz): iluminar o caminho, não andar por ele.
 | **Vídeo técnico** | [Assistir ao vídeo técnico](https://youtu.be/ywUazxT9tX8) |
 | **Apresentação técnica** | [Slides em PDF](https://github.com/BECKMAN700/Aluma/blob/develop/docs/slide/web/apresentacao.pdf) |
 
+#### 📸 Registro da equipe
+
+*Adicione aqui a fotografia da equipe Aluma.*
 ---
 
 <div align="center">
