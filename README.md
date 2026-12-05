@@ -623,6 +623,7 @@ O nome vem de *aluno* + *lumina* (luz): iluminar o caminho, não andar por ele.
 #### 📸 Registro da equipe
 
 *Adicione aqui a fotografia da equipe Aluma.*
+
 ---
 
 <div align="center">
