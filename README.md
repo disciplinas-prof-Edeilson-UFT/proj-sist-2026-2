@@ -30,7 +30,7 @@
 | ↳ | [Grupo 3 — ReviraApp](#grupo-3) |
 | ↳ | [Grupo 4 — SaveYourTime](#grupo-4) |
 | ↳ | [Grupo 5 — The Instrumentalist](#grupo-5) |
-| ↳ | [Grupo 6 — Projeto a definir](#grupo-6) |
+| ↳ | [Grupo 6 — Aluma ](#grupo-6) |
 | 8️⃣ | [Parceiros e Apoio Institucional](#secao-8) |
 | 9️⃣ | [Registros e Fotografias](#secao-9) |
 | 🔟 | [Relatos dos Alunos](#secao-10) |
