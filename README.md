@@ -542,102 +542,87 @@ O progresso vira XP, nível, sequência de dias e conquistas, em um ambiente que
 ---
 
 <a name="grupo-6"></a>
-### 7.6. 🚀 Grupo 6 — Projeto a definir
+### 7.6. ✨ Grupo 6 — Aluma
+
+<div align="center">
+  <img src="assets/grupo-6/aluma-logo.png" alt="Aluma" width="240">
+
+  **Aluma**
+
+  *A IA que ensina a pensar.*
+</div>
+
+<p align="center">
+  <a href="https://github.com/BECKMAN700/Aluma"><strong>Explorar o repositório</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/BECKMAN700/Aluma#como-rodar">Executar o projeto</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/BECKMAN700/Aluma/blob/develop/docs/arquitetura.md">Documentação técnica</a>
+</p>
 
 #### 📝 Sobre o projeto
 
-Apresente o sistema, seu propósito, o problema que busca resolver e o público-alvo.
+O **Aluma** é o sistema da escola com inteligência artificial: um tutor de IA ligado à turma real, que a escola controla e o professor acompanha. Na trilha do professor, o tutor não entrega a resposta pronta. Ele ensina o método passo a passo e guia o aluno com perguntas até ele chegar sozinho na solução.
 
-#### 🎯 Objetivos e funcionalidades
+Para o professor, o sistema transforma as conversas em um resumo de onde a turma está travando, sem expor a conversa de cada aluno. Para a escola, é uma plataforma com a própria marca, que ela mesma administra.
 
-- Funcionalidade principal do sistema.
-- Funcionalidade secundária.
-- Recursos adicionais oferecidos aos usuários.
+O nome vem de *aluno* + *lumina* (luz): iluminar o caminho, não andar por ele.
 
-#### 🛠️ Tecnologias utilizadas
+> **Nosso propósito:** os alunos já usam IA para copiar resposta. O Aluma coloca a IA dentro da escola para eles aprenderem de verdade.
 
-`Tecnologia 1` · `Tecnologia 2` · `Tecnologia 3`
+#### 🧭 Da escola à sala de aula
+
+| Etapa | O que o sistema oferece |
+|---|---|
+| **01 · A escola entra** | Painel da coordenação para aplicar a marca da escola (logo e cores), cadastrar turmas e professores e pré-cadastrar os alunos. |
+| **02 · O professor monta a matéria** | Criação dos tópicos da trilha e envio do conteúdo em PDF, que vira a base de estudo do tutor. |
+| **03 · O aluno entra na turma** | Acesso pelo convite da escola e uma trilha de tópicos com status de não iniciado, em andamento ou dominado. |
+| **04 · Estudar com o tutor** | Chat com IA sobre cada tópico, com envio de foto da questão e fórmulas matemáticas renderizadas. Na trilha, o tutor ensina o método e não entrega a resposta final. |
+| **05 · O professor acompanha** | Painel da turma com o resumo das dúvidas e dos pontos em que os alunos travam, sem mostrar a conversa crua. |
+
+#### 💡 Proposta de valor
+
+| Público | Benefícios |
+|---|---|
+| **Escola** | Uma IA sob o controle da escola, com a própria marca, no lugar de ferramentas genéricas que entregam a resposta pronta. |
+| **Professor** | Visão clara de onde a turma trava, para planejar a próxima aula sem ler conversa por conversa. |
+| **Aluno** | Um tutor disponível a qualquer hora, que explica no ritmo dele e o ajuda a aprender em vez de copiar. |
+
+#### 🛠️ Tecnologias
+
+| Camada | Tecnologias utilizadas |
+|---|---|
+| **Interface (Web / Mobile)** | `React Native` · `Expo SDK 57` · `Expo Router` · `TypeScript` · `KaTeX` |
+| **API Backend** | `Python` · `FastAPI` · `REST API` · `JWT` |
+| **Banco de dados e login** | `Supabase` · `PostgreSQL` |
+| **Inteligência artificial** | `Claude API (Anthropic)` · `Gemini` |
+| **Hospedagem e qualidade** | `Render` · `Netlify` · `Pytest` · `GitHub Actions` |
 
 #### 👥 Integrantes
 
 | Integrante | GitHub |
 |---|---|
-| Nome do integrante 1 | [@usuario](#) |
-| Nome do integrante 2 | [@usuario](#) |
-| Nome do integrante 3 | [@usuario](#) |
-| Nome do integrante 4 | [@usuario](#) |
+| **João Pedro Beckman** | [@BECKMAN700](https://github.com/BECKMAN700) |
+| **Giordano Bruno de Moura Fragoso Santos** | [@GiordanOBru](https://github.com/GiordanOBru) |
+| **Thales Rafael** | [@thalesrafael10](https://github.com/thalesrafael10) |
+| **Flávio** | [@flaviohen16](https://github.com/flaviohen16) |
+| **Gustavo Bringel** | [@GustavoBringel](https://github.com/GustavoBringel) |
 
 #### 📦 Repositório e documentação
 
 | Recurso | Link |
 |---|---|
-| **Repositório oficial** | A disponibilizar |
-| **Landing page / Sistema** | A disponibilizar |
-| **Vídeo demonstrativo** | A disponibilizar |
-| **Apresentação final** | A disponibilizar |
-| **Documentação técnica** | A disponibilizar |
+| **Código-fonte** | [Repositório oficial](https://github.com/BECKMAN700/Aluma) |
+| **Configuração e execução local** | [Guia de instalação](https://github.com/BECKMAN700/Aluma#como-rodar) |
+| **Documentação técnica** | [Arquitetura do sistema](https://github.com/BECKMAN700/Aluma/blob/develop/docs/arquitetura.md) |
+| **Modelo de negócio** | [Business Model Canvas](https://github.com/BECKMAN700/Aluma/blob/develop/docs/business-model-canvas.md) |
+| **Vídeo do pitch Desafio Supernova** | [Assistir ao pitch](https://youtu.be/nuXZv30zPis) |
+| **Vídeo técnico** | [Assistir ao vídeo técnico](https://youtu.be/ywUazxT9tX8) |
+| **Apresentação técnica** | [Slides em PDF](https://github.com/BECKMAN700/Aluma/blob/develop/docs/slide/web/apresentacao.pdf) |
 
 #### 📸 Registro da equipe
 
-*Adicione aqui a fotografia da equipe.*
-
----
-
-<a name="secao-8"></a>
-## 8. 🤝 Parceiros e Apoio Institucional
-
-Espaço destinado à apresentação de instituições, empresas, profissionais, mentores e demais parceiros que contribuíram para a realização das atividades e o desenvolvimento dos projetos.
-
-| Instituição ou parceiro | Contribuição |
-|---|---|
-| Nome da instituição | Descrição do apoio prestado |
-| Nome do parceiro | Descrição da contribuição |
-| Nome do mentor | Área de orientação ou mentoria |
-
-### 📸 Registros das parcerias
-
-*Insira aqui fotografias das atividades, reuniões ou encontros com os parceiros.*
-
----
-
-<a name="secao-9"></a>
-## 9. ⭐ Registros e Fotografias
-
-Galeria destinada a reunir os registros das atividades realizadas durante a disciplina, incluindo apresentações, reuniões, demonstrações dos sistemas, mentorias, eventos e momentos de integração entre os grupos.
-
-Adicione as fotografias abaixo, utilizando os caminhos dos arquivos armazenados no repositório.
-
----
-
-<a name="secao-10"></a>
-## 10. 💬 Relatos dos Alunos
-
-Espaço destinado aos depoimentos dos estudantes sobre a experiência na disciplina **Projeto de Sistemas — 2026/2**, destacando os aprendizados, os desafios enfrentados, o trabalho em equipe e as contribuições da experiência para a formação acadêmica e profissional.
-
-> 💬 *"Insira aqui o depoimento do estudante, relatando sua experiência com o desenvolvimento do projeto, os principais desafios e os aprendizados obtidos ao longo do semestre."*
->
-> — **Nome do estudante** · Grupo correspondente
-
-> 💬 *"Insira aqui outro depoimento sobre a experiência de desenvolver uma solução, trabalhar em equipe e apresentar os resultados do projeto."*
->
-> — **Nome do estudante** · Grupo correspondente
-
----
-
-<a name="secao-11"></a>
-## 11. 📂 Documentos Importantes
-
-Esta seção reúne os documentos relacionados ao planejamento, à execução, à documentação e à apresentação dos projetos desenvolvidos na disciplina.
-
-| Documento | Descrição | Link |
-|---|---|---|
-| **Planejamento do projeto** | Documento com objetivos, etapas, cronograma e organização das atividades. | Acessar documento |
-| **Levantamento de requisitos** | Registro dos requisitos funcionais e não funcionais do sistema. | Acessar documento |
-| **Documentação técnica** | Descrição da arquitetura, tecnologias, componentes e funcionamento do sistema. | Acessar documento |
-| **Apresentação do projeto** | Material utilizado para apresentar a proposta e os resultados. | Acessar apresentação |
-| **Pitch** | Apresentação resumida da solução, de sua proposta de valor e de seu público-alvo. | Acessar pitch |
-| **Relatório final** | Documento com as atividades realizadas, os resultados e as conclusões do grupo. | Acessar relatório |
-
+*Adicione aqui a fotografia da equipe Aluma.*
 ---
 
 <div align="center">
