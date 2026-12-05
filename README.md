@@ -22,8 +22,8 @@
 | 2️⃣ | [Professor Responsável](#secao-2) |
 | 3️⃣ | [Notícias e Reconhecimentos](#secao-3) |
 | 4️⃣ | [Participação em Competições e Eventos](#secao-4) |
-| 5️⃣ | [Mentorias e Apresentação de Pitch](#secao-5) |
-| 6️⃣ | [Projeto de Sistemas](#secao-6) |
+| 5️⃣ | [Treinamento de Pitch com Feedback do SEBRAE](#secao-5) |
+| 6️⃣ | [Startup-SE](#secao-6) |
 | 7️⃣ | [Projetos Desenvolvidos](#secao-7) |
 | ↳ | [Grupo 1 — Mech: Assistência veicular](#grupo-1) |
 | ↳ | [Grupo 2 — Obra Circular](#grupo-2) |
@@ -81,24 +81,45 @@ Coordena o Laboratório EPIC de Aprendizagem Colaborativa, espaço dedicado à i
 
 <a name="secao-3"></a>
 ## 3. 📰 Notícias e Reconhecimentos
+<table>
+  <tr>
+    <td width="40%" align="center">
+      <img src="assets/images/noticias/noticias-1.png" alt="Descrição da imagem" width="300">
+    </td>
+    <td valign="middle">
+      <h3>📣 Convite — StartupSE 2026/2</h3>
+      <p>
+        <code>📅 2026/2</code> · <code>📷 Instagram</code>
+      </p>
+      <p>
+        O Câmpus UFT Palmas publicou nas redes sociais o convite de participação para o <strong>StartupSE 2026/2</strong>.
+      </p>
+      <a href="https://www.instagram.com/p/DgfPoZ-qLOF/?bqrl=amhlM3o4dTlqYXpo">
+        <img src="https://img.shields.io/badge/VER%20NO%20INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Ver no Instagram">
+      </a>
+    </td>
+  </tr>
+</table>
 
-Espaço destinado à divulgação de notícias, publicações institucionais, eventos acadêmicos, reconhecimentos e outras iniciativas relacionadas à disciplina e aos projetos desenvolvidos.
-
-### 📣 Notícia ou publicação institucional
-
-| Informação | Conteúdo |
-|---|---|
-| **Título** | Título da notícia |
-| **Data** | Data da publicação |
-| **Fonte** | Nome do portal ou instituição |
-| **Descrição** | Resumo da publicação |
-| **Link** | [Acessar notícia](#) |
-
-### 🎬 Divulgação nas redes sociais
-
-**Descrição:** insira um resumo da publicação, campanha ou vídeo relacionado à disciplina.
-
-**🔗 Link:** [Acessar publicação](#)
+<table>
+  <tr>
+    <td width="40%" align="center">
+      <img src="assets/images/noticias/noticias-2.png" alt="Estudantes da UFT no Startup-SE Demo Day, no auditório do Sebrae Tocantins" width="300">
+    </td>
+    <td valign="middle">
+      <h3>🚀 Estudantes da UFT apresentam soluções inovadoras no Startup-SE Demo Day</h3>
+      <p>
+        <code>📅 2026</code> · <code>🌐 Sebrae Tocantins</code> · <code>🏷️ Cultura Empreendedora</code>
+      </p>
+      <p>
+        O <strong>Sebrae Tocantins</strong> divulgou a iniciativa realizada em parceria com a UFT, que reconhece projetos de jovens que vivenciaram práticas de inovação e empreendedorismo durante o <strong>Startup-SE Demo Day</strong>.
+      </p>
+      <a href="https://to.agenciasebrae.com.br/cultura-empreendedora/estudantes-da-uft-apresentam-solucoes-inovadoras-no-startup-se-demo-day/">
+        <img src="https://img.shields.io/badge/LER%20NOT%C3%8DCIA-2E7D32?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ler notícia">
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -128,36 +149,27 @@ Esta seção reúne informações sobre a participação dos projetos em competi
 ---
 
 <a name="secao-5"></a>
-## 5. 🎤 Mentorias e Apresentação de Pitch
+## 5. 🎯 Treinamento de Pitch com Feedback do SEBRAE
 
-Ao longo da disciplina, esta seção documentará atividades de mentoria, apresentações de propostas, sessões de feedback e treinamentos destinados ao aprimoramento dos projetos.
+Durante a disciplina, as equipes foram ao **SEBRAE Tocantins** para ensaiar o pitch de seus negócios diante de uma banca avaliadora. Cada grupo apresentou sua solução, ouviu os comentários dos avaliadores sobre acertos e pontos a melhorar e saiu do encontro com orientações práticas para ajustar o projeto.
 
-Essas atividades contribuem para o desenvolvimento da capacidade de comunicação dos estudantes, permitindo que apresentem suas soluções, expliquem os problemas identificados, demonstrem os benefícios das propostas e recebam sugestões de melhoria.
+Esse ensaio serviu de preparação para a apresentação final no **Startup-SE** e mostrou, na prática, a parceria entre o **SEBRAE Tocantins** e a **UFT** no incentivo ao empreendedorismo acadêmico.
 
-### 📸 Registros das atividades
+### 📸 Registros
 
-**Descrição da atividade:** insira informações sobre a atividade realizada, seus objetivos, os participantes e os principais aprendizados.
+<p align="center">
+  <img src="assets/images/treinamento/treinamento-1.jpeg" alt="Foto da turma no treinamento de pitch no SEBRAE" width="600">
+</p>
+
+<p align="center">
+  <img src="assets/images/treinamento/treinamento-2.jpeg" alt="Treinamento de pitch no SEBRAE - registro 2" width="400">
+  <img src="assets/images/treinamento/treinamento-3.jpeg" alt="Treinamento de pitch no SEBRAE - registro 3" width="400">
+</p>
 
 ---
 
 <a name="secao-6"></a>
-## 6. 💡 Projeto de Sistemas
-
-A disciplina propõe o desenvolvimento de projetos que integrem conhecimentos técnicos, planejamento e compreensão das necessidades dos usuários.
-
-Cada grupo deverá apresentar sua solução, descrevendo o problema que pretende resolver, o público-alvo, os objetivos do sistema, suas principais funcionalidades e as tecnologias utilizadas.
-
-Os projetos também poderão ser apresentados por meio de demonstrações, vídeos, protótipos, apresentações técnicas e outros materiais que permitam compreender o processo de desenvolvimento e os resultados alcançados.
-
-### 📌 Etapas do desenvolvimento
-
-1. Identificação do problema e definição da proposta.
-2. Levantamento e análise de requisitos.
-3. Planejamento e organização das atividades.
-4. Modelagem e prototipação da solução.
-5. Implementação e integração dos componentes.
-6. Testes, validação e melhorias.
-7. Documentação e apresentação final.
+## 6. 💡 Startup-SE
 
 ---
 
@@ -626,12 +638,30 @@ O nome vem de *aluno* + *lumina* (luz): iluminar o caminho, não andar por ele.
 
 ---
 
+<a name="secao-11"></a>
+## 11. 📄 Documentos Importantes
+
+<table>
+  <tr>
+    <th align="left" width="30%">Documento</th>
+    <th align="left" width="55%">Descrição</th>
+    <th align="center" width="15%">Acesso</th>
+  </tr>
+  <tr>
+    <td valign="middle"><strong>🎙️ Roteiro de Cerimonial do Startup-SE</strong></td>
+    <td valign="middle">Roteiro com as falas de apresentação do evento, da abertura à chamada dos participantes.</td>
+    <td align="center" valign="middle">
+      <a href="docs/Roteiro Cerimonial Startup SE.pdf">
+        <img src="https://img.shields.io/badge/ABRIR-PDF-D32F2F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Abrir roteiro em PDF">
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+
 <div align="center">
 
-### 🎓 Projeto de Sistemas — 2026/2
-
-**Universidade Federal do Tocantins (UFT) · Câmpus de Palmas**
-
-Bacharelado em Ciência da Computação
-
-</div>
+<p align="center">
+  <img src="assets/images/rodape.svg" alt="Projeto de Sistemas — 2026/2 · UFT · Câmpus de Palmas · Bacharelado em Ciência da Computação" width="100%">
+</p>
