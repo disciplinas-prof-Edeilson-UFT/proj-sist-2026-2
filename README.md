@@ -425,8 +425,18 @@ O ReviraApp atende pessoas de todas as idades, com foco em jovens e adultos de 1
 
   **SaveYourTime**
 
-  *Transformando preços em tempo de vida.*
+  *Porque o seu tempo é o único bem que não dá para parcelar.*
 </div>
+
+<p align="center">
+  <a href="https://github.com/vitoriamrfontana/SaveYourTime"><strong>Explorar o repositório</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://vitoriamrfontana.github.io/SaveYourTime/"><strong>Landing Page</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://youtu.be/LXorLPfFsuA">Vídeo Pitch</a>
+  &nbsp;·&nbsp;
+  <a href="assets/grupo-4/apk/SaveYourTime.apk">Baixar APK</a>
+</p>
 
 #### 📝 Sobre o projeto
 
@@ -441,19 +451,20 @@ A plataforma atua na prevenção de compras por impulso, no combate ao desperdí
 | Módulo | O que o sistema oferece |
 |---|---|
 | **01 · Conversor de Horas de Suor** | Converte o valor de produtos em horas úteis de trabalho e calcula o *Financial Health Score* do usuário. |
-| **02 · Quarentena e Cooldown (48h / 7d)** | Período de reflexão para desejos imediatos, com quiz de autocontrole para evitar compras por impulso. |
-| **03 · Detox de Assinaturas** | Rastreamento de mensalidades recorrentes, custo real por uso e detecção de serviços concorrentes ou redundantes. |
-| **04 · 3 Potes (Regra 50-30-20)** | Divisão orçamentária entre necessidades básicas (50%), estilo de vida (30%) e reserva/dívidas (20%). |
-| **05 · Radar de Ofertas e Histórico** | Comparador de preços, monitoramento do menor preço histórico e alertas de oportunidade. |
-| **06 · Metas de Liberdade Financeira** | Projeção de patrimônio em "dias de liberdade" e cálculo de aceleração por economia. |
+| **02 · Quarentena e Cooldown (48h a 30d)** | Período de reflexão para desejos imediatos, com motor preditivo de risco de impulso, quiz reflexivo e Modo Pânico antirrecaída. |
+| **03 · Detox de Assinaturas + CDI** | Rastreamento de mensalidades recorrentes, custo real por uso, detecção de serviços concorrentes e projeção líquida no CDI do Banco Central. |
+| **04 · 3 Potes (Regra 50-30-20)** | Divisão orçamentária entre necessidades básicas (50%), estilo de vida (30%) e reserva/dívidas (20%), com *Burn Rate* diário e simulador pré-gasto. |
+| **05 · Radar de Ofertas e Histórico (90d)** | Comparador de preços calibrado, monitoramento do menor preço histórico e alertas de oportunidade real. |
+| **06 · Central de Economia e Liberdade** | Consolidação da economia acumulada, projeção em "dias de liberdade" e exportação de relatórios em CSV. |
 
 #### 🛠️ Tecnologias
 
 | Camada | Tecnologias utilizadas |
 |---|---|
-| **Mobile / Frontend** | `React Native` · `Expo SDK 52` · `JavaScript` · `StyleSheet (CSS-in-JS)` |
-| **API / Backend** | `Node.js` · `Express` · `Arquitetura MVC` · `REST API` |
-| **Controle de versão e gestão** | `Git` · `GitHub` · `Metodologia Ágil (Sprints)` |
+| **Mobile / Frontend** | `React Native` · `Expo` · `JavaScript (ES6+)` · `StyleSheet (Dark Mode)` |
+| **API / Backend** | `Node.js` · `Express` · `Arquitetura MVC` · `REST API` · `API SGS Banco Central (CDI/IPCA)` |
+| **Banco de Dados em Nuvem** | `PostgreSQL` · `Supabase` (`JSONB` e isolamento multiusuário) |
+| **Qualidade e Gestão** | `Jest` · `Git & GitHub (Gitflow / Code Review)` · `Metodologia Ágil (Sprints / PBL)` |
 
 #### 👥 Integrantes
 
@@ -470,9 +481,13 @@ A plataforma atua na prevenção de compras por impulso, no combate ao desperdí
 | Recurso | Link |
 |---|---|
 | **Código-fonte** | [Repositório oficial](https://github.com/vitoriamrfontana/SaveYourTime) |
-| **Documentação técnica** | [README e arquitetura](https://github.com/vitoriamrfontana/SaveYourTime#readme) |
-| **Landing page / Demonstração** | Link a disponibilizar |
-| **Apresentação e Pitch** | Material a disponibilizar |
+| **Documentação técnica** | [README e arquitetura MVC](https://github.com/vitoriamrfontana/SaveYourTime#readme) |
+| **Landing Page do produto** | [Acessar Landing Page Oficial](https://vitoriamrfontana.github.io/SaveYourTime/) |
+| **Vídeo do Pitch Desafio Supernova** | [Assistir ao Pitch](https://youtu.be/LXorLPfFsuA) |
+| **Vídeo demonstrativo / Apresentação técnica** | [Assistir ao vídeo técnico](https://youtu.be/nVYhWOLDBvA) |
+| **Apresentação Comercial / Pitch (`.pptx`)** | [Baixar Apresentação Comercial](assets/grupo-4/apresentacoes/SaveYourTime_Apresentacao_Comercial.pptx) |
+| **Apresentação Técnica (`.pptx`)** | [Baixar Apresentação Técnica](assets/grupo-4/apresentacoes/SaveYourTime_Apresentacao_Tecnica.pptx) |
+| **APK do produto (Android)** | [Baixar SaveYourTime.apk](assets/grupo-4/apk/SaveYourTime.apk) |
 
 #### 📸 Registro da equipe
 
