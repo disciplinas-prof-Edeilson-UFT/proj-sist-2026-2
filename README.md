@@ -4,8 +4,6 @@
   <img src="assets/images/cabecalho.svg" alt="Projeto de Sistemas — 2026/2 · UFT · Câmpus de Palmas · Bacharelado em Ciência da Computação" width="100%">
 </p>
 
----
-
 </div>
 
 ---
