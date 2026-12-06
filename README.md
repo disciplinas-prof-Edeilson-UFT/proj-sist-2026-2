@@ -1,14 +1,8 @@
 <div align="center">
 
-# 🚀 Projeto de Sistemas — 2026/2
-
-### Universidade Federal do Tocantins (UFT) · Câmpus de Palmas
-
-### Bacharelado em Ciência da Computação
-
-![Curso](https://img.shields.io/badge/Curso-Ci%C3%AAncia_da_Computa%C3%A7%C3%A3o-1B3A5B?style=for-the-badge)
-![Professor](https://img.shields.io/badge/Professor-Dr._Edeilson_Milhomem_da_Silva-2E7D9A?style=for-the-badge)
-![Período](https://img.shields.io/badge/Per%C3%ADodo-2026%2F2-4CAF93?style=for-the-badge)
+<p align="center">
+  <img src="assets/images/cabecalho.svg" alt="Projeto de Sistemas — 2026/2 · UFT · Câmpus de Palmas · Bacharelado em Ciência da Computação" width="100%">
+</p>
 
 </div>
 
