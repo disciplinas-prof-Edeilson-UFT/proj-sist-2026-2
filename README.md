@@ -25,6 +25,7 @@
 | ↳ | [Grupo 4 — SaveYourTime](#grupo-4) |
 | ↳ | [Grupo 5 — The Instrumentalist](#grupo-5) |
 | ↳ | [Grupo 6 — Aluma ](#grupo-6) |
+| ↳ | [Grupo 7 — Constructo](#grupo-7) |
 | 8️⃣ | [Parceiros e Apoio Institucional](#secao-8) |
 | 9️⃣ | [Registros e Fotografias](#secao-9) |
 | 🔟 | [Relatos dos Alunos](#secao-10) |
@@ -646,6 +647,77 @@ O nome vem de *aluno* + *lumina* (luz): iluminar o caminho, não andar por ele.
 *Adicione aqui a fotografia da equipe Aluma.*
 
 ---
+
+<a name="grupo-7"></a>
+### 7.7. 🏗️ Grupo 7 — Constructo
+
+<div align="center">
+  <img src="assets/grupo-7/constructo-logo.jpeg" alt="Símbolo da marca Constructo" width="150">
+
+  **Constructo**
+
+  *Construindo uma gestão mais clara.*
+</div>
+
+<p align="center">
+  <a href="https://github.com/startups-sg-org/Constructo"><strong>Explorar o repositório</strong></a>
+  &nbsp;·&nbsp;
+  <a href="assets/grupo-7/constructo-pitch-executivo.pdf">Abrir pitch executivo (PDF)</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/startups-sg-org/Constructo/blob/HEAD/README.md">Documentação do sistema</a>
+</p>
+
+#### 📝 Sobre o projeto
+
+**Construindo uma gestão mais clara.** O Constructo centraliza o acompanhamento de obras, contratos e medições em uma plataforma web e mobile. Construtoras organizam informações para apoiar decisões, enquanto clientes acompanham as atualizações e evidências publicadas sobre seus imóveis.
+
+Para as empresas, o sistema busca padronizar medições de campo, reduzir retrabalho administrativo, preservar o histórico documental e apoiar o planejamento financeiro. Compradores podem consultar as etapas e evidências que a construtora disponibilizar sobre seus imóveis.
+
+> **Nosso propósito:** tornar o acompanhamento das obras mais organizado para as construtoras e mais transparente para seus clientes.
+
+#### 🧭 Como funciona
+
+| Etapa | Descrição |
+|---|---|
+| **01 · Cadastro e contratos** | Cadastrar a obra, estruturar o cronograma físico-financeiro e relacionar contratos. |
+| **02 · Medição em campo** | Registrar o avanço da obra e evidências, como fotografias. |
+| **03 · Acompanhamento** | Consultar o progresso no painel e disponibilizar atualizações aos compradores. |
+
+O pitch apresenta exemplos visuais e dados simulados. A revisão formal e a publicação ponta a ponta das atualizações para clientes ainda fazem parte da visão do produto; nem todos os fluxos estão implementados integralmente.
+
+#### 🛠️ Tecnologias
+
+| Camada | Tecnologias utilizadas |
+|---|---|
+| **Web** | `React` · `TypeScript` · `Vite` |
+| **Mobile** | `React Native` · `Expo Router` |
+| **API Backend** | `Python` · `FastAPI` |
+| **Banco de dados** | `PostgreSQL` · `SQLAlchemy assíncrono` · `Alembic` |
+| **Workspace JavaScript** | `pnpm` · pacote compartilhado TypeScript |
+
+#### 👥 Integrantes
+=
+| Integrante | GitHub |
+|---|---|
+| **@jcarlos721** | [@jcarlos721](https://github.com/jcarlos721) |
+| **@Samuel1-salc** | [@Samuel1-salc](https://github.com/Samuel1-salc) |
+| **@PdroRyan** | [@PdroRyan](https://github.com/PdroRyan) |
+| **@ricardolopestomaz** | [@ricardolopestomaz](https://github.com/ricardolopestomaz) |
+| **@MatheusHFreitas** | [@MatheusHFreitas](https://github.com/MatheusHFreitas) |
+| **@EduLps1** | [@EduLps1](https://github.com/EduLps1) |
+
+#### 📦 Repositório e documentação
+
+| Recurso | Link |
+|---|---|
+| **Código-fonte** | [Repositório oficial](https://github.com/startups-sg-org/Constructo) |
+| **Pitch executivo** | [Apresentação completa em PDF](assets/grupo-7/constructo-pitch-executivo.pdf) |
+| **Documentação geral** | [README do Constructo](https://github.com/startups-sg-org/Constructo/blob/HEAD/README.md) |
+
+
+#### 📸 Registro da equipe
+
+*Adicione aqui a fotografia da equipe Constructo.*
 
 <a name="secao-11"></a>
 ## 11. 📄 Documentos Importantes
