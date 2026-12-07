@@ -319,7 +319,7 @@ A plataforma atende pessoas em obras ou reformas, profissionais e empresas da co
 | **Configuração e execução** | [Guia de instalação](https://github.com/joseguifs/obraCircular#primeira-configuração) |
 | **Backend** | [Documentação da API](https://github.com/joseguifs/obraCircular/blob/HEAD/backend/README.md) |
 | **Frontend** | [Documentação da interface](https://github.com/joseguifs/obraCircular/blob/HEAD/frontend/README.md) |
-| **Landing page** | Link a disponibilizar |
+| **Landing page** | [Página do projeto](https://joseguifs.github.io/obraCircular/) |
 
 #### 📸 Registro da equipe
 
