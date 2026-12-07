@@ -1,3 +1,5 @@
+<a name="readme-top"></a>
+
 <div align="center">
 
 <p align="center">
@@ -55,6 +57,8 @@ A disciplina também incentiva competências relacionadas à comunicação, ao t
 - Praticar a documentação, a apresentação e a validação das soluções desenvolvidas.
 - Incentivar a inovação e o contato com demandas reais da sociedade e do mercado.
 
+<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
+
 ---
 
 <a name="secao-2"></a>
@@ -71,6 +75,8 @@ Em 2026, recebeu do SEBRAE o prêmio **Professor Empreendedor**. É coautor do l
 Também é cofundador do Movimento Startup Tocantins, iniciativa voltada ao fortalecimento do ecossistema de inovação e empreendedorismo no estado do Tocantins.
 
 Coordena o Laboratório EPIC de Aprendizagem Colaborativa, espaço dedicado à inovação, às metodologias ativas e ao desenvolvimento de competências empreendedoras. No EPIC, lidera projetos voltados à criação de soluções tecnológicas alinhadas às demandas reais da sociedade e do setor produtivo.
+
+<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
 ---
 
@@ -116,12 +122,16 @@ Coordena o Laboratório EPIC de Aprendizagem Colaborativa, espaço dedicado à i
   </tr>
 </table>
 
+<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
+
 ---
 
 <a name="secao-4"></a>
 ## 4. 🏆 Participação e Conquistas na Competição Supernova Sebrae
 
 Os projetos de startups desenvolvidos participaram da competição Sebrae Supernova. O Sebrae Supernova é um programa do Sebrae, em parceria com o Ministério da Educação (MEC), que objetiva ensinar a transformar ideias acadêmicas em negócios de alto impacto.
+
+<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
 ---
 
@@ -143,10 +153,14 @@ Esse ensaio serviu de preparação para a apresentação final no **Startup-SE**
   <img src="assets/images/treinamento/treinamento-3.jpeg" alt="Treinamento de pitch no SEBRAE - registro 3" width="400">
 </p>
 
+<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
+
 ---
 
 <a name="secao-6"></a>
 ## 6. 💡 Startup-SE
+
+<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
 ---
 
@@ -156,6 +170,8 @@ Esse ensaio serviu de preparação para a apresentação final no **Startup-SE**
 Esta seção apresenta os projetos desenvolvidos pelos grupos durante a disciplina **Projeto de Sistemas — 2026/2**.
 
 Cada projeto contém uma descrição da solução, suas principais funcionalidades, as tecnologias utilizadas, os integrantes da equipe e os links para o repositório, a demonstração e a documentação produzida.
+
+<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
 ---
 
@@ -241,6 +257,8 @@ Mech: Assistência veicular é uma plataforma de assistência veicular sob deman
 ![Equipe Mech](assets/grupo-1/equipe.jpg)
 -->
 
+<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
+
 ---
 
 <a name="grupo-2"></a>
@@ -306,6 +324,8 @@ A plataforma atende pessoas em obras ou reformas, profissionais e empresas da co
 #### 📸 Registro da equipe
 
 *Adicione aqui a fotografia da equipe Obra Circular.*
+
+<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
 ---
 
@@ -392,6 +412,8 @@ O ReviraApp atende pessoas de todas as idades, com foco em jovens e adultos de 1
 
 *Adicione aqui a fotografia da equipe ReviraApp.*
 
+<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
+
 ---
 
 <a name="grupo-4"></a>
@@ -470,6 +492,8 @@ A plataforma atua na prevenção de compras por impulso, no combate ao desperdí
 
 *Adicione aqui a fotografia da equipe SaveYourTime.*
 
+<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
+
 ---
 
 <a name="grupo-5"></a>
@@ -542,6 +566,8 @@ O progresso vira XP, nível, sequência de dias e conquistas, em um ambiente que
 #### 📸 Registro da equipe
 
 *Adicione aqui a fotografia da equipe The Instrumentalist.*
+
+<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
 ---
 
@@ -628,6 +654,8 @@ O nome vem de *aluno* + *lumina* (luz): iluminar o caminho, não andar por ele.
 
 *Adicione aqui a fotografia da equipe Aluma.*
 
+<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
+
 ---
 
 <a name="grupo-7"></a>
@@ -700,6 +728,8 @@ O pitch apresenta exemplos visuais e dados simulados. A revisão formal e a publ
 
 *Adicione aqui a fotografia da equipe Constructo.*
 
+<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
+
 ---
 <a name="secao-8"></a>
 ## 8. 🧑‍⚖️ Banca avaliadora
@@ -714,15 +744,21 @@ Para avaliar os projetos, a disciplina recebeu três profissionais que conhecem 
 
 Agradecemos aos três por dedicarem seu tempo e sua experiência a estes estudantes. Suas observações contribuem para o crescimento dos projetos.
 
+<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
+
 ---
 
 <a name="secao-9"></a>
 ## 9. ⭐ Registros e Fotografias
 
+<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
+
 ---
 
 <a name="secao-10"></a>
 ## 10. 💭 Relatos dos Alunos
+
+<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
 ---
 
@@ -746,6 +782,8 @@ Agradecemos aos três por dedicarem seu tempo e sua experiência a estes estudan
   </tr>
 </table>
 
+<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
+
 ---
 
 <div align="center">
@@ -753,3 +791,4 @@ Agradecemos aos três por dedicarem seu tempo e sua experiência a estes estudan
 <p align="center">
   <img src="assets/images/rodape.svg" alt="Projeto de Sistemas — 2026/2 · UFT · Câmpus de Palmas · Bacharelado em Ciência da Computação" width="100%">
 </p>
+</div>
