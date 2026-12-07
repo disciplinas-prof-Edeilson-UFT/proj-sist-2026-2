@@ -15,7 +15,7 @@
 | 1️⃣ | [Sobre a Disciplina](#secao-1) |
 | 2️⃣ | [Professor Responsável](#secao-2) |
 | 3️⃣ | [Notícias e Reconhecimentos](#secao-3) |
-| 4️⃣ | [Participação em Competições e Eventos](#secao-4) |
+| 4️⃣ | [Participação e Conquistas na Competição Supernova Sebrae](#secao-4) |
 | 5️⃣ | [Treinamento de Pitch com Feedback do SEBRAE](#secao-5) |
 | 6️⃣ | [Startup-SE](#secao-6) |
 | 7️⃣ | [Projetos Desenvolvidos](#secao-7) |
@@ -26,7 +26,7 @@
 | ↳ | [Grupo 5 — The Instrumentalist](#grupo-5) |
 | ↳ | [Grupo 6 — Aluma ](#grupo-6) |
 | ↳ | [Grupo 7 — Constructo](#grupo-7) |
-| 8️⃣ | [Parceiros e Apoio Institucional](#secao-8) |
+| 8️⃣ | [Banca avaliadora](#secao-8) |
 | 9️⃣ | [Registros e Fotografias](#secao-9) |
 | 🔟 | [Relatos dos Alunos](#secao-10) |
 | 1️⃣1️⃣ | [Documentos Importantes](#secao-11) |
@@ -119,27 +119,9 @@ Coordena o Laboratório EPIC de Aprendizagem Colaborativa, espaço dedicado à i
 ---
 
 <a name="secao-4"></a>
-## 4. 🏆 Participação em Competições e Eventos
+## 4. 🏆 Participação e Conquistas na Competição Supernova Sebrae
 
-Esta seção reúne informações sobre a participação dos projetos em competições, feiras, eventos acadêmicos, demonstrações públicas e iniciativas de inovação e empreendedorismo.
-
-### 📅 Participação em eventos
-
-- **Evento:** nome do evento.
-- **Data:** data de realização.
-- **Local:** local do evento.
-- **Projetos participantes:** identificação dos grupos envolvidos.
-- **Descrição:** resumo da participação e dos resultados alcançados.
-
-### 🥇 Premiações e reconhecimentos
-
-| Colocação ou reconhecimento | Projeto | Evento |
-|---|---|---|
-| A definir | Nome do projeto | Nome do evento |
-| A definir | Nome do projeto | Nome do evento |
-| A definir | Nome do projeto | Nome do evento |
-
-*Preencha esta tabela somente quando houver resultados confirmados.*
+Os projetos de startups desenvolvidos participaram da competição Sebrae Supernova. O Sebrae Supernova é um programa do Sebrae, em parceria com o Ministério da Educação (MEC), que objetiva ensinar a transformar ideias acadêmicas em negócios de alto impacto.
 
 ---
 
@@ -178,7 +160,7 @@ Cada projeto contém uma descrição da solução, suas principais funcionalidad
 ---
 
 <a name="grupo-1"></a>
-### 7.1. ♻️ Grupo 1 — Mech: Assistência veicular
+### 7.1. ♻️ StartUP Mech: Assistência veicular
 
 <div align="center">
   <img src="assets/grupo-1/Logo-Mech-old.jpeg" alt="Mech: Assistência veicular" width="640">
@@ -262,7 +244,7 @@ Mech: Assistência veicular é uma plataforma de assistência veicular sob deman
 ---
 
 <a name="grupo-2"></a>
-### 7.2. ♻️ Grupo 2 — Obra Circular
+### 7.2. ♻️ StartUP Obra Circular
 
 <div align="center">
   <img src="assets/grupo-2/Obra%20Circular_%20Constru%C3%A7%C3%A3o%20Sustent%C3%A1vel.png" alt="Obra Circular" width="480">
@@ -328,7 +310,7 @@ A plataforma atende pessoas em obras ou reformas, profissionais e empresas da co
 ---
 
 <a name="grupo-3"></a>
-### 7.3. ♻️ Grupo 3 — ReviraApp
+### 7.3. ♻️ StartUP ReviraApp
 
 <div align="center">
   <img src="assets/grupo-3/quatiMagnifico.png" alt="ReviraApp" width="240">
@@ -413,7 +395,7 @@ O ReviraApp atende pessoas de todas as idades, com foco em jovens e adultos de 1
 ---
 
 <a name="grupo-4"></a>
-### 7.4. ⏳ Grupo 4 — SaveYourTime
+### 7.4. ⏳ StartUP SaveYourTime
 
 <div align="center">
   <img src="assets/grupo-4/SaveYourTime_Logo.png" alt="SaveYourTime" width="480">
@@ -491,7 +473,7 @@ A plataforma atua na prevenção de compras por impulso, no combate ao desperdí
 ---
 
 <a name="grupo-5"></a>
-### 7.5. 🎼 Grupo 5 — The Instrumentalist
+### 7.5. 🎼 StartUP The Instrumentalist
 
 <div align="center">
   <img src="assets/grupo-5/The_Instrumentalist.png" alt="The Instrumentalist" width="240">
@@ -564,7 +546,7 @@ O progresso vira XP, nível, sequência de dias e conquistas, em um ambiente que
 ---
 
 <a name="grupo-6"></a>
-### 7.6. ✨ Grupo 6 — Aluma
+### 7.6. ✨ StartUP Aluma
 
 <div align="center">
   <img src="assets/grupo-6/aluma-logo.png" alt="Aluma" width="240">
@@ -649,7 +631,7 @@ O nome vem de *aluno* + *lumina* (luz): iluminar o caminho, não andar por ele.
 ---
 
 <a name="grupo-7"></a>
-### 7.7. 🏗️ Grupo 7 — Constructo
+### 7.7. 🏗️ StartUP Constructo
 
 <div align="center">
   <img src="assets/grupo-7/constructo-logo.jpeg" alt="Símbolo da marca Constructo" width="150">
@@ -696,7 +678,6 @@ O pitch apresenta exemplos visuais e dados simulados. A revisão formal e a publ
 | **Workspace JavaScript** | `pnpm` · pacote compartilhado TypeScript |
 
 #### 👥 Integrantes
-=
 | Integrante | GitHub |
 |---|---|
 | **@jcarlos721** | [@jcarlos721](https://github.com/jcarlos721) |
@@ -718,6 +699,32 @@ O pitch apresenta exemplos visuais e dados simulados. A revisão formal e a publ
 #### 📸 Registro da equipe
 
 *Adicione aqui a fotografia da equipe Constructo.*
+
+---
+<a name="secao-8"></a>
+## 8. 🧑‍⚖️ Banca avaliadora
+
+Para avaliar os projetos, a disciplina recebeu três profissionais que conhecem bem os desafios da inovação.
+
+| Avaliador | Atuação |
+|---|---|
+| **Divino Eterno Silva** | CEO da DIX Digital e especialista em negócios digitais, inteligência artificial, estratégia e escalonamento. Mestre em Tecnologia da Informação aplicada à Gestão Estratégica e com MBA em estratégias, une o conhecimento técnico à visão de mercado para criar negócios inteligentes e processos automatizados, voltados ao crescimento e à eficiência. |
+| **Edglei Rodrigues** | Analista Técnico do Sebrae Tocantins. Graduado em Design Industrial pela Universidade Federal da Paraíba e mestre em Desenvolvimento Regional pela UFT, é especialista em Inovação e Tecnologia pela Unitins, em Gestão de Pequenos Negócios pela FIA/USP e em Design Estratégico pelo Instituto Europeu de Design. Sua experiência passa pelo design de produto, gráfico e estratégico, pela gestão da inovação e pela propriedade intelectual. |
+| **João Nascimento** | Fundador e CTO da Impeto AI, empresa de software e assessoria em tecnologia para o agronegócio, e Diretor de Inovação e Tecnologia da Innovagro. Em sua empresa, pessoas e inteligência artificial trabalham juntas para reduzir prazos de meses para dias. Também se dedica a transformar processos de negócio em sistemas confiáveis, rastreáveis e duradouros. |
+
+Agradecemos aos três por dedicarem seu tempo e sua experiência a estes estudantes. Suas observações contribuem para o crescimento dos projetos.
+
+---
+
+<a name="secao-9"></a>
+## 9. ⭐ Registros e Fotografias
+
+---
+
+<a name="secao-10"></a>
+## 10. 💭 Relatos dos Alunos
+
+---
 
 <a name="secao-11"></a>
 ## 11. 📄 Documentos Importantes
