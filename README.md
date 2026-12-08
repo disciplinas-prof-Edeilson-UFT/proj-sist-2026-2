@@ -22,11 +22,11 @@
 | 6️⃣ | [Startup-SE](#secao-6) |
 | 7️⃣ | [Projetos Desenvolvidos](#secao-7) |
 | ↳ | [Grupo 1 — Mech: Assistência veicular](#grupo-1) |
-| ↳ | [Grupo 2 — Obra Circular](#grupo-2) |
+| ↳ | [Grupo 2 — Obra Circular 🥈](#grupo-2) |
 | ↳ | [Grupo 3 — ReviraApp](#grupo-3) |
 | ↳ | [Grupo 4 — SaveYourTime](#grupo-4) |
-| ↳ | [Grupo 5 — The Instrumentalist](#grupo-5) |
-| ↳ | [Grupo 6 — Aluma ](#grupo-6) |
+| ↳ | [Grupo 5 — The Instrumentalist 🥉](#grupo-5) |
+| ↳ | [Grupo 6 — Aluma 🥇](#grupo-6) |
 | ↳ | [Grupo 7 — Constructo](#grupo-7) |
 | 8️⃣ | [Banca avaliadora](#secao-8) |
 | 9️⃣ | [Registros e Fotografias](#secao-9) |
@@ -160,6 +160,53 @@ Esse ensaio serviu de preparação para a apresentação final no **Startup-SE**
 <a name="secao-6"></a>
 ## 6. 💡 Startup-SE
 
+O **Startup-SE** é o evento de apresentação final dos projetos da disciplina **Projeto de Sistemas**. Nele, os grupos mostram as startups que desenvolveram ao longo do semestre diante de uma banca avaliadora, em uma iniciativa realizada em parceria entre a **UFT** e o **SEBRAE Tocantins**.
+
+O evento reúne o que foi construído durante a disciplina: a identificação de um problema real, a solução tecnológica, o modelo de negócio e a apresentação do pitch. Antes da apresentação final, as equipes passaram pelo [treinamento de pitch no SEBRAE](#secao-5) e receberam orientações para ajustar seus projetos.
+
+A [banca avaliadora](#secao-8) foi formada por três profissionais da área de inovação e tecnologia, que avaliaram as apresentações e deram retorno a cada grupo.
+
+### 🏆 Ganhadores
+
+<table align="center">
+  <tr>
+    <th align="center" width="20%">Colocação</th>
+    <th align="left">StartUP</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="assets/images/medalhas/medalha-ouro.png" alt="Medalha de ouro" width="64"><br>
+      <strong>1º lugar</strong>
+    </td>
+    <td valign="middle">
+      <a href="#grupo-6"><strong>Aluma</strong></a><br>
+      <em>A IA que ensina a pensar.</em>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="assets/images/medalhas/medalha-prata.png" alt="Medalha de prata" width="64"><br>
+      <strong>2º lugar</strong>
+    </td>
+    <td valign="middle">
+      <a href="#grupo-2"><strong>Obra Circular</strong></a><br>
+      <em>Construir também é reaproveitar.</em>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="assets/images/medalhas/medalha-bronze.png" alt="Medalha de bronze" width="64"><br>
+      <strong>3º lugar</strong>
+    </td>
+    <td valign="middle">
+      <a href="#grupo-5"><strong>The Instrumentalist</strong></a><br>
+      <em>Aprender música é aprender a dizer o que se sente.</em>
+    </td>
+  </tr>
+</table>
+
+Parabéns aos três grupos premiados e a todas as equipes que levaram seus projetos ao palco. Cada startup apresentada é resultado de um semestre de trabalho, e o conjunto delas mostra o que a parceria entre universidade e mercado pode produzir.
+
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
 ---
@@ -179,7 +226,7 @@ Cada projeto contém uma descrição da solução, suas principais funcionalidad
 ### 7.1. ♻️ StartUP Mech: Assistência veicular
 
 <div align="center">
-  <img src="assets/grupo-1/Logo-Mech-old.jpeg" alt="Mech: Assistência veicular" width="640">
+  <img src="assets/grupo-1/Logo-Mech-old.jpeg" alt="Mech: Assistência veicular" width="400">
 
   **Mech: Assistência veicular**
 </div>
@@ -235,10 +282,10 @@ Mech: Assistência veicular é uma plataforma de assistência veicular sob deman
 |---|---|
 | **Código-fonte** | [Repositório oficial](https://github.com/viniciussdudu/Ortoo-Assistencia-veicular) |
 | **Vídeo do pitch Desafio Supernova** | [Assistir ao pitch](https://www.youtube.com/watch?v=LCB_4JCf6Do) |
-| **Landing page** | [Página do projeto](https://mechassistenciaveicular.com.br/) |
+| **Landing page** | Link a disponibilizar |
 | **Configuração e execução local** | [Guia de instalação](https://github.com/viniciussdudu/Ortoo-Assistencia-veicular/blob/main/Docs/Como_Executar.md) |
-| **Apresentação comercial** | [Ver apresentação](/assets/grupo-1/Pitch_Mech.pdf) |
-| **Apresentação técnica** | [Ver apresentação](https://youtu.be/mdJc_GotMmo) |
+| **Apresentação comercial** | Link a disponibilizar |
+| **Apresentação técnica** | Link a disponibilizar |
 | **APK do projeto** | [Mech: Assistência veicular](https://github.com/viniciussdudu/Ortoo-Assistencia-veicular/releases/tag/V1.0.0) |
 
 <details>
@@ -265,11 +312,14 @@ Mech: Assistência veicular é uma plataforma de assistência veicular sob deman
 ### 7.2. ♻️ StartUP Obra Circular
 
 <div align="center">
-  <img src="assets/grupo-2/Obra%20Circular_%20Constru%C3%A7%C3%A3o%20Sustent%C3%A1vel.png" alt="Obra Circular" width="480">
+  <img src="assets/grupo-2/Obra%20Circular_%20Constru%C3%A7%C3%A3o%20Sustent%C3%A1vel.png" alt="Obra Circular" width="200">
 
   **Obra Circular**
 
   *Construir também é reaproveitar.*
+
+  <img src="assets/images/medalhas/medalha-prata.png" alt="Medalha de prata" width="56"><br>
+  **🏆 2º lugar no Startup-SE**
 </div>
 
 #### 📝 Sobre o projeto
@@ -319,7 +369,7 @@ A plataforma atende pessoas em obras ou reformas, profissionais e empresas da co
 | **Configuração e execução** | [Guia de instalação](https://github.com/joseguifs/obraCircular#primeira-configuração) |
 | **Backend** | [Documentação da API](https://github.com/joseguifs/obraCircular/blob/HEAD/backend/README.md) |
 | **Frontend** | [Documentação da interface](https://github.com/joseguifs/obraCircular/blob/HEAD/frontend/README.md) |
-| **Landing page** | [Página do projeto](https://joseguifs.github.io/obraCircular/) |
+| **Landing page** | Link a disponibilizar |
 
 #### 📸 Registro da equipe
 
@@ -333,7 +383,7 @@ A plataforma atende pessoas em obras ou reformas, profissionais e empresas da co
 ### 7.3. ♻️ StartUP ReviraApp
 
 <div align="center">
-  <img src="assets/grupo-3/quatiMagnifico.png" alt="ReviraApp" width="240">
+  <img src="assets/grupo-3/quatiMagnifico.png" alt="ReviraApp" width="200">
 
   **ReviraApp**
 
@@ -420,7 +470,7 @@ O ReviraApp atende pessoas de todas as idades, com foco em jovens e adultos de 1
 ### 7.4. ⏳ StartUP SaveYourTime
 
 <div align="center">
-  <img src="assets/grupo-4/SaveYourTime_Logo.png" alt="SaveYourTime" width="480">
+  <img src="assets/grupo-4/SaveYourTime_Logo.png" alt="SaveYourTime" width="400">
 
   **SaveYourTime**
 
@@ -500,11 +550,14 @@ A plataforma atua na prevenção de compras por impulso, no combate ao desperdí
 ### 7.5. 🎼 StartUP The Instrumentalist
 
 <div align="center">
-  <img src="assets/grupo-5/The_Instrumentalist.png" alt="The Instrumentalist" width="240">
+  <img src="assets/grupo-5/The_Instrumentalist.png" alt="The Instrumentalist" width="200">
 
   **The Instrumentalist**
 
   *Aprender música é aprender a dizer o que se sente.*
+
+  <img src="assets/images/medalhas/medalha-bronze.png" alt="Medalha de bronze" width="56"><br>
+  **🏆 3º lugar no Startup-SE**
 </div>
 
 <p align="center">
@@ -559,9 +612,8 @@ O progresso vira XP, nível, sequência de dias e conquistas, em um ambiente que
 |---|---|
 | **Código-fonte** | [Repositório oficial](https://github.com/The-Instrumentalist/The_instrumentalist) |
 | **Landing page** | [Acesse aqui](https://the-instrumentalist.github.io/) |
-| **Apresentação técnica (Vídeo)** | [Acesse aqui](https://youtu.be/TCXHuXVRUbo?si=IoRvF1mitKCTqlC6) |
-| **Apresentação técnica (Slide)** | [Acesse aqui](assets/grupo-5/Apresentação_The_Instrumentalist.pdf) |
-| **Apresentação do Pitch (Slide)** | [Acesse aqui](assets/grupo-5/The_Instrumentalist_Pitch.pdf) |
+| **Apresentação técnica** | [Acesse aqui](https://canva.link/pufafwu4dvs306j) |
+| **Apresentação do Pitch** | A disponibilizar |
 | **Vídeo do Pitch** | A disponibilizar |
 
 #### 📸 Registro da equipe
@@ -576,11 +628,14 @@ O progresso vira XP, nível, sequência de dias e conquistas, em um ambiente que
 ### 7.6. ✨ StartUP Aluma
 
 <div align="center">
-  <img src="assets/grupo-6/aluma-logo.png" alt="Aluma" width="240">
+  <img src="assets/grupo-6/aluma-logo.png" alt="Aluma" width="200">
 
   **Aluma**
 
   *A IA que ensina a pensar.*
+
+  <img src="assets/images/medalhas/medalha-ouro.png" alt="Medalha de ouro" width="56"><br>
+  **🏆 1º lugar no Startup-SE**
 </div>
 
 <p align="center">
@@ -778,6 +833,24 @@ Agradecemos aos três por dedicarem seu tempo e sua experiência a estes estudan
     <td align="center" valign="middle">
       <a href="docs/Roteiro Cerimonial Startup SE.pdf">
         <img src="https://img.shields.io/badge/ABRIR-PDF-D32F2F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Abrir roteiro em PDF">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="middle"><strong>📣 Documentação de Comunicação e Divulgação</strong></td>
+    <td valign="middle">Registro do trabalho de comunicação do evento: divulgação, arte e mídias sociais.</td>
+    <td align="center" valign="middle">
+      <a href="docs/Documentação_de_Comunicação_e_Divulgação_StartupSE.pdf">
+        <img src="https://img.shields.io/badge/ABRIR-PDF-D32F2F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Abrir documentação de comunicação em PDF">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="middle"><strong>👥 Organização das Equipes</strong></td>
+    <td valign="middle">Equipes que apoiaram o evento, com frentes de trabalho, responsabilidades e reconhecimento das contribuições.</td>
+    <td align="center" valign="middle">
+      <a href="docs/Organizacao-das-Equipes-StartupSE.pdf">
+        <img src="https://img.shields.io/badge/ABRIR-PDF-D32F2F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Abrir organização das equipes em PDF">
       </a>
     </td>
   </tr>
