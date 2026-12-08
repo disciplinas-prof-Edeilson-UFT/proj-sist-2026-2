@@ -235,10 +235,10 @@ Mech: Assistência veicular é uma plataforma de assistência veicular sob deman
 |---|---|
 | **Código-fonte** | [Repositório oficial](https://github.com/viniciussdudu/Ortoo-Assistencia-veicular) |
 | **Vídeo do pitch Desafio Supernova** | [Assistir ao pitch](https://www.youtube.com/watch?v=LCB_4JCf6Do) |
-| **Landing page** | Link a disponibilizar |
+| **Landing page** | [Página do projeto](https://mechassistenciaveicular.com.br/) |
 | **Configuração e execução local** | [Guia de instalação](https://github.com/viniciussdudu/Ortoo-Assistencia-veicular/blob/main/Docs/Como_Executar.md) |
-| **Apresentação comercial** | Link a disponibilizar |
-| **Apresentação técnica** | Link a disponibilizar |
+| **Apresentação comercial** | [Ver apresentação](/assets/grupo-1/Pitch_Mech.pdf) |
+| **Apresentação técnica** | [Ver apresentação](https://youtu.be/mdJc_GotMmo) |
 | **APK do projeto** | [Mech: Assistência veicular](https://github.com/viniciussdudu/Ortoo-Assistencia-veicular/releases/tag/V1.0.0) |
 
 <details>
@@ -319,7 +319,7 @@ A plataforma atende pessoas em obras ou reformas, profissionais e empresas da co
 | **Configuração e execução** | [Guia de instalação](https://github.com/joseguifs/obraCircular#primeira-configuração) |
 | **Backend** | [Documentação da API](https://github.com/joseguifs/obraCircular/blob/HEAD/backend/README.md) |
 | **Frontend** | [Documentação da interface](https://github.com/joseguifs/obraCircular/blob/HEAD/frontend/README.md) |
-| **Landing page** | Link a disponibilizar |
+| **Landing page** | [Página do projeto](https://joseguifs.github.io/obraCircular/) |
 
 #### 📸 Registro da equipe
 
@@ -559,8 +559,9 @@ O progresso vira XP, nível, sequência de dias e conquistas, em um ambiente que
 |---|---|
 | **Código-fonte** | [Repositório oficial](https://github.com/The-Instrumentalist/The_instrumentalist) |
 | **Landing page** | [Acesse aqui](https://the-instrumentalist.github.io/) |
-| **Apresentação técnica** | [Acesse aqui](https://canva.link/pufafwu4dvs306j) |
-| **Apresentação do Pitch** | A disponibilizar |
+| **Apresentação técnica (Vídeo)** | [Acesse aqui](https://youtu.be/TCXHuXVRUbo?si=IoRvF1mitKCTqlC6) |
+| **Apresentação técnica (Slide)** | [Acesse aqui](assets/grupo-5/Apresentação_The_Instrumentalist.pdf) |
+| **Apresentação do Pitch (Slide)** | [Acesse aqui](assets/grupo-5/The_Instrumentalist_Pitch.pdf) |
 | **Vídeo do Pitch** | A disponibilizar |
 
 #### 📸 Registro da equipe
