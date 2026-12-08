@@ -235,10 +235,10 @@ Mech: Assistência veicular é uma plataforma de assistência veicular sob deman
 |---|---|
 | **Código-fonte** | [Repositório oficial](https://github.com/viniciussdudu/Ortoo-Assistencia-veicular) |
 | **Vídeo do pitch Desafio Supernova** | [Assistir ao pitch](https://www.youtube.com/watch?v=LCB_4JCf6Do) |
-| **Landing page** | Link a disponibilizar |
+| **Landing page** | [Página do projeto](https://mechassistenciaveicular.com.br/) |
 | **Configuração e execução local** | [Guia de instalação](https://github.com/viniciussdudu/Ortoo-Assistencia-veicular/blob/main/Docs/Como_Executar.md) |
-| **Apresentação comercial** | Link a disponibilizar |
-| **Apresentação técnica** | Link a disponibilizar |
+| **Apresentação comercial** | [Ver apresentação](/assets/grupo-1/Pitch_Mech.pdf) |
+| **Apresentação técnica** | [Ver apresentação](https://youtu.be/mdJc_GotMmo) |
 | **APK do projeto** | [Mech: Assistência veicular](https://github.com/viniciussdudu/Ortoo-Assistencia-veicular/releases/tag/V1.0.0) |
 
 <details>
