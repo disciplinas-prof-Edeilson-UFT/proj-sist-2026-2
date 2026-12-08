@@ -1,3 +1,4 @@
+
 <a name="readme-top"></a>
 
 <div align="center">
@@ -28,7 +29,9 @@
 | ↳ | [Grupo 5 — The Instrumentalist 🥉](#grupo-5) |
 | ↳ | [Grupo 6 — Aluma 🥇](#grupo-6) |
 | ↳ | [Grupo 7 — Constructo](#grupo-7) |
-| 8️⃣ | [Banca avaliadora](#secao-8) |
+| 8️⃣ | [Apoio SEBRAE e Banca Avaliadora](#secao-8) |
+| ↳ | [Apoiadores do SEBRAE](#apoio-sebrae) |
+| ↳ | [Banca Avaliadora](#banca-avaliadora) |
 | 9️⃣ | [Registros e Fotografias](#secao-9) |
 | 🔟 | [Relatos dos Alunos](#secao-10) |
 | 1️⃣1️⃣ | [Documentos Importantes](#secao-11) |
@@ -82,18 +85,19 @@ Coordena o Laboratório EPIC de Aprendizagem Colaborativa, espaço dedicado à i
 
 <a name="secao-3"></a>
 ## 3. 📰 Notícias e Reconhecimentos
+
 <table>
   <tr>
     <td width="40%" align="center">
-      <img src="assets/images/noticias/noticias-1.png" alt="Descrição da imagem" width="300">
+      <img src="assets/images/noticias/noticias-1.png" alt="Convite para o Startup-SE 2026/2" width="300">
     </td>
     <td valign="middle">
-      <h3>📣 Convite — StartupSE 2026/2</h3>
+      <h3>📣 Convite — Startup-SE 2026/2</h3>
       <p>
         <code>📅 2026/2</code> · <code>📷 Instagram</code>
       </p>
       <p>
-        O Câmpus UFT Palmas publicou nas redes sociais o convite de participação para o <strong>StartupSE 2026/2</strong>.
+        O Câmpus UFT Palmas publicou nas redes sociais o convite de participação para o <strong>Startup-SE 2026/2</strong>.
       </p>
       <a href="https://www.instagram.com/p/DgfPoZ-qLOF/?bqrl=amhlM3o4dTlqYXpo">
         <img src="https://img.shields.io/badge/VER%20NO%20INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Ver no Instagram">
@@ -164,14 +168,14 @@ O **Startup-SE** é o evento de apresentação final dos projetos da disciplina 
 
 O evento reúne o que foi construído durante a disciplina: a identificação de um problema real, a solução tecnológica, o modelo de negócio e a apresentação do pitch. Antes da apresentação final, as equipes passaram pelo [treinamento de pitch no SEBRAE](#secao-5) e receberam orientações para ajustar seus projetos.
 
-A [banca avaliadora](#secao-8) foi formada por três profissionais da área de inovação e tecnologia, que avaliaram as apresentações e deram retorno a cada grupo.
+A [banca avaliadora](#banca-avaliadora) foi formada por três profissionais da área de inovação e tecnologia, que avaliaram as apresentações e deram retorno a cada grupo.
 
 ### 🏆 Ganhadores
 
 <table align="center">
   <tr>
     <th align="center" width="20%">Colocação</th>
-    <th align="left">StartUP</th>
+    <th align="left">Startup</th>
   </tr>
   <tr>
     <td align="center">
@@ -284,7 +288,7 @@ Mech: Assistência veicular é uma plataforma de assistência veicular sob deman
 | **Vídeo do pitch Desafio Supernova** | [Assistir ao pitch](https://www.youtube.com/watch?v=LCB_4JCf6Do) |
 | **Landing page** | [Página do projeto](https://mechassistenciaveicular.com.br/) |
 | **Configuração e execução local** | [Guia de instalação](https://github.com/viniciussdudu/Ortoo-Assistencia-veicular/blob/main/Docs/Como_Executar.md) |
-| **Apresentação comercial** | [Ver apresentação](/assets/grupo-1/Pitch_Mech.pdf) |
+| **Apresentação comercial** | [Ver apresentação](assets/grupo-1/Pitch_Mech.pdf) |
 | **Apresentação técnica** | [Ver apresentação](https://youtu.be/mdJc_GotMmo) |
 | **APK do projeto** | [Mech: Assistência veicular](https://github.com/viniciussdudu/Ortoo-Assistencia-veicular/releases/tag/V1.0.0) |
 
@@ -600,11 +604,11 @@ O progresso vira XP, nível, sequência de dias e conquistas, em um ambiente que
 
 | Integrante | GitHub |
 |---|---|
-| Anna Beatriz Moura de Oliveira |[@bibimoura](https://github.com/bibimoura)|
-| Cauê Piragé Dias de Oliveira |[@Pirangue](https://github.com/Pirangue)| 
-| João Gabriel Lustosa Novaes Gomes |[@JoaogabX123](https://github.com/JoaogabX123)|
-| Maria Luiza Pinheiro Higashi |[@Higashi-Maria](https://github.com/Higashi-Maria)|
-| Kayran Marcos Silva Galdino |[@KayranSilva](https://github.com/KayranSilva)|
+| **Anna Beatriz Moura de Oliveira** | [@bibimoura](https://github.com/bibimoura) |
+| **Cauê Piragé Dias de Oliveira** | [@Pirangue](https://github.com/Pirangue) |
+| **João Gabriel Lustosa Novaes Gomes** | [@JoaogabX123](https://github.com/JoaogabX123) |
+| **Maria Luiza Pinheiro Higashi** | [@Higashi-Maria](https://github.com/Higashi-Maria) |
+| **Kayran Marcos Silva Galdino** | [@KayranSilva](https://github.com/KayranSilva) |
 
 #### 📦 Repositório e documentação
 
@@ -762,6 +766,7 @@ O pitch apresenta exemplos visuais e dados simulados. A revisão formal e a publ
 | **Workspace JavaScript** | `pnpm` · pacote compartilhado TypeScript |
 
 #### 👥 Integrantes
+
 | Integrante | GitHub |
 |---|---|
 | **@jcarlos721** | [@jcarlos721](https://github.com/jcarlos721) |
@@ -779,7 +784,6 @@ O pitch apresenta exemplos visuais e dados simulados. A revisão formal e a publ
 | **Pitch executivo** | [Apresentação completa em PDF](assets/grupo-7/constructo-pitch-executivo.pdf) |
 | **Documentação geral** | [README do Constructo](https://github.com/startups-sg-org/Constructo/blob/HEAD/README.md) |
 
-
 #### 📸 Registro da equipe
 
 *Adicione aqui a fotografia da equipe Constructo.*
@@ -787,18 +791,36 @@ O pitch apresenta exemplos visuais e dados simulados. A revisão formal e a publ
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
 ---
+
 <a name="secao-8"></a>
-## 8. 🧑‍⚖️ Banca avaliadora
+## 8. 🤝 Apoio SEBRAE e Banca Avaliadora
 
-Para avaliar os projetos, a disciplina recebeu três profissionais que conhecem bem os desafios da inovação.
+A realização do **Startup-SE** contou com o apoio de profissionais do **SEBRAE Tocantins**, parceiros da UFT ao longo da jornada, e com a participação de especialistas convidados para avaliar os projetos apresentados pelas equipes.
 
-| Avaliador | Atuação |
+<a name="apoio-sebrae"></a>
+### 8.1. Apoio SEBRAE
+
+O Startup-SE foi possível graças ao apoio do **SEBRAE Tocantins**, parceiro da UFT durante o desenvolvimento das atividades, contribuindo com orientações, acompanhamento e incentivo ao empreendedorismo e à inovação.
+
+| Nome | Atuação |
 |---|---|
-| **Divino Eterno Silva** | CEO da DIX Digital e especialista em negócios digitais, inteligência artificial, estratégia e escalonamento. Mestre em Tecnologia da Informação aplicada à Gestão Estratégica e com MBA em estratégias, une o conhecimento técnico à visão de mercado para criar negócios inteligentes e processos automatizados, voltados ao crescimento e à eficiência. |
-| **Edglei Rodrigues** | Analista Técnico do Sebrae Tocantins. Graduado em Design Industrial pela Universidade Federal da Paraíba e mestre em Desenvolvimento Regional pela UFT, é especialista em Inovação e Tecnologia pela Unitins, em Gestão de Pequenos Negócios pela FIA/USP e em Design Estratégico pelo Instituto Europeu de Design. Sua experiência passa pelo design de produto, gráfico e estratégico, pela gestão da inovação e pela propriedade intelectual. |
-| **João Nascimento** | Fundador e CTO da Impeto AI, empresa de software e assessoria em tecnologia para o agronegócio, e Diretor de Inovação e Tecnologia da Innovagro. Em sua empresa, pessoas e inteligência artificial trabalham juntas para reduzir prazos de meses para dias. Também se dedica a transformar processos de negócio em sistemas confiáveis, rastreáveis e duradouros. |
+| **Antônia Gelma Pereira da Silva Carvalho** | Analista Técnico — Gestora dos Programas Educação Empreendedora e Inovação da Regional Metropolitana (Sebrae/TO) |
+| **Adelice Thomaz Soares Novak** | Coordenadora Estadual do Programa de Inovação do Sebrae Tocantins |
+| **Hildebrando Silva dos Reis** | Agente Local de Inovação — ELI/Palmas (SEBRAE Tocantins) |
+| **Augusto César Rodrigues Santos** | Apoio Sebrae/Estagiário |
 
-Agradecemos aos três por dedicarem seu tempo e sua experiência a estes estudantes. Suas observações contribuem para o crescimento dos projetos.
+<a name="banca-avaliadora"></a>
+### 8.2. Banca Avaliadora
+
+A avaliação dos projetos apresentados no Startup-SE contou com três profissionais convidados, com experiência nas áreas de tecnologia, inovação, empreendedorismo e negócios.
+
+| Nome | Atuação | Função |
+|---|---|---|
+| **Divino Eterno Silva** | CEO da DIX Digital; especialista em negócios digitais, inteligência artificial, estratégia e escalonamento. | Avaliador |
+| **Edglei Rodrigues** | Analista Técnico do Sebrae Tocantins; especialista em inovação, design estratégico e propriedade intelectual. | Avaliador |
+| **João Nascimento** | Fundador e CTO da Impeto AI; Diretor de Inovação e Tecnologia da Innovagro. | Avaliador |
+
+Agradecemos aos profissionais do **SEBRAE Tocantins** pelo apoio, acompanhamento e contribuição ao longo da jornada, bem como aos integrantes da banca avaliadora pela disponibilidade e pelas considerações apresentadas. Suas experiências e orientações contribuíram para o desenvolvimento e o aprimoramento dos projetos.
 
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
@@ -865,4 +887,5 @@ Agradecemos aos três por dedicarem seu tempo e sua experiência a estes estudan
 <p align="center">
   <img src="assets/images/rodape.svg" alt="Projeto de Sistemas — 2026/2 · UFT · Câmpus de Palmas · Bacharelado em Ciência da Computação" width="100%">
 </p>
+
 </div>
