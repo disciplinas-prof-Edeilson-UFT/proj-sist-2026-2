@@ -1,339 +1,206 @@
-<a name="readme-top"></a>
+🚀 Projeto de Sistemas — 2026/1
 
-<div align="center">
+Universidade Federal do Tocantins (UFT) · Câmpus de Palmas
+Bacharelado em Ciência da Computação
 
-<p align="center">
-  <img src="assets/images/cabecalho.svg" alt="Projeto de Sistemas — 2026/2 · UFT · Câmpus de Palmas · Bacharelado em Ciência da Computação" width="100%">
-</p>
+🧭 Sumário
+📘 Sobre a Disciplina
+👤 Professor Responsável
+📰 Notícias e Reconhecimentos
+🏆 Participação em Competições e Eventos
+🎤 Mentorias e Apresentação de Pitch
+💡 Projeto de Sistemas
+🛠 Projetos Desenvolvidos
+Grupo 1 — Nome do Projeto
+[Grupo 2 — Obra Circular](#grupo-2-obra-circular)
+Grupo 3 — Nome do Projeto
+Grupo 4 — Nome do Projeto
+Grupo 5 — Nome do Projeto
+Grupo 6 — Nome do Projeto
+🤝 Parceiros e Apoio Institucional
+⭐ Registros e Fotografias
+💬 Relatos dos Alunos
+📂 Documentos Importantes
+1. 📘 Sobre a Disciplina
 
-</div>
+A disciplina Projeto de Sistemas integra a formação dos estudantes do curso de Bacharelado em Ciência da Computação da Universidade Federal do Tocantins (UFT), Câmpus de Palmas.
 
----
+A proposta da disciplina é proporcionar uma experiência prática de concepção, planejamento, desenvolvimento e validação de sistemas, incentivando os estudantes a identificar problemas, compreender as necessidades dos usuários e elaborar soluções tecnológicas com potencial de aplicação real.
 
-## 🧭 Sumário
-
-| # | Seção |
-|---|---|
-| 1️⃣ | [Sobre a Disciplina](#secao-1) |
-| 2️⃣ | [Professor Responsável](#secao-2) |
-| 3️⃣ | [Notícias e Reconhecimentos](#secao-3) |
-| 4️⃣ | [Participação e Conquistas na Competição Supernova Sebrae](#secao-4) |
-| 5️⃣ | [Treinamento de Pitch com Feedback do SEBRAE](#secao-5) |
-| 6️⃣ | [Startup-SE](#secao-6) |
-| 7️⃣ | [Projetos Desenvolvidos](#secao-7) |
-| ↳ | [Grupo 1 — Mech: Assistência veicular](#grupo-1) |
-| ↳ | [Grupo 2 — Obra Circular 🥈](#grupo-2) |
-| ↳ | [Grupo 3 — ReviraApp](#grupo-3) |
-| ↳ | [Grupo 4 — SaveYourTime](#grupo-4) |
-| ↳ | [Grupo 5 — The Instrumentalist 🥉](#grupo-5) |
-| ↳ | [Grupo 6 — Aluma 🥇](#grupo-6) |
-| ↳ | [Grupo 7 — Constructo](#grupo-7) |
-| 8️⃣ | [Banca avaliadora](#secao-8) |
-| 9️⃣ | [Registros e Fotografias](#secao-9) |
-| 🔟 | [Relatos dos Alunos](#secao-10) |
-| 1️⃣1️⃣ | [Documentos Importantes](#secao-11) |
-
----
-
-<a name="secao-1"></a>
-## 1. 📘 Sobre a Disciplina
-
-A disciplina **Projeto de Sistemas** integra a formação dos estudantes do curso de Bacharelado em Ciência da Computação da Universidade Federal do Tocantins (UFT), Câmpus de Palmas.
-
-A proposta é proporcionar uma experiência prática de concepção, planejamento, desenvolvimento e validação de sistemas, incentivando os estudantes a identificar problemas, compreender as necessidades dos usuários e elaborar soluções tecnológicas com potencial de aplicação real.
-
-Durante o semestre, os grupos trabalham na construção de projetos que envolvem aspectos técnicos do desenvolvimento de software, inovação, organização de equipes e viabilidade das soluções propostas.
+Durante o semestre, os grupos trabalham na construção de projetos que envolvem tanto os aspectos técnicos do desenvolvimento de software quanto os aspectos relacionados à inovação, à organização de equipes e à viabilidade das soluções propostas.
 
 Entre as atividades desenvolvidas, destacam-se a identificação de problemas, o levantamento de requisitos, a definição de funcionalidades, a prototipação, a implementação, os testes, a documentação e a apresentação dos resultados.
 
-A disciplina também incentiva competências relacionadas à comunicação, ao trabalho em equipe, à criatividade, à liderança e à resolução de problemas, aproximando a formação acadêmica das práticas profissionais.
+A disciplina também incentiva o desenvolvimento de competências relacionadas à comunicação, ao trabalho em equipe, à criatividade, à liderança e à resolução de problemas, aproximando a formação acadêmica das práticas profissionais.
 
-### 🎯 Objetivos
-
-- Aplicar os conhecimentos adquiridos ao longo do curso no desenvolvimento de sistemas.
-- Identificar problemas e propor soluções tecnológicas relevantes.
-- Desenvolver habilidades de planejamento, organização e gestão de projetos.
-- Estimular a colaboração e a divisão de responsabilidades entre os integrantes.
-- Praticar a documentação, a apresentação e a validação das soluções desenvolvidas.
-- Incentivar a inovação e o contato com demandas reais da sociedade e do mercado.
-
-<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
-
----
-
-<a name="secao-2"></a>
-## 2. 👤 Professor Responsável
-
-### Edeilson Milhomem da Silva
+🎯 Objetivos
+Aplicar os conhecimentos adquiridos ao longo do curso no desenvolvimento de sistemas.
+Identificar problemas e propor soluções tecnológicas relevantes.
+Desenvolver habilidades de planejamento, organização e gestão de projetos.
+Estimular a colaboração e a divisão de responsabilidades entre os integrantes.
+Praticar a documentação, a apresentação e a validação das soluções desenvolvidas.
+Incentivar a inovação e o contato com demandas reais da sociedade e do mercado.
+2. 👤 Professor Responsável
+Edeilson Milhomem da Silva
 
 O professor Edeilson Milhomem da Silva é doutor em Ciência da Computação e docente do curso de Bacharelado em Ciência da Computação da UFT.
 
 Atua na promoção de iniciativas que aproximam a academia do mercado, com foco em inovação, empreendedorismo tecnológico e engenharia de software.
 
-Em 2026, recebeu do SEBRAE o prêmio **Professor Empreendedor**. É coautor do livro *Sistemas Colaborativos*, obra reconhecida nacionalmente na área e premiada com o terceiro lugar no Prêmio Jabuti 2012, na categoria Tecnologia e Informática.
+Em 2026, recebeu do SEBRAE o prêmio Professor Empreendedor. É coautor do livro Sistemas Colaborativos, obra reconhecida nacionalmente na área e premiada com o terceiro lugar no Prêmio Jabuti 2012, na categoria Tecnologia e Informática.
 
 Também é cofundador do Movimento Startup Tocantins, iniciativa voltada ao fortalecimento do ecossistema de inovação e empreendedorismo no estado do Tocantins.
 
 Coordena o Laboratório EPIC de Aprendizagem Colaborativa, espaço dedicado à inovação, às metodologias ativas e ao desenvolvimento de competências empreendedoras. No EPIC, lidera projetos voltados à criação de soluções tecnológicas alinhadas às demandas reais da sociedade e do setor produtivo.
 
-<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
+3. 📰 Notícias e Reconhecimentos
+
+Espaço destinado à divulgação de notícias, publicações institucionais, eventos acadêmicos, reconhecimentos e outras iniciativas relacionadas à disciplina e aos projetos desenvolvidos.
+
+3.1. 📣 Notícia ou publicação institucional
+Informação	Conteúdo
+Título	Título da notícia
+Data	Data da publicação
+Fonte	Nome do portal ou instituição
+Descrição	Resumo da publicação
+Link	Acessar notícia
+3.2. 🎬 Divulgação nas redes sociais
+
+Descrição: Insira um resumo da publicação, campanha ou vídeo relacionado à disciplina.
+
+🔗 Link: Acessar publicação
+
+4. 🏆 Participação em Competições e Eventos
+
+Esta seção reúne informações sobre a participação dos projetos em competições, feiras, eventos acadêmicos, demonstrações públicas e iniciativas de inovação e empreendedorismo.
+
+4.1. 📅 Participação em eventos
+Evento: Nome do evento.
+Data: Data de realização.
+Local: Local do evento.
+Projetos participantes: Identificação dos grupos envolvidos.
+Descrição: Resumo da participação e dos resultados alcançados.
+4.2. 🥇 Premiações e reconhecimentos
+Colocação ou reconhecimento	Projeto	Evento
+A definir	Nome do projeto	Nome do evento
+A definir	Nome do projeto	Nome do evento
+A definir	Nome do projeto	Nome do evento
+
+Preencha esta tabela somente quando houver resultados confirmados.
+
+5. 🎤 Mentorias e Apresentação de Pitch
+
+Ao longo da disciplina, esta seção documentará atividades de mentoria, apresentações de propostas, sessões de feedback e treinamentos destinados ao aprimoramento dos projetos.
+
+Essas atividades contribuem para o desenvolvimento da capacidade de comunicação dos estudantes, permitindo que apresentem suas soluções, expliquem os problemas identificados, demonstrem os benefícios das propostas e recebam sugestões de melhoria.
+
+📸 Registros das atividades
+
+Descrição da atividade: Insira informações sobre a atividade realizada, seus objetivos, os participantes e os principais aprendizados.
+
+6. 💡 Projeto de Sistemas
+
+A disciplina propõe o desenvolvimento de projetos que integrem conhecimentos técnicos, planejamento e compreensão das necessidades dos usuários.
+
+Cada grupo deverá apresentar sua solução, descrevendo o problema que pretende resolver, o público-alvo, os objetivos do sistema, suas principais funcionalidades e as tecnologias utilizadas.
+
+Os projetos também poderão ser apresentados por meio de demonstrações, vídeos, protótipos, apresentações técnicas e outros materiais que permitam compreender o processo de desenvolvimento e os resultados alcançados.
+
+📌 Etapas do desenvolvimento
+Identificação do problema e definição da proposta.
+Levantamento e análise de requisitos.
+Planejamento e organização das atividades.
+Modelagem e prototipação da solução.
+Implementação e integração dos componentes.
+Testes, validação e melhorias.
+Documentação e apresentação final.
+7. 🛠 Projetos Desenvolvidos
+
+Esta seção apresenta os projetos desenvolvidos pelos grupos durante a disciplina Projeto de Sistemas — 2026/1.
+
+Cada projeto deverá conter uma descrição, os integrantes da equipe, os recursos tecnológicos utilizados e os links para o repositório, a demonstração e a documentação produzida.
+
+7.1. 🚀 Grupo 1 — Nome do Projeto
+
+Descrição do projeto
+
+Apresente o sistema desenvolvido, explicando o problema identificado, a solução proposta, o público-alvo e as principais funcionalidades.
+
+🎯 Objetivos e funcionalidades
+
+Funcionalidade principal do sistema.
+Funcionalidade secundária.
+Recursos adicionais oferecidos aos usuários.
+
+💻 Tecnologias utilizadas
+
+Tecnologia 1 · Tecnologia 2 · Tecnologia 3
+
+👥 Integrantes
+
+Nome	GitHub
+Nome do integrante 1	@usuario
+Nome do integrante 2	@usuario
+Nome do integrante 3	@usuario
+Nome do integrante 4	@usuario
+
+📦 Repositório
+
+🔗 Acessar repositório do projeto
+
+📑 Documentação e demonstrações
+
+Recurso	Link
+Landing page / Sistema	Acessar página
+Repositório oficial	Acessar repositório
+Vídeo demonstrativo	Assistir ao vídeo
+Apresentação do projeto	Ver apresentação
+Documentação técnica	Acessar documentação
+
+📸 Registro da equipe
+
+Insira aqui a fotografia ou o registro da equipe.
 
 ---
 
-<a name="secao-3"></a>
-## 3. 📰 Notícias e Reconhecimentos
-<table>
-  <tr>
-    <td width="40%" align="center">
-      <img src="assets/images/noticias/noticias-1.png" alt="Descrição da imagem" width="300">
-    </td>
-    <td valign="middle">
-      <h3>📣 Convite — StartupSE 2026/2</h3>
-      <p>
-        <code>📅 2026/2</code> · <code>📷 Instagram</code>
-      </p>
-      <p>
-        O Câmpus UFT Palmas publicou nas redes sociais o convite de participação para o <strong>StartupSE 2026/2</strong>.
-      </p>
-      <a href="https://www.instagram.com/p/DgfPoZ-qLOF/?bqrl=amhlM3o4dTlqYXpo">
-        <img src="https://img.shields.io/badge/VER%20NO%20INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Ver no Instagram">
-      </a>
-    </td>
-  </tr>
-</table>
+<a id="grupo-2-obra-circular"></a>
 
-<table>
-  <tr>
-    <td width="40%" align="center">
-      <img src="assets/images/noticias/noticias-2.png" alt="Estudantes da UFT no Startup-SE Demo Day, no auditório do Sebrae Tocantins" width="300">
-    </td>
-    <td valign="middle">
-      <h3>🚀 Estudantes da UFT apresentam soluções inovadoras no Startup-SE Demo Day</h3>
-      <p>
-        <code>📅 2026</code> · <code>🌐 Sebrae Tocantins</code> · <code>🏷️ Cultura Empreendedora</code>
-      </p>
-      <p>
-        O <strong>Sebrae Tocantins</strong> divulgou a iniciativa realizada em parceria com a UFT, que reconhece projetos de jovens que vivenciaram práticas de inovação e empreendedorismo durante o <strong>Startup-SE Demo Day</strong>.
-      </p>
-      <a href="https://to.agenciasebrae.com.br/cultura-empreendedora/estudantes-da-uft-apresentam-solucoes-inovadoras-no-startup-se-demo-day/">
-        <img src="https://img.shields.io/badge/LER%20NOT%C3%8DCIA-2E7D32?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ler notícia">
-      </a>
-    </td>
-  </tr>
-</table>
-
-<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
-
----
-
-<a name="secao-4"></a>
-## 4. 🏆 Participação e Conquistas na Competição Supernova Sebrae
-
-Os projetos de startups desenvolvidos participaram da competição Sebrae Supernova. O Sebrae Supernova é um programa do Sebrae, em parceria com o Ministério da Educação (MEC), que objetiva ensinar a transformar ideias acadêmicas em negócios de alto impacto.
-
-<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
-
----
-
-<a name="secao-5"></a>
-## 5. 🎯 Treinamento de Pitch com Feedback do SEBRAE
-
-Durante a disciplina, as equipes foram ao **SEBRAE Tocantins** para ensaiar o pitch de seus negócios diante de uma banca avaliadora. Cada grupo apresentou sua solução, ouviu os comentários dos avaliadores sobre acertos e pontos a melhorar e saiu do encontro com orientações práticas para ajustar o projeto.
-
-Esse ensaio serviu de preparação para a apresentação final no **Startup-SE** e mostrou, na prática, a parceria entre o **SEBRAE Tocantins** e a **UFT** no incentivo ao empreendedorismo acadêmico.
-
-### 📸 Registros
-
-<p align="center">
-  <img src="assets/images/treinamento/treinamento-1.jpeg" alt="Foto da turma no treinamento de pitch no SEBRAE" width="600">
-</p>
-
-<p align="center">
-  <img src="assets/images/treinamento/treinamento-2.jpeg" alt="Treinamento de pitch no SEBRAE - registro 2" width="400">
-  <img src="assets/images/treinamento/treinamento-3.jpeg" alt="Treinamento de pitch no SEBRAE - registro 3" width="400">
-</p>
-
-<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
-
----
-
-<a name="secao-6"></a>
-## 6. 💡 Startup-SE
-
-O **Startup-SE** é o evento de apresentação final dos projetos da disciplina **Projeto de Sistemas**. Nele, os grupos mostram as startups que desenvolveram ao longo do semestre diante de uma banca avaliadora, em uma iniciativa realizada em parceria entre a **UFT** e o **SEBRAE Tocantins**.
-
-O evento reúne o que foi construído durante a disciplina: a identificação de um problema real, a solução tecnológica, o modelo de negócio e a apresentação do pitch. Antes da apresentação final, as equipes passaram pelo [treinamento de pitch no SEBRAE](#secao-5) e receberam orientações para ajustar seus projetos.
-
-A [banca avaliadora](#secao-8) foi formada por três profissionais da área de inovação e tecnologia, que avaliaram as apresentações e deram retorno a cada grupo.
-
-### 🏆 Ganhadores
+### 7.2. ♻️ Grupo 2 — Obra Circular
 
 <table align="center">
   <tr>
-    <th align="center" width="20%">Colocação</th>
-    <th align="left">StartUP</th>
-  </tr>
-  <tr>
     <td align="center">
-      <img src="assets/images/medalhas/medalha-ouro.png" alt="Medalha de ouro" width="64"><br>
-      <strong>1º lugar</strong>
-    </td>
-    <td valign="middle">
-      <a href="#grupo-6"><strong>Aluma</strong></a><br>
-      <em>A IA que ensina a pensar.</em>
+      <img src="assets/grupo-2/Obra%20Circular_%20Constru%C3%A7%C3%A3o%20Sustent%C3%A1vel.png" alt="Obra Circular — compra e venda de materiais de construção" width="640">
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="assets/images/medalhas/medalha-prata.png" alt="Medalha de prata" width="64"><br>
-      <strong>2º lugar</strong>
-    </td>
-    <td valign="middle">
-      <a href="#grupo-2"><strong>Obra Circular</strong></a><br>
-      <em>Construir também é reaproveitar.</em>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="assets/images/medalhas/medalha-bronze.png" alt="Medalha de bronze" width="64"><br>
-      <strong>3º lugar</strong>
-    </td>
-    <td valign="middle">
-      <a href="#grupo-5"><strong>The Instrumentalist</strong></a><br>
-      <em>Aprender música é aprender a dizer o que se sente.</em>
+      <strong>Obra Circular</strong><br>
+      <sub>Construir também é reaproveitar.</sub>
     </td>
   </tr>
 </table>
 
-Parabéns aos três grupos premiados e a todas as equipes que levaram seus projetos ao palco. Cada startup apresentada é resultado de um semestre de trabalho, e o conjunto delas mostra o que a parceria entre universidade e mercado pode produzir.
-
-<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
-
----
-
-<a name="secao-7"></a>
-## 7. 🛠 Projetos Desenvolvidos
-
-Esta seção apresenta os projetos desenvolvidos pelos grupos durante a disciplina **Projeto de Sistemas — 2026/2**.
-
-Cada projeto contém uma descrição da solução, suas principais funcionalidades, as tecnologias utilizadas, os integrantes da equipe e os links para o repositório, a demonstração e a documentação produzida.
-
-<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
-
----
-
-<a name="grupo-1"></a>
-### 7.1. ♻️ StartUP Mech: Assistência veicular
-
-<div align="center">
-  <img src="assets/grupo-1/Logo-Mech-old.jpeg" alt="Mech: Assistência veicular" width="400">
-
-  **Mech: Assistência veicular**
-</div>
-
 <p align="center">
-  <a href="https://github.com/viniciussdudu/Ortoo-Assistencia-veicular"><strong>Explorar o repositório</strong></a>
+  <a href="https://github.com/joseguifs/obraCircular"><strong>Explorar o repositório</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/viniciussdudu/Ortoo-Assistencia-veicular/blob/main/Docs/Como_Executar.md">Executar o projeto</a>
+  <a href="https://github.com/joseguifs/obraCircular#primeira-configuração">Executar o projeto</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/viniciussdudu/Ortoo-Assistencia-veicular/blob/main/Docs/Guia_Tecnico.md">Documentação técnica</a>
+  <a href="https://github.com/joseguifs/obraCircular/blob/HEAD/backend/README.md">Documentação técnica</a>
 </p>
 
-#### 🛞 Sobre o projeto
+#### 🌱 Sobre o projeto
 
-Mech: Assistência veicular é uma plataforma de assistência veicular sob demanda que conecta, por meio da geolocalização, pessoas que enfrentam imprevistos durante seus trajetos a prestadores de serviços próximos.
+O **Obra Circular** é um marketplace de compra e venda de materiais de construção. Conectamos quem tem materiais e sobras de obras a quem precisa deles para construir ou reformar, incentivando o reaproveitamento e o acesso a preços mais acessíveis.
 
-#### 🧭 Da solicitação ao atendimento
-
-| Etapa | O que o sistema oferece |
-|---|---|
-| **01 · Criar uma conta** | Cadastro, autenticação via JWT e gerenciamento de perfis (Motorista/Cliente e Mecânico/Prestador) com validação de documentos (CPF/CNPJ). |
-| **02 · Oferta de serviços** | Gerenciamento de serviços e categorias prestadas (guincho, mecânica, troca de pneu, etc.), com definição de valores e raio de atendimento em km. |
-| **03 · Localização e chamada** | Monitoramento via GPS em tempo real, busca de prestadores por categoria no mapa e criação de solicitações de socorro com coordenadas de origem. |
-| **04 · Pagamento e aceite** | Checkout integrado com suporte a PIX, Cartão (Stripe) e Dinheiro; liberação de aceite de chamados e canal de chat direto entre cliente e mecânico. |
-| **05 · Acompanhamento em tempo real** | Linha do tempo do status do atendimento (*Pendente*, *Aceito*, *A caminho*, *Em atendimento*, *Concluído*) com rastreamento do mecânico no mapa até a finalização. |
-
-**Gestão da plataforma:** painel e APIs para controle de solicitações, conciliação de transações e atualização de disponibilidades dos prestadores em tempo real.
-
-#### 🛠️ Tecnologias
-
-| Camada | Tecnologias utilizadas |
-|---|---|
-| **Interface (Mobile)** | `React Native` · `Expo` · `Expo Router` · `TypeScript` · `React Native Maps` |
-| **API Backend** | `Node.js` · `Express` · `JWT` · `REST API` |
-| **Banco de dados** | `MySQL` |
-| **Pagamentos** | `Stripe API` (Cartões) · `PIX / Dinheiro` |
-| **Serviços e Geolocalização** | `Expo Location` · `Fetch API` |
-
-#### 👥 Nossa equipe
-
-| Integrante | GitHub |
-|---|---|
-| **Vinicius Silveira** | [@viniciussdudu](https://github.com/viniciussdudu) |
-| **Klaus Henrique** | [@Klaus1215](https://github.com/Klaus1215) |
-| **Daniel Vinicius** | [@DrEggman00](https://github.com/DrEggman00) |
-| **Arthur Bispo** | [@bispo047](https://github.com/bispo047) |
-| **Thiago Soares** | [@Soares314](https://github.com/Soares314) |
-| **Samara Coelho** | [@SamaraCdS-UFT](https://github.com/SamaraCdS-UFT) |
-
-#### 📚 Conheça o sistema
-
-| Recurso | Onde acessar |
-|---|---|
-| **Código-fonte** | [Repositório oficial](https://github.com/viniciussdudu/Ortoo-Assistencia-veicular) |
-| **Vídeo do pitch Desafio Supernova** | [Assistir ao pitch](https://www.youtube.com/watch?v=LCB_4JCf6Do) |
-| **Landing page** | Link a disponibilizar |
-| **Configuração e execução local** | [Guia de instalação](https://github.com/viniciussdudu/Ortoo-Assistencia-veicular/blob/main/Docs/Como_Executar.md) |
-| **Apresentação comercial** | Link a disponibilizar |
-| **Apresentação técnica** | Link a disponibilizar |
-| **APK do projeto** | [Mech: Assistência veicular](https://github.com/viniciussdudu/Ortoo-Assistencia-veicular/releases/tag/V1.0.0) |
-
-<details>
-  <summary><strong>🎬 Apresentação e demonstração</strong></summary>
-
-  Vídeo demonstrativo e apresentação do projeto: **a disponibilizar**.
-</details>
-
-#### 📸 Registro da equipe
-
-> **Espaço reservado para a foto do grupo.**
->
-> O registro da equipe Mech será adicionado aqui.
-
-<!-- Ao adicionar a foto em assets/grupo-1/, substitua o aviso acima pela imagem:
-![Equipe Mech](assets/grupo-1/equipe.jpg)
--->
-
-<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
-
----
-
-<a name="grupo-2"></a>
-### 7.2. ♻️ StartUP Obra Circular
-
-<div align="center">
-  <img src="assets/grupo-2/Obra%20Circular_%20Constru%C3%A7%C3%A3o%20Sustent%C3%A1vel.png" alt="Obra Circular" width="200">
-
-  **Obra Circular**
-
-  *Construir também é reaproveitar.*
-
-  <img src="assets/images/medalhas/medalha-prata.png" alt="Medalha de prata" width="56"><br>
-  **🏆 2º lugar no Startup-SE**
-</div>
-
-#### 📝 Sobre o projeto
-
-O **Obra Circular** é um marketplace de compra e venda de materiais de construção. Conecta quem tem materiais e sobras de obras a quem precisa deles para construir ou reformar, incentivando o reaproveitamento e o acesso a preços mais acessíveis.
-
-A plataforma atende pessoas em obras ou reformas, profissionais e empresas da construção civil, reunindo anúncios, compras e acompanhamento de pedidos em um só lugar.
+A plataforma atende **pessoas em obras ou reformas, profissionais e empresas da construção civil**, reunindo anúncios, compras e acompanhamento de pedidos em um só lugar.
 
 > **Nosso propósito:** manter materiais em circulação, reduzir o desperdício e estimular a economia circular na construção.
 
 #### 🧭 Da publicação à entrega
 
 | Etapa | O que o sistema oferece |
-|---|---|
+| :--- | :--- |
 | **01 · Criar uma conta** | Cadastro, autenticação e gerenciamento de perfil e endereços. |
 | **02 · Anunciar materiais** | Publicação e gestão de anúncios com fotos, categorias, preços e quantidades disponíveis. |
 | **03 · Encontrar o que precisa** | Busca com filtros, detalhes dos materiais e perguntas e respostas com vendedores. |
@@ -345,524 +212,241 @@ A plataforma atende pessoas em obras ou reformas, profissionais e empresas da co
 #### 🛠️ Tecnologias
 
 | Camada | Tecnologias utilizadas |
-|---|---|
+| :--- | :--- |
 | **Interface** | `React 19` · `TypeScript` · `Vite` · `React Router` |
 | **API** | `Python` · `FastAPI` · `SQLAlchemy assíncrono` · `Pydantic` · `Alembic` |
 | **Banco de dados** | `PostgreSQL` |
 | **Pagamentos** | `Mercado Pago Checkout Pro` |
 | **Qualidade e testes** | `Pytest` · `Ruff` · `mypy` · `Vitest` · `Testing Library` · `Oxlint` |
 
-#### 👥 Integrantes
+#### 👥 Nossa equipe
 
 | Integrante | GitHub |
-|---|---|
+| :--- | :--- |
 | **José Guilherme Ferreira** | [@joseguifs](https://github.com/joseguifs) |
 | **Breno Borges** | [@Brenoborgesbr](https://github.com/Brenoborgesbr) |
 | **Mario Felipe** | [@Mario-FelipeBN](https://github.com/Mario-FelipeBN) |
 | **Matheus Felipe** | [@MatheusF-del](https://github.com/MatheusF-del) |
 
-#### 📦 Repositório e documentação
+#### 📚 Conheça o sistema
 
-| Recurso | Link |
-|---|---|
+| Recurso | Onde acessar |
+| :--- | :--- |
+| **Landing page** | Link a disponibilizar |
 | **Código-fonte** | [Repositório oficial](https://github.com/joseguifs/obraCircular) |
-| **Configuração e execução** | [Guia de instalação](https://github.com/joseguifs/obraCircular#primeira-configuração) |
-| **Backend** | [Documentação da API](https://github.com/joseguifs/obraCircular/blob/HEAD/backend/README.md) |
-| **Frontend** | [Documentação da interface](https://github.com/joseguifs/obraCircular/blob/HEAD/frontend/README.md) |
-| **Landing page** | Link a disponibilizar |
+| **Configuração e execução local** | [Guia de instalação](https://github.com/joseguifs/obraCircular#primeira-configuração) |
+| **Backend** | [API, configuração e funcionalidades](https://github.com/joseguifs/obraCircular/blob/HEAD/backend/README.md) |
+| **Frontend** | [Interface, navegação e execução](https://github.com/joseguifs/obraCircular/blob/HEAD/frontend/README.md) |
+
+<details>
+  <summary><strong>🎬 Apresentação e demonstração</strong></summary>
+
+Vídeo demonstrativo e apresentação do projeto: **a disponibilizar**.
+
+</details>
 
 #### 📸 Registro da equipe
 
-*Adicione aqui a fotografia da equipe Obra Circular.*
+> **Espaço reservado para a foto do grupo.**
+>
+> O registro da equipe Obra Circular será adicionado aqui.
 
-<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
-
----
-
-<a name="grupo-3"></a>
-### 7.3. ♻️ StartUP ReviraApp
-
-<div align="center">
-  <img src="assets/grupo-3/quatiMagnifico.png" alt="ReviraApp" width="200">
-
-  **ReviraApp**
-
-  *O lixo só é lixo quando não tem destino.*
-</div>
-
-<p align="center">
-  <a href="https://github.com/antoniotrauthmann/revira_app_ps"><strong>Explorar o repositório</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/antoniotrauthmann/revira_app_ps#como-rodar-o-projeto">Executar o projeto</a>
-</p>
-
-#### 📝 Sobre o projeto
-
-O **ReviraApp** é um conjunto de soluções voltado à gestão de resíduos recicláveis nas cidades brasileiras. A proposta integra um aplicativo de celular a pontos de coleta inteligentes: máquinas que identificam o material depositado, compactam os resíduos e creditam pontos diretamente na conta do usuário. Os pontos acumulados podem ser trocados por cupons de desconto ou convertidos em dinheiro.
-
-O aplicativo também reúne um mapa interativo dos pontos de coleta e um marketplace para a negociação de materiais recicláveis entre usuários. A plataforma trabalha com quatro materiais: garrafas PET, latas de alumínio, vidro e papel.
-
-> **Nosso propósito:** dar destino ao que hoje é descartado, transformando resíduos recicláveis em benefícios para a população e em matéria-prima para a indústria.
-
-#### 🧭 Do descarte à recompensa
-
-| Etapa | O que o sistema oferece |
-|---|---|
-| **01 · Criar uma conta** | Cadastro, autenticação e gerenciamento de perfil e endereços, com recuperação de senha por código enviado por e-mail. |
-| **02 · Encontrar um ponto de coleta** | Mapa interativo com os pontos de coleta da cidade atual ou de outras cidades, com filtro por material, disponível no celular e no navegador. |
-| **03 · Depositar o material** | Nos pontos de coleta, as máquinas identificam o material reciclável, compactam os resíduos e creditam os pontos na conta do usuário. |
-| **04 · Acompanhar e resgatar** | Monitoramento de pontos, cupons e valores recebidos, com troca dos pontos por cupons de desconto ou dinheiro. |
-| **05 · Negociar materiais** | Marketplace para anunciar, comprar e vender lotes de recicláveis, com chat entre usuários, favoritos e avaliação de vendedores. |
-
-#### 🎯 Público-alvo
-
-O ReviraApp atende pessoas de todas as idades, com foco em jovens e adultos de 18 a 59 anos que valorizam práticas sustentáveis e desejam reduzir o volume de resíduos descartados que poderiam retornar à cadeia produtiva. A iniciativa busca estimular uma sociedade mais comprometida com o meio ambiente.
-
-#### 💡 Proposta de valor
-
-| Público | Benefícios |
-|---|---|
-| **Cidadãos e consumidores** | Transformação dos recicláveis do dia a dia em benefícios financeiros diretos, como saldo em dinheiro ou cupons de desconto, com praticidade para localizar pontos de coleta no mapa ou negociar lotes acumulados pelo aplicativo. |
-| **Pequenos comércios e empresas** | Redução de custos com o descarte de resíduos, como papelão, plástico e metais, e monetização de estoques parados por meio da venda direta no marketplace, além da possibilidade de atrair novos clientes oferecendo cupons de desconto na plataforma. |
-| **Catadores, cooperativas e indústrias recicladoras** | Acesso constante, previsível e rastreável a matéria-prima já triada, tanto pela negociação direta no aplicativo quanto pela coleta consolidada e compactada nas máquinas, reduzindo a ociosidade operacional e ampliando a margem de lucro. |
-
-**Possíveis parceiros:** cooperativas de reciclagem e associações de catadores; indústrias recicladoras e sucateiros; supermercados, shoppings e redes varejistas; prefeituras e secretarias municipais de meio ambiente; ONGs ambientais e instituições de ensino, como a UFT.
-
-#### 🛠️ Tecnologias
-
-| Camada | Tecnologias utilizadas |
-|---|---|
-| **Interface (Mobile / Web)** | `React Native` · `Expo SDK 57` · `Expo Router` · `TypeScript` · `React Native Maps` · `Leaflet` |
-| **API Backend** | `Node.js` · `Express` · `REST API` · `bcrypt` · `Nodemailer` |
-| **Banco de dados** | `MySQL` · `XAMPP` |
-| **Serviços e Geolocalização** | `Expo Location` · `Expo Notifications` · `Expo Image Picker` · `OpenStreetMap` |
-
-#### 👥 Integrantes
-
-| Integrante | GitHub |
-|---|---|
-| **Gabriel Henrique** | [@GabrielColdebella](https://github.com/GabrielColdebella) |
-| **Hiago Freitas** | [@HiagoFreitas0](https://github.com/HiagoFreitas0) |
-| **Samuel Felipe** | [@felipe-sena39](https://github.com/felipe-sena39) |
-| **Antônio Andrade** | [@antoniotrauthmann](https://github.com/antoniotrauthmann) |
-| **João Igor** | [@JIgor08](https://github.com/JIgor08) |
-
-#### 📦 Repositório e documentação
-
-| Recurso | Link |
-|---|---|
-| **Código-fonte** | [Repositório oficial](https://github.com/antoniotrauthmann/revira_app_ps) |
-| **Configuração e execução local** | [Guia de instalação](https://github.com/antoniotrauthmann/revira_app_ps#como-rodar-o-projeto) |
-| **Documentação técnica** | Link a disponibilizar |
-| **Landing page** | Link a disponibilizar |
-| **Apresentação do pitch** | Material a disponibilizar |
-| **Apresentação técnica** | Material a disponibilizar |
-
-#### 📸 Registro da equipe
-
-*Adicione aqui a fotografia da equipe ReviraApp.*
-
-<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
+<!-- Ao adicionar a foto em assets/grupo-2/, substitua o aviso acima pela imagem:
+![Equipe Obra Circular](assets/grupo-2/equipe.jpg)
+-->
 
 ---
 
-<a name="grupo-4"></a>
-### 7.4. ⏳ StartUP SaveYourTime
+7.3. 🚀 Grupo 3 — Nome do Projeto
 
-<div align="center">
-  <img src="assets/grupo-4/SaveYourTime_Logo.png" alt="SaveYourTime" width="400">
+Descrição do projeto
 
-  **SaveYourTime**
+Apresente o sistema, seu propósito, o público-alvo e as principais funcionalidades.
 
-  *Porque o seu tempo é o único bem que não dá para parcelar.*
-</div>
+🎯 Objetivos e funcionalidades
 
-<p align="center">
-  <a href="https://github.com/vitoriamrfontana/SaveYourTime"><strong>Explorar o repositório</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://vitoriamrfontana.github.io/SaveYourTime/"><strong>Landing Page</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://youtu.be/LXorLPfFsuA">Vídeo Pitch</a>
-  &nbsp;·&nbsp;
-  <a href="assets/grupo-4/apk/SaveYourTime.apk">Baixar APK</a>
-</p>
+Funcionalidade principal do sistema.
+Funcionalidade secundária.
+Recursos adicionais oferecidos aos usuários.
 
-#### 📝 Sobre o projeto
+💻 Tecnologias utilizadas
 
-O **SaveYourTime** é um aplicativo mobile voltado para gestão financeira comportamental e consumo consciente. Em vez de se limitar a planilhas tradicionais de receitas e despesas, o sistema traduz o valor monetário de produtos e desejos de compra em **horas de trabalho (horas de suor)** necessárias para quitá-los, conscientizando o usuário sobre o impacto real de cada gasto na sua vida e no seu tempo livre.
+Tecnologia 1 · Tecnologia 2 · Tecnologia 3
 
-A plataforma atua na prevenção de compras por impulso, no combate ao desperdício financeiro e no planejamento de longo prazo, reunindo inteligência comportamental, quarentena reflexiva de gastos e acompanhamento de metas em um só lugar.
+👥 Integrantes
 
-> **Nosso propósito:** transformar preços em tempo de vida e ajudar pessoas a conquistarem liberdade financeira por meio do consumo consciente.
+Nome	GitHub
+Nome do integrante 1	@usuario
+Nome do integrante 2	@usuario
+Nome do integrante 3	@usuario
+Nome do integrante 4	@usuario
 
-#### 🧭 Funcionalidades
+📑 Links do projeto
 
-| Módulo | O que o sistema oferece |
-|---|---|
-| **01 · Conversor de Horas de Suor** | Converte o valor de produtos em horas úteis de trabalho e calcula o *Financial Health Score* do usuário. |
-| **02 · Quarentena e Cooldown (48h a 30d)** | Período de reflexão para desejos imediatos, com motor preditivo de risco de impulso, quiz reflexivo e Modo Pânico antirrecaída. |
-| **03 · Detox de Assinaturas + CDI** | Rastreamento de mensalidades recorrentes, custo real por uso, detecção de serviços concorrentes e projeção líquida no CDI do Banco Central. |
-| **04 · 3 Potes (Regra 50-30-20)** | Divisão orçamentária entre necessidades básicas (50%), estilo de vida (30%) e reserva/dívidas (20%), com *Burn Rate* diário e simulador pré-gasto. |
-| **05 · Radar de Ofertas e Histórico (90d)** | Comparador de preços calibrado, monitoramento do menor preço histórico e alertas de oportunidade real. |
-| **06 · Central de Economia e Liberdade** | Consolidação da economia acumulada, projeção em "dias de liberdade" e exportação de relatórios em CSV. |
+Recurso	Link
+Repositório oficial	Acessar repositório
+Landing page / Sistema	Acessar página
+Vídeo demonstrativo	Assistir ao vídeo
+Apresentação final	Ver apresentação
+Documentação técnica	Acessar documentação
 
-#### 🛠️ Tecnologias
+📸 Registro da equipe
 
-| Camada | Tecnologias utilizadas |
-|---|---|
-| **Mobile / Frontend** | `React Native` · `Expo` · `JavaScript (ES6+)` · `StyleSheet (Dark Mode)` |
-| **API / Backend** | `Node.js` · `Express` · `Arquitetura MVC` · `REST API` · `API SGS Banco Central (CDI/IPCA)` |
-| **Banco de Dados em Nuvem** | `PostgreSQL` · `Supabase` (`JSONB` e isolamento multiusuário) |
-| **Qualidade e Gestão** | `Jest` · `Git & GitHub (Gitflow / Code Review)` · `Metodologia Ágil (Sprints / PBL)` |
+Insira aqui a fotografia ou o registro da equipe.
 
-#### 👥 Integrantes
+7.4. 🚀 Grupo 4 — Nome do Projeto
 
-| Integrante | GitHub |
-|---|---|
-| **Vitória Maria Reis Fontana** | [@vitoriamrfontana](https://github.com/vitoriamrfontana) |
-| **Arthur Vinicius de Oliveira Carvalho** | [@arthur8409](https://github.com/arthur8409) |
-| **Murillo Fernandes de Oliveira** | [@murillofnandes](https://github.com/murillofnandes) |
-| **Tiago Veras Ferreira** | [@tiagoverasf](https://github.com/tiagoverasf) |
-| **Afonso Dglan Cirqueira Rodrigues** | [@AfonsoDglan](https://github.com/AfonsoDglan) |
+Descrição do projeto
 
-#### 📦 Repositório e documentação
+Apresente o sistema, seu propósito, o público-alvo e as principais funcionalidades.
 
-| Recurso | Link |
-|---|---|
-| **Código-fonte** | [Repositório oficial](https://github.com/vitoriamrfontana/SaveYourTime) |
-| **Documentação técnica** | [README e arquitetura MVC](https://github.com/vitoriamrfontana/SaveYourTime#readme) |
-| **Landing Page do produto** | [Acessar Landing Page Oficial](https://vitoriamrfontana.github.io/SaveYourTime/) |
-| **Vídeo do Pitch Desafio Supernova** | [Assistir ao Pitch](https://youtu.be/LXorLPfFsuA) |
-| **Vídeo demonstrativo / Apresentação técnica** | [Assistir ao vídeo técnico](https://youtu.be/nVYhWOLDBvA) |
-| **Apresentação Comercial / Pitch (`.pptx`)** | [Baixar Apresentação Comercial](assets/grupo-4/apresentacoes/SaveYourTime_Apresentacao_Comercial.pptx) |
-| **Apresentação Técnica (`.pptx`)** | [Baixar Apresentação Técnica](assets/grupo-4/apresentacoes/SaveYourTime_Apresentacao_Tecnica.pptx) |
-| **APK do produto (Android)** | [Baixar SaveYourTime.apk](assets/grupo-4/apk/SaveYourTime.apk) |
+🎯 Objetivos e funcionalidades
 
-#### 📸 Registro da equipe
+Funcionalidade principal do sistema.
+Funcionalidade secundária.
+Recursos adicionais oferecidos aos usuários.
 
-*Adicione aqui a fotografia da equipe SaveYourTime.*
+💻 Tecnologias utilizadas
 
-<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
+Tecnologia 1 · Tecnologia 2 · Tecnologia 3
 
----
+👥 Integrantes
 
-<a name="grupo-5"></a>
-### 7.5. 🎼 StartUP The Instrumentalist
+Nome	GitHub
+Nome do integrante 1	@usuario
+Nome do integrante 2	@usuario
+Nome do integrante 3	@usuario
+Nome do integrante 4	@usuario
 
-<div align="center">
-  <img src="assets/grupo-5/The_Instrumentalist.png" alt="The Instrumentalist" width="200">
+📑 Links do projeto
 
-  **The Instrumentalist**
+Recurso	Link
+Repositório oficial	Acessar repositório
+Landing page / Sistema	Acessar página
+Vídeo demonstrativo	Assistir ao vídeo
+Apresentação final	Ver apresentação
+Documentação técnica	Acessar documentação
 
-  *Aprender música é aprender a dizer o que se sente.*
+📸 Registro da equipe
 
-  <img src="assets/images/medalhas/medalha-bronze.png" alt="Medalha de bronze" width="56"><br>
-  **🏆 3º lugar no Startup-SE**
-</div>
+Insira aqui a fotografia ou o registro da equipe.
 
-<p align="center">
-  <a href="https://github.com/The-Instrumentalist/The_instrumentalist"><strong>Explorar o repositório</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://the-instrumentalist.github.io/">Conhecer o site</a>
-</p>
+7.5. 🚀 Grupo 5 — Nome do Projeto
 
-#### 📝 Sobre o projeto
+Descrição do projeto
 
-O **The Instrumentalist** é uma plataforma de ensino de música, com site e aplicativo de celular. O aluno assiste às aulas, **pratica tocando no microfone** e recebe na hora um relatório do que acertou, do que errou e do que precisa melhorar.
+Apresente o sistema, seu propósito, o público-alvo e as principais funcionalidades.
 
-O progresso vira XP, nível, sequência de dias e conquistas, em um ambiente que reúne comunidade, assistente de dúvidas e área do professor. A plataforma atende iniciantes, músicos intermediários e avançados, além de professores e instituições.
+🎯 Objetivos e funcionalidades
 
-> **Nosso propósito:** democratizar o conhecimento musical, tornando a teoria e a prática acessíveis, interativas e divertidas, e valorizando a música como forma de expressão, comunicação e acolhimento.
+Funcionalidade principal do sistema.
+Funcionalidade secundária.
+Recursos adicionais oferecidos aos usuários.
 
-**Instrumentos:** violão, guitarra, piano, ukulele, violino, bateria, canto e composição.
+💻 Tecnologias utilizadas
 
-#### 🧭 Funcionalidades
+Tecnologia 1 · Tecnologia 2 · Tecnologia 3
 
-| Módulo | O que o sistema oferece |
-|---|---|
-| **01 · Prática com microfone** | Exercícios de notas e acordes (em sequência livre ou seguindo a música, com metrônomo). Ao final, o aluno recebe um relatório com acertos, tempo, avisos e uma dica. O áudio é analisado no próprio aparelho e nunca é enviado. |
-| **02 · Jornada gamificada** | XP por conteúdo concluído e por prática válida, níveis, sequência diária de estudo e conquistas. |
-| **03 · Aulas em vários formatos** | Player com suporte a vídeo e áudio enviados, YouTube, Vimeo e PDF, com trilhas de aulas, músicas e partituras para cada instrumento. |
-| **04 · IA que ajuda a aprender** | Auxilia o professor pré-identificando acordes e notas da aula e ajuda na correção dos exercícios práticos, analisando o desempenho do aluno e sugerindo melhorias. |
-| **05 · Comunidade e assistente** | Troca de experiências, comparação de progresso e assistente de dúvidas. |
-| **06 · Área do professor** | Recursos para planejar aulas e criar atividades. |
+👥 Integrantes
 
-#### 🛠️ Tecnologias
+Nome	GitHub
+Nome do integrante 1	@usuario
+Nome do integrante 2	@usuario
+Nome do integrante 3	@usuario
+Nome do integrante 4	@usuario
 
-| Camada | Tecnologias utilizadas |
-|---|---|
-| **Interface (Web / Mobile)** | `HTML` · `CSS` · `TypeScript` · `Expo SDK 57` · `Expo Router` · `React Native` |
-| **API / Backend** | `Python 3.10+` · `http.server (biblioteca padrão)` |
-| **Banco de dados** | `Supabase` · `PostgreSQL` · `pgvector` · `Row Level Security` |
-| **Pagamentos e IA** | `Mercado Pago (cartão)` · `Pix Banco do Brasil` · `NVIDIA NIM (RAG)` |
+📑 Links do projeto
 
-#### 👥 Integrantes
+Recurso	Link
+Repositório oficial	Acessar repositório
+Landing page / Sistema	Acessar página
+Vídeo demonstrativo	Assistir ao vídeo
+Apresentação final	Ver apresentação
+Documentação técnica	Acessar documentação
 
-| Integrante | GitHub |
-|---|---|
-| Anna Beatriz Moura de Oliveira |[@bibimoura](https://github.com/bibimoura)|
-| Cauê Piragé Dias de Oliveira |[@Pirangue](https://github.com/Pirangue)| 
-| João Gabriel Lustosa Novaes Gomes |[@JoaogabX123](https://github.com/JoaogabX123)|
-| Maria Luiza Pinheiro Higashi |[@Higashi-Maria](https://github.com/Higashi-Maria)|
-| Kayran Marcos Silva Galdino |[@KayranSilva](https://github.com/KayranSilva)|
+📸 Registro da equipe
 
-#### 📦 Repositório e documentação
+Insira aqui a fotografia ou o registro da equipe.
 
-| Recurso | Link |
-|---|---|
-| **Código-fonte** | [Repositório oficial](https://github.com/The-Instrumentalist/The_instrumentalist) |
-| **Landing page** | [Acesse aqui](https://the-instrumentalist.github.io/) |
-| **Apresentação técnica** | [Acesse aqui](https://canva.link/pufafwu4dvs306j) |
-| **Apresentação do Pitch** | A disponibilizar |
-| **Vídeo do Pitch** | A disponibilizar |
+7.6. 🚀 Grupo 6 — Nome do Projeto
 
-#### 📸 Registro da equipe
+Descrição do projeto
 
-*Adicione aqui a fotografia da equipe The Instrumentalist.*
+Apresente o sistema, seu propósito, o público-alvo e as principais funcionalidades.
 
-<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
+🎯 Objetivos e funcionalidades
 
----
+Funcionalidade principal do sistema.
+Funcionalidade secundária.
+Recursos adicionais oferecidos aos usuários.
 
-<a name="grupo-6"></a>
-### 7.6. ✨ StartUP Aluma
+💻 Tecnologias utilizadas
 
-<div align="center">
-  <img src="assets/grupo-6/aluma-logo.png" alt="Aluma" width="200">
+Tecnologia 1 · Tecnologia 2 · Tecnologia 3
 
-  **Aluma**
+👥 Integrantes
 
-  *A IA que ensina a pensar.*
+Nome	GitHub
+Nome do integrante 1	@usuario
+Nome do integrante 2	@usuario
+Nome do integrante 3	@usuario
+Nome do integrante 4	@usuario
 
-  <img src="assets/images/medalhas/medalha-ouro.png" alt="Medalha de ouro" width="56"><br>
-  **🏆 1º lugar no Startup-SE**
-</div>
+📑 Links do projeto
 
-<p align="center">
-  <a href="https://github.com/BECKMAN700/Aluma"><strong>Explorar o repositório</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/BECKMAN700/Aluma#como-rodar">Executar o projeto</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/BECKMAN700/Aluma/blob/develop/docs/arquitetura.md">Documentação técnica</a>
-</p>
+Recurso	Link
+Repositório oficial	Acessar repositório
+Landing page / Sistema	Acessar página
+Vídeo demonstrativo	Assistir ao vídeo
+Apresentação final	Ver apresentação
+Documentação técnica	Acessar documentação
 
-#### 📝 Sobre o projeto
+📸 Registro da equipe
 
-O **Aluma** é o sistema da escola com inteligência artificial: um tutor de IA ligado à turma real, que a escola controla e o professor acompanha. Na trilha do professor, o tutor não entrega a resposta pronta. Ele ensina o método passo a passo e guia o aluno com perguntas até ele chegar sozinho na solução.
+!Equipe do Grupo 6
 
-Para o professor, o sistema transforma as conversas em um resumo de onde a turma está travando, sem expor a conversa de cada aluno. Para a escola, é uma plataforma com a própria marca, que ela mesma administra.
+8. 🤝 Parceiros e Apoio Institucional
 
-O nome vem de *aluno* + *lumina* (luz): iluminar o caminho, não andar por ele.
+Espaço destinado à apresentação de instituições, empresas, profissionais, mentores e demais parceiros que contribuíram para a realização das atividades e o desenvolvimento dos projetos.
 
-> **Nosso propósito:** os alunos já usam IA para copiar resposta. O Aluma coloca a IA dentro da escola para eles aprenderem de verdade.
+Instituição ou parceiro	Contribuição
+Nome da instituição	Descrição do apoio prestado
+Nome do parceiro	Descrição da contribuição
+Nome do mentor	Área de orientação ou mentoria
+📸 Registros das parcerias
 
-#### 🧭 Da escola à sala de aula
+Insira aqui fotografias das atividades, reuniões ou encontros com os parceiros.
 
-| Etapa | O que o sistema oferece |
-|---|---|
-| **01 · A escola entra** | Painel da coordenação para aplicar a marca da escola (logo e cores), cadastrar turmas e professores e pré-cadastrar os alunos. |
-| **02 · O professor monta a matéria** | Criação dos tópicos da trilha e envio do conteúdo em PDF, que vira a base de estudo do tutor. |
-| **03 · O aluno entra na turma** | Acesso pelo convite da escola e uma trilha de tópicos com status de não iniciado, em andamento ou dominado. |
-| **04 · Estudar com o tutor** | Chat com IA sobre cada tópico, com envio de foto da questão e fórmulas matemáticas renderizadas. Na trilha, o tutor ensina o método e não entrega a resposta final. |
-| **05 · O professor acompanha** | Painel da turma com o resumo das dúvidas e dos pontos em que os alunos travam, sem mostrar a conversa crua. |
+9. ⭐ Registros e Fotografias
 
-#### 💡 Proposta de valor
+Galeria destinada a reunir os registros das atividades realizadas durante a disciplina, incluindo apresentações, reuniões, demonstrações dos sistemas, mentorias, eventos e momentos de integração entre os grupos.
 
-| Público | Benefícios |
-|---|---|
-| **Escola** | Uma IA sob o controle da escola, com a própria marca, no lugar de ferramentas genéricas que entregam a resposta pronta. |
-| **Professor** | Visão clara de onde a turma trava, para planejar a próxima aula sem ler conversa por conversa. |
-| **Aluno** | Um tutor disponível a qualquer hora, que explica no ritmo dele e o ajuda a aprender em vez de copiar. |
+Adicione as fotografias abaixo, utilizando os caminhos dos arquivos armazenados no repositório.
 
-#### 🛠️ Tecnologias
+10. 💬 Relatos dos Alunos
 
-| Camada | Tecnologias utilizadas |
-|---|---|
-| **Interface (Web / Mobile)** | `React Native` · `Expo SDK 57` · `Expo Router` · `TypeScript` · `KaTeX` |
-| **API Backend** | `Python` · `FastAPI` · `REST API` · `JWT` |
-| **Banco de dados e login** | `Supabase` · `PostgreSQL` |
-| **Inteligência artificial** | `Claude API (Anthropic)` · `Gemini` |
-| **Hospedagem e qualidade** | `Render` · `Netlify` · `Pytest` · `GitHub Actions` |
+Espaço destinado aos depoimentos dos estudantes sobre a experiência na disciplina Projeto de Sistemas — 2026/1, destacando os aprendizados, os desafios enfrentados, o trabalho em equipe e as contribuições da experiência para a formação acadêmica e profissional.
 
-#### 👥 Integrantes
+💬 "Insira aqui o depoimento do estudante, relatando sua experiência com o desenvolvimento do projeto, os principais desafios e os aprendizados obtidos ao longo da disciplina."
 
-| Integrante | GitHub |
-|---|---|
-| **João Pedro Beckman** | [@BECKMAN700](https://github.com/BECKMAN700) |
-| **Giordano Bruno de Moura Fragoso Santos** | [@GiordanOBru](https://github.com/GiordanOBru) |
-| **Thales Rafael** | [@thalesrafael10](https://github.com/thalesrafael10) |
-| **Flávio** | [@flaviohen16](https://github.com/flaviohen16) |
-| **Gustavo Bringel** | [@GustavoBringel](https://github.com/GustavoBringel) |
+— Nome do estudante · Grupo correspondente
 
-#### 📦 Repositório e documentação
+💬 "Insira aqui outro depoimento sobre a experiência de desenvolver uma solução, trabalhar em equipe e apresentar os resultados do projeto."
 
-| Recurso | Link |
-|---|---|
-| **Código-fonte** | [Repositório oficial](https://github.com/BECKMAN700/Aluma) |
-| **Configuração e execução local** | [Guia de instalação](https://github.com/BECKMAN700/Aluma#como-rodar) |
-| **Documentação técnica** | [Arquitetura do sistema](https://github.com/BECKMAN700/Aluma/blob/develop/docs/arquitetura.md) |
-| **Modelo de negócio** | [Business Model Canvas](https://github.com/BECKMAN700/Aluma/blob/develop/docs/business-model-canvas.md) |
-| **Vídeo do pitch Desafio Supernova** | [Assistir ao pitch](https://youtu.be/nuXZv30zPis) |
-| **Vídeo técnico** | [Assistir ao vídeo técnico](https://youtu.be/ywUazxT9tX8) |
-| **Apresentação técnica** | [Slides em PDF](https://github.com/BECKMAN700/Aluma/blob/develop/docs/slide/web/apresentacao.pdf) |
+— Nome do estudante · Grupo correspondente
 
-#### 📸 Registro da equipe
+11. 📂 Documentos Importantes
 
-*Adicione aqui a fotografia da equipe Aluma.*
+Esta seção reúne os documentos relacionados ao planejamento, à execução, à documentação e à apresentação dos projetos desenvolvidos na disciplina.
 
-<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
+Documento	Descrição	Link
+Planejamento do projeto	Documento com objetivos, etapas, cronograma e organização das atividades.	Acessar documento
+Levantamento de requisitos	Registro dos requisitos funcionais e não funcionais do sistema.	Acessar documento
+Documentação técnica	Descrição da arquitetura, tecnologias, componentes e funcionamento do sistema.	Acessar documento
+Apresentação do projeto	Material utilizado para apresentar a proposta e os resultados.	Acessar apresentação
+Pitch	Apresentação resumida da solução, de sua proposta de valor e de seu público-alvo.	Acessar pitch
+Relatório final	Documento com as atividades realizadas, os resultados e as conclusões do grupo.	Acessar relatório
+🎓 Projeto de Sistemas — 2026/1
 
----
-
-<a name="grupo-7"></a>
-### 7.7. 🏗️ StartUP Constructo
-
-<div align="center">
-  <img src="assets/grupo-7/constructo-logo.jpeg" alt="Símbolo da marca Constructo" width="150">
-
-  **Constructo**
-
-  *Construindo uma gestão mais clara.*
-</div>
-
-<p align="center">
-  <a href="https://github.com/startups-sg-org/Constructo"><strong>Explorar o repositório</strong></a>
-  &nbsp;·&nbsp;
-  <a href="assets/grupo-7/constructo-pitch-executivo.pdf">Abrir pitch executivo (PDF)</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/startups-sg-org/Constructo/blob/HEAD/README.md">Documentação do sistema</a>
-</p>
-
-#### 📝 Sobre o projeto
-
-**Construindo uma gestão mais clara.** O Constructo centraliza o acompanhamento de obras, contratos e medições em uma plataforma web e mobile. Construtoras organizam informações para apoiar decisões, enquanto clientes acompanham as atualizações e evidências publicadas sobre seus imóveis.
-
-Para as empresas, o sistema busca padronizar medições de campo, reduzir retrabalho administrativo, preservar o histórico documental e apoiar o planejamento financeiro. Compradores podem consultar as etapas e evidências que a construtora disponibilizar sobre seus imóveis.
-
-> **Nosso propósito:** tornar o acompanhamento das obras mais organizado para as construtoras e mais transparente para seus clientes.
-
-#### 🧭 Como funciona
-
-| Etapa | Descrição |
-|---|---|
-| **01 · Cadastro e contratos** | Cadastrar a obra, estruturar o cronograma físico-financeiro e relacionar contratos. |
-| **02 · Medição em campo** | Registrar o avanço da obra e evidências, como fotografias. |
-| **03 · Acompanhamento** | Consultar o progresso no painel e disponibilizar atualizações aos compradores. |
-
-O pitch apresenta exemplos visuais e dados simulados. A revisão formal e a publicação ponta a ponta das atualizações para clientes ainda fazem parte da visão do produto; nem todos os fluxos estão implementados integralmente.
-
-#### 🛠️ Tecnologias
-
-| Camada | Tecnologias utilizadas |
-|---|---|
-| **Web** | `React` · `TypeScript` · `Vite` |
-| **Mobile** | `React Native` · `Expo Router` |
-| **API Backend** | `Python` · `FastAPI` |
-| **Banco de dados** | `PostgreSQL` · `SQLAlchemy assíncrono` · `Alembic` |
-| **Workspace JavaScript** | `pnpm` · pacote compartilhado TypeScript |
-
-#### 👥 Integrantes
-| Integrante | GitHub |
-|---|---|
-| **@jcarlos721** | [@jcarlos721](https://github.com/jcarlos721) |
-| **@Samuel1-salc** | [@Samuel1-salc](https://github.com/Samuel1-salc) |
-| **@PdroRyan** | [@PdroRyan](https://github.com/PdroRyan) |
-| **@ricardolopestomaz** | [@ricardolopestomaz](https://github.com/ricardolopestomaz) |
-| **@MatheusHFreitas** | [@MatheusHFreitas](https://github.com/MatheusHFreitas) |
-| **@EduLps1** | [@EduLps1](https://github.com/EduLps1) |
-
-#### 📦 Repositório e documentação
-
-| Recurso | Link |
-|---|---|
-| **Código-fonte** | [Repositório oficial](https://github.com/startups-sg-org/Constructo) |
-| **Pitch executivo** | [Apresentação completa em PDF](assets/grupo-7/constructo-pitch-executivo.pdf) |
-| **Documentação geral** | [README do Constructo](https://github.com/startups-sg-org/Constructo/blob/HEAD/README.md) |
-
-
-#### 📸 Registro da equipe
-
-*Adicione aqui a fotografia da equipe Constructo.*
-
-<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
-
----
-<a name="secao-8"></a>
-## 8. 🧑‍⚖️ Banca avaliadora
-
-Para avaliar os projetos, a disciplina recebeu três profissionais que conhecem bem os desafios da inovação.
-
-| Avaliador | Atuação |
-|---|---|
-| **Divino Eterno Silva** | CEO da DIX Digital e especialista em negócios digitais, inteligência artificial, estratégia e escalonamento. Mestre em Tecnologia da Informação aplicada à Gestão Estratégica e com MBA em estratégias, une o conhecimento técnico à visão de mercado para criar negócios inteligentes e processos automatizados, voltados ao crescimento e à eficiência. |
-| **Edglei Rodrigues** | Analista Técnico do Sebrae Tocantins. Graduado em Design Industrial pela Universidade Federal da Paraíba e mestre em Desenvolvimento Regional pela UFT, é especialista em Inovação e Tecnologia pela Unitins, em Gestão de Pequenos Negócios pela FIA/USP e em Design Estratégico pelo Instituto Europeu de Design. Sua experiência passa pelo design de produto, gráfico e estratégico, pela gestão da inovação e pela propriedade intelectual. |
-| **João Nascimento** | Fundador e CTO da Impeto AI, empresa de software e assessoria em tecnologia para o agronegócio, e Diretor de Inovação e Tecnologia da Innovagro. Em sua empresa, pessoas e inteligência artificial trabalham juntas para reduzir prazos de meses para dias. Também se dedica a transformar processos de negócio em sistemas confiáveis, rastreáveis e duradouros. |
-
-Agradecemos aos três por dedicarem seu tempo e sua experiência a estes estudantes. Suas observações contribuem para o crescimento dos projetos.
-
-<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
-
----
-
-<a name="secao-9"></a>
-## 9. ⭐ Registros e Fotografias
-
-<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
-
----
-
-<a name="secao-10"></a>
-## 10. 💭 Relatos dos Alunos
-
-<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
-
----
-
-<a name="secao-11"></a>
-## 11. 📄 Documentos Importantes
-
-<table>
-  <tr>
-    <th align="left" width="30%">Documento</th>
-    <th align="left" width="55%">Descrição</th>
-    <th align="center" width="15%">Acesso</th>
-  </tr>
-  <tr>
-    <td valign="middle"><strong>🎙️ Roteiro de Cerimonial do Startup-SE</strong></td>
-    <td valign="middle">Roteiro com as falas de apresentação do evento, da abertura à chamada dos participantes.</td>
-    <td align="center" valign="middle">
-      <a href="docs/Roteiro Cerimonial Startup SE.pdf">
-        <img src="https://img.shields.io/badge/ABRIR-PDF-D32F2F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Abrir roteiro em PDF">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="middle"><strong>📣 Documentação de Comunicação e Divulgação</strong></td>
-    <td valign="middle">Registro do trabalho de comunicação do evento: divulgação, arte e mídias sociais.</td>
-    <td align="center" valign="middle">
-      <a href="docs/Documentação_de_Comunicação_e_Divulgação_StartupSE.pdf">
-        <img src="https://img.shields.io/badge/ABRIR-PDF-D32F2F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Abrir documentação de comunicação em PDF">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="middle"><strong>👥 Organização das Equipes</strong></td>
-    <td valign="middle">Equipes que apoiaram o evento, com frentes de trabalho, responsabilidades e reconhecimento das contribuições.</td>
-    <td align="center" valign="middle">
-      <a href="docs/Organizacao-das-Equipes-StartupSE.pdf">
-        <img src="https://img.shields.io/badge/ABRIR-PDF-D32F2F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Abrir organização das equipes em PDF">
-      </a>
-    </td>
-  </tr>
-</table>
-
-<p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
-
----
-
-<div align="center">
-
-<p align="center">
-  <img src="assets/images/rodape.svg" alt="Projeto de Sistemas — 2026/2 · UFT · Câmpus de Palmas · Bacharelado em Ciência da Computação" width="100%">
-</p>
-</div>
+Universidade Federal do Tocantins (UFT) · Câmpus de Palmas
+Bacharelado em Ciência da Computação
