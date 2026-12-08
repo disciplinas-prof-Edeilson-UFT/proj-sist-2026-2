@@ -612,9 +612,9 @@ O progresso vira XP, nível, sequência de dias e conquistas, em um ambiente que
 |---|---|
 | **Código-fonte** | [Repositório oficial](https://github.com/The-Instrumentalist/The_instrumentalist) |
 | **Landing page** | [Acesse aqui](https://the-instrumentalist.github.io/) |
-| **Apresentação técnica** | [Acesse aqui](https://canva.link/pufafwu4dvs306j) |
-| **Apresentação do Pitch** | A disponibilizar |
-| **Vídeo do Pitch** | A disponibilizar |
+| **Apresentação técnica (Vídeo)** | [Acesse aqui](https://youtu.be/TCXHuXVRUbo?si=IoRvF1mitKCTqlC6) |
+| **Apresentação técnica (Slide)** | [Acesse aqui](assets/grupo-5/Apresentação_The_Instrumentalist.pdf) |
+| **Apresentação do Pitch (Slide)** | [Acesse aqui](assets/grupo-5/The_Instrumentalist_Pitch.pdf) |
 
 #### 📸 Registro da equipe
 
