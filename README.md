@@ -249,15 +249,15 @@ Parabéns aos três grupos premiados e a todas as equipes que levaram seus proje
 </p> 
 
 <p align="center">
-  <img src="assets/images/startup-evento/professor-edeilson-1.JPG" alt="" width="300">
-  <img src="assets/images/startup-evento/apoio-sebrae.JPG" alt="" width="300">
-  <img src="assets/images/startup-evento/alunos-2.JPG" alt="" width="300">
+  <img src="assets/images/startup-evento/professor-edeilson-1.JPG" alt="" width="250">
+  <img src="assets/images/startup-evento/apoio-sebrae.JPG" alt="" width="250">
+  <img src="assets/images/startup-evento/alunos-2.JPG" alt="" width="250">
 </p> 
 
 <p align="center">
-  <img src="assets/images/startup-evento/alunos-1.JPG" alt="" width="300">
-  <img src="assets/images/startup-evento/alunos-4.JPG" alt="" width="300">
-  <img src="assets/images/startup-evento/ganhadores.JPG" alt="Foto dos Ganhadores" width="300">
+  <img src="assets/images/startup-evento/alunos-1.JPG" alt="" width="250">
+  <img src="assets/images/startup-evento/alunos-4.JPG" alt="" width="250">
+  <img src="assets/images/startup-evento/ganhadores.JPG" alt="Foto dos Ganhadores" width="250">
 </p>
 
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
@@ -913,6 +913,7 @@ Depoimentos dos estudantes sobre as experiências vivenciadas durante o **Startu
 > — **Samuel Felipe** · StartUP ReviraApp
 
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
+
 ---
 
 <a name="secao-11"></a>
