@@ -487,10 +487,10 @@ O aplicativo também reúne um mapa interativo dos pontos de coleta e um marketp
 |---|---|
 | **Código-fonte** | [Repositório oficial](https://github.com/antoniotrauthmann/revira_app_ps) |
 | **Configuração e execução local** | [Guia de instalação](https://github.com/antoniotrauthmann/revira_app_ps#como-rodar-o-projeto) |
-| **Documentação técnica** | Link a disponibilizar |
-| **Landing page** | Link a disponibilizar |
-| **Apresentação do pitch** | Material a disponibilizar |
-| **Apresentação técnica** | Material a disponibilizar |
+| **Documentação técnica** | [README e arquitetura](https://github.com/antoniotrauthmann/revira_app_ps#readme) |
+| **Landing page** | [Landing Page](https://antoniotrauthmann.github.io/landing-page-reviraapp/) |
+| **Apresentação do pitch** | [Slides canva](https://canva.link/vpddlf8ysnvo0h9) |
+| **Apresentação técnica** | [Vídeo disponível no drive](https://drive.google.com/file/d/1Z773EyC6x8a96_o1YZm3nZYEn4gL9NMJ/view?usp=drive_link) |
 
 #### 📸 Registro da equipe
 
