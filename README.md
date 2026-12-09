@@ -245,20 +245,21 @@ Parabéns aos três grupos premiados e a todas as equipes que levaram seus proje
 #### 📸 Registros
 
 <p align="center">
-  <img src="assets/images/startup-evento/turma.png" alt="" width="500">
+  <img src="assets/images/startup-evento/turma.png" alt="" width="610">
 </p> 
 
 <p align="center">
-  <img src="assets/images/startup-evento/professor-edeilson-1.JPG" alt="" width="250">
-  <img src="assets/images/startup-evento/apoio-sebrae.JPG" alt="" width="250">
-  <img src="assets/images/startup-evento/alunos-2.JPG" alt="" width="250">
+  <img src="assets/images/startup-evento/alunos-3.JPG" alt="" width="200">
+  <img src="assets/images/startup-evento/apoio-sebrae.JPG" alt="" width="200">
+  <img src="assets/images/startup-evento/alunos-2.JPG" alt="" width="200">
 </p> 
 
 <p align="center">
-  <img src="assets/images/startup-evento/alunos-1.JPG" alt="" width="250">
-  <img src="assets/images/startup-evento/alunos-4.JPG" alt="" width="250">
-  <img src="assets/images/startup-evento/ganhadores.JPG" alt="Foto dos Ganhadores" width="250">
+  <img src="assets/images/startup-evento/alunos-1.JPG" alt="" width="200">
+  <img src="assets/images/startup-evento/alunos-4.JPG" alt="" width="200">
+  <img src="assets/images/startup-evento/ganhadores.JPG" alt="Foto dos Ganhadores" width="200">
 </p>
+
 
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
