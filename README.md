@@ -28,7 +28,9 @@
 | ↳ | [Grupo 5 — The Instrumentalist 🥉](#grupo-5) |
 | ↳ | [Grupo 6 — Aluma 🥇](#grupo-6) |
 | ↳ | [Grupo 7 — Constructo](#grupo-7) |
-| 8️⃣ | [Banca avaliadora](#secao-8) |
+| 8️⃣ | [Apoio SEBRAE e Banca Avaliadora](#secao-8) |
+| ↳ | [Apoiadores do SEBRAE](#apoio-sebrae) |
+| ↳ | [Banca Avaliadora](#banca-avaliadora) |
 | 9️⃣ | [Registros e Fotografias](#secao-9) |
 | 🔟 | [Relatos dos Alunos](#secao-10) |
 | 1️⃣1️⃣ | [Documentos Importantes](#secao-11) |
@@ -76,24 +78,32 @@ Também é cofundador do Movimento Startup Tocantins, iniciativa voltada ao fort
 
 Coordena o Laboratório EPIC de Aprendizagem Colaborativa, espaço dedicado à inovação, às metodologias ativas e ao desenvolvimento de competências empreendedoras. No EPIC, lidera projetos voltados à criação de soluções tecnológicas alinhadas às demandas reais da sociedade e do setor produtivo.
 
+#### 📸 Registros
+
+<p align="center">
+  <img src="assets/images/startup-evento/professor-edeilson-1.JPG" alt="" width="400">
+  <img src="assets/images/startup-evento/professor-edeilson-2.JPG" alt="" width="400">
+</p>
+
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
 ---
 
 <a name="secao-3"></a>
 ## 3. 📰 Notícias e Reconhecimentos
+
 <table>
   <tr>
     <td width="40%" align="center">
-      <img src="assets/images/noticias/noticias-1.png" alt="Descrição da imagem" width="300">
+      <img src="assets/images/noticias/noticias-1.png" alt="Convite para o Startup-SE 2026/2" width="300">
     </td>
     <td valign="middle">
-      <h3>📣 Convite — StartupSE 2026/2</h3>
+      <h3>📣 Convite — Startup-SE 2026/2</h3>
       <p>
         <code>📅 2026/2</code> · <code>📷 Instagram</code>
       </p>
       <p>
-        O Câmpus UFT Palmas publicou nas redes sociais o convite de participação para o <strong>StartupSE 2026/2</strong>.
+        O Câmpus UFT Palmas publicou nas redes sociais o convite de participação para o <strong>Startup-SE 2026/2</strong>.
       </p>
       <a href="https://www.instagram.com/p/DgfPoZ-qLOF/?bqrl=amhlM3o4dTlqYXpo">
         <img src="https://img.shields.io/badge/VER%20NO%20INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Ver no Instagram">
@@ -129,6 +139,31 @@ Coordena o Laboratório EPIC de Aprendizagem Colaborativa, espaço dedicado à i
 <a name="secao-4"></a>
 ## 4. 🏆 Participação e Conquistas na Competição Supernova Sebrae
 
+<table>
+<tr>
+<td width="40%" align="center" valign="middle">
+
+<img src="assets/images/supernova.png" alt="Competição Sebrae Supernova" width="85%">
+
+</td>
+<td width="60%" valign="middle">
+
+### 📣 Competição Sebrae Supernova
+
+<kbd>🏆 2026/2</kbd> · <kbd>🚀 Empreendedorismo</kbd>
+
+Os projetos de startups desenvolvidos pelos estudantes participaram da **Competição Sebrae Supernova**, uma iniciativa que incentiva o empreendedorismo e a inovação.
+
+O Sebrae Supernova é um programa do Sebrae, em parceria com o Ministério da Educação (MEC), que tem como objetivo ensinar a transformar ideias acadêmicas em negócios de alto impacto.
+
+<a href="https://www.sebraesupernova.com.br/index.html" target="_blank">
+<img src="https://img.shields.io/badge/ACESSAR%20SUPER%20NOVA-005A9C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar Sebrae Supernova">
+</a>
+
+</td>
+</tr>
+</table>
+
 Os projetos de startups desenvolvidos participaram da competição Sebrae Supernova. O Sebrae Supernova é um programa do Sebrae, em parceria com o Ministério da Educação (MEC), que objetiva ensinar a transformar ideias acadêmicas em negócios de alto impacto.
 
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
@@ -142,15 +177,15 @@ Durante a disciplina, as equipes foram ao **SEBRAE Tocantins** para ensaiar o pi
 
 Esse ensaio serviu de preparação para a apresentação final no **Startup-SE** e mostrou, na prática, a parceria entre o **SEBRAE Tocantins** e a **UFT** no incentivo ao empreendedorismo acadêmico.
 
-### 📸 Registros
+#### 📸 Registros
 
 <p align="center">
-  <img src="assets/images/treinamento/treinamento-1.jpeg" alt="Foto da turma no treinamento de pitch no SEBRAE" width="600">
+  <img src="assets/images/treinamento/treinamento-1.jpeg" alt="Foto da turma no treinamento de pitch no SEBRAE" width="500">
 </p>
 
 <p align="center">
-  <img src="assets/images/treinamento/treinamento-2.jpeg" alt="Treinamento de pitch no SEBRAE - registro 2" width="400">
-  <img src="assets/images/treinamento/treinamento-3.jpeg" alt="Treinamento de pitch no SEBRAE - registro 3" width="400">
+  <img src="assets/images/treinamento/treinamento-2.jpeg" alt="Treinamento de pitch no SEBRAE - registro 2" width="300">
+  <img src="assets/images/treinamento/treinamento-3.jpeg" alt="Treinamento de pitch no SEBRAE - registro 3" width="300">
 </p>
 
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
@@ -164,14 +199,14 @@ O **Startup-SE** é o evento de apresentação final dos projetos da disciplina 
 
 O evento reúne o que foi construído durante a disciplina: a identificação de um problema real, a solução tecnológica, o modelo de negócio e a apresentação do pitch. Antes da apresentação final, as equipes passaram pelo [treinamento de pitch no SEBRAE](#secao-5) e receberam orientações para ajustar seus projetos.
 
-A [banca avaliadora](#secao-8) foi formada por três profissionais da área de inovação e tecnologia, que avaliaram as apresentações e deram retorno a cada grupo.
+A [banca avaliadora](#banca-avaliadora) foi formada por três profissionais da área de inovação e tecnologia, que avaliaram as apresentações e deram retorno a cada grupo.
 
 ### 🏆 Ganhadores
 
 <table align="center">
   <tr>
     <th align="center" width="20%">Colocação</th>
-    <th align="left">StartUP</th>
+    <th align="left">Startup</th>
   </tr>
   <tr>
     <td align="center">
@@ -207,6 +242,24 @@ A [banca avaliadora](#secao-8) foi formada por três profissionais da área de i
 
 Parabéns aos três grupos premiados e a todas as equipes que levaram seus projetos ao palco. Cada startup apresentada é resultado de um semestre de trabalho, e o conjunto delas mostra o que a parceria entre universidade e mercado pode produzir.
 
+#### 📸 Registros
+
+<p align="center">
+  <img src="assets/images/startup-evento/turma.png" alt="" width="500">
+</p> 
+
+<p align="center">
+  <img src="assets/images/startup-evento/professor-edeilson-1.JPG" alt="" width="250">
+  <img src="assets/images/startup-evento/apoio-sebrae.JPG" alt="" width="250">
+  <img src="assets/images/startup-evento/alunos-2.JPG" alt="" width="250">
+</p> 
+
+<p align="center">
+  <img src="assets/images/startup-evento/alunos-1.JPG" alt="" width="250">
+  <img src="assets/images/startup-evento/alunos-4.JPG" alt="" width="250">
+  <img src="assets/images/startup-evento/ganhadores.JPG" alt="Foto dos Ganhadores" width="250">
+</p>
+
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
 ---
@@ -239,7 +292,7 @@ Cada projeto contém uma descrição da solução, suas principais funcionalidad
   <a href="https://github.com/viniciussdudu/Ortoo-Assistencia-veicular/blob/main/Docs/Guia_Tecnico.md">Documentação técnica</a>
 </p>
 
-#### 🛞 Sobre o projeto
+#### 📝 Sobre o projeto
 
 Mech: Assistência veicular é uma plataforma de assistência veicular sob demanda que conecta, por meio da geolocalização, pessoas que enfrentam imprevistos durante seus trajetos a prestadores de serviços próximos.
 
@@ -276,7 +329,7 @@ Mech: Assistência veicular é uma plataforma de assistência veicular sob deman
 | **Thiago Soares** | [@Soares314](https://github.com/Soares314) |
 | **Samara Coelho** | [@SamaraCdS-UFT](https://github.com/SamaraCdS-UFT) |
 
-#### 📚 Conheça o sistema
+#### 📦 Repositório e documentação
 
 | Recurso | Onde acessar |
 |---|---|
@@ -284,25 +337,16 @@ Mech: Assistência veicular é uma plataforma de assistência veicular sob deman
 | **Vídeo do pitch Desafio Supernova** | [Assistir ao pitch](https://www.youtube.com/watch?v=LCB_4JCf6Do) |
 | **Landing page** | [Página do projeto](https://mechassistenciaveicular.com.br/) |
 | **Configuração e execução local** | [Guia de instalação](https://github.com/viniciussdudu/Ortoo-Assistencia-veicular/blob/main/Docs/Como_Executar.md) |
-| **Apresentação comercial** | [Ver apresentação](/assets/grupo-1/Pitch_Mech.pdf) |
+| **Apresentação comercial** | [Ver apresentação](assets/grupo-1/Pitch_Mech.pdf) |
 | **Apresentação técnica** | [Ver apresentação](https://youtu.be/mdJc_GotMmo) |
 | **APK do projeto** | [Mech: Assistência veicular](https://github.com/viniciussdudu/Ortoo-Assistencia-veicular/releases/tag/V1.0.0) |
 
-<details>
-  <summary><strong>🎬 Apresentação e demonstração</strong></summary>
-
-  Vídeo demonstrativo e apresentação do projeto: **a disponibilizar**.
-</details>
-
 #### 📸 Registro da equipe
 
-> **Espaço reservado para a foto do grupo.**
->
-> O registro da equipe Mech será adicionado aqui.
-
-<!-- Ao adicionar a foto em assets/grupo-1/, substitua o aviso acima pela imagem:
-![Equipe Mech](assets/grupo-1/equipe.jpg)
--->
+<p align="center">
+  <img src="assets/grupo-1/images/grupo-1.JPG" alt="" width="400">
+  <img src="assets/grupo-1/images/grupo-2.JPG" alt="" width="400">
+</p>  
 
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
@@ -363,7 +407,7 @@ A plataforma atende pessoas em obras ou reformas, profissionais e empresas da co
 
 #### 📦 Repositório e documentação
 
-| Recurso | Link |
+| Recurso | Onde acessar |
 |---|---|
 | **Código-fonte** | [Repositório oficial](https://github.com/joseguifs/obraCircular) |
 | **Configuração e execução** | [Guia de instalação](https://github.com/joseguifs/obraCircular#primeira-configuração) |
@@ -373,7 +417,10 @@ A plataforma atende pessoas em obras ou reformas, profissionais e empresas da co
 
 #### 📸 Registro da equipe
 
-*Adicione aqui a fotografia da equipe Obra Circular.*
+<p align="center">
+  <img src="assets/grupo-2/images/grupo-1.JPG" alt="" width="400">
+  <img src="assets/grupo-2/images/grupo-2.JPG" alt="" width="400">
+</p>  
 
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
@@ -414,20 +461,6 @@ O aplicativo também reúne um mapa interativo dos pontos de coleta e um marketp
 | **04 · Acompanhar e resgatar** | Monitoramento de pontos, cupons e valores recebidos, com troca dos pontos por cupons de desconto ou dinheiro. |
 | **05 · Negociar materiais** | Marketplace para anunciar, comprar e vender lotes de recicláveis, com chat entre usuários, favoritos e avaliação de vendedores. |
 
-#### 🎯 Público-alvo
-
-O ReviraApp atende pessoas de todas as idades, com foco em jovens e adultos de 18 a 59 anos que valorizam práticas sustentáveis e desejam reduzir o volume de resíduos descartados que poderiam retornar à cadeia produtiva. A iniciativa busca estimular uma sociedade mais comprometida com o meio ambiente.
-
-#### 💡 Proposta de valor
-
-| Público | Benefícios |
-|---|---|
-| **Cidadãos e consumidores** | Transformação dos recicláveis do dia a dia em benefícios financeiros diretos, como saldo em dinheiro ou cupons de desconto, com praticidade para localizar pontos de coleta no mapa ou negociar lotes acumulados pelo aplicativo. |
-| **Pequenos comércios e empresas** | Redução de custos com o descarte de resíduos, como papelão, plástico e metais, e monetização de estoques parados por meio da venda direta no marketplace, além da possibilidade de atrair novos clientes oferecendo cupons de desconto na plataforma. |
-| **Catadores, cooperativas e indústrias recicladoras** | Acesso constante, previsível e rastreável a matéria-prima já triada, tanto pela negociação direta no aplicativo quanto pela coleta consolidada e compactada nas máquinas, reduzindo a ociosidade operacional e ampliando a margem de lucro. |
-
-**Possíveis parceiros:** cooperativas de reciclagem e associações de catadores; indústrias recicladoras e sucateiros; supermercados, shoppings e redes varejistas; prefeituras e secretarias municipais de meio ambiente; ONGs ambientais e instituições de ensino, como a UFT.
-
 #### 🛠️ Tecnologias
 
 | Camada | Tecnologias utilizadas |
@@ -449,7 +482,7 @@ O ReviraApp atende pessoas de todas as idades, com foco em jovens e adultos de 1
 
 #### 📦 Repositório e documentação
 
-| Recurso | Link |
+| Recurso | Onde acessar |
 |---|---|
 | **Código-fonte** | [Repositório oficial](https://github.com/antoniotrauthmann/revira_app_ps) |
 | **Configuração e execução local** | [Guia de instalação](https://github.com/antoniotrauthmann/revira_app_ps#como-rodar-o-projeto) |
@@ -460,7 +493,10 @@ O ReviraApp atende pessoas de todas as idades, com foco em jovens e adultos de 1
 
 #### 📸 Registro da equipe
 
-*Adicione aqui a fotografia da equipe ReviraApp.*
+<p align="center">
+  <img src="assets/grupo-3/images/grupo-1.JPG" alt="" width="400">
+  <img src="assets/grupo-3/images/grupo-2.JPG" alt="" width="400">
+</p>  
 
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
@@ -495,9 +531,9 @@ A plataforma atua na prevenção de compras por impulso, no combate ao desperdí
 
 > **Nosso propósito:** transformar preços em tempo de vida e ajudar pessoas a conquistarem liberdade financeira por meio do consumo consciente.
 
-#### 🧭 Funcionalidades
+#### 🧭 Do preço ao valor do seu tempo
 
-| Módulo | O que o sistema oferece |
+| Etapa | O que o sistema oferece |
 |---|---|
 | **01 · Conversor de Horas de Suor** | Converte o valor de produtos em horas úteis de trabalho e calcula o *Financial Health Score* do usuário. |
 | **02 · Quarentena e Cooldown (48h a 30d)** | Período de reflexão para desejos imediatos, com motor preditivo de risco de impulso, quiz reflexivo e Modo Pânico antirrecaída. |
@@ -527,7 +563,7 @@ A plataforma atua na prevenção de compras por impulso, no combate ao desperdí
 
 #### 📦 Repositório e documentação
 
-| Recurso | Link |
+| Recurso | Onde acessar |
 |---|---|
 | **Código-fonte** | [Repositório oficial](https://github.com/vitoriamrfontana/SaveYourTime) |
 | **Documentação técnica** | [README e arquitetura MVC](https://github.com/vitoriamrfontana/SaveYourTime#readme) |
@@ -540,7 +576,10 @@ A plataforma atua na prevenção de compras por impulso, no combate ao desperdí
 
 #### 📸 Registro da equipe
 
-*Adicione aqui a fotografia da equipe SaveYourTime.*
+<p align="center">
+  <img src="assets/grupo-4/images/grupo-1.JPG" alt="" width="400">
+  <img src="assets/grupo-4/images/grupo-2.JPG" alt="" width="400">
+</p>  
 
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
@@ -576,9 +615,9 @@ O progresso vira XP, nível, sequência de dias e conquistas, em um ambiente que
 
 **Instrumentos:** violão, guitarra, piano, ukulele, violino, bateria, canto e composição.
 
-#### 🧭 Funcionalidades
+#### 🧭 Da primeira nota à evolução musical
 
-| Módulo | O que o sistema oferece |
+| Etapa | O que o sistema oferece |
 |---|---|
 | **01 · Prática com microfone** | Exercícios de notas e acordes (em sequência livre ou seguindo a música, com metrônomo). Ao final, o aluno recebe um relatório com acertos, tempo, avisos e uma dica. O áudio é analisado no próprio aparelho e nunca é enviado. |
 | **02 · Jornada gamificada** | XP por conteúdo concluído e por prática válida, níveis, sequência diária de estudo e conquistas. |
@@ -600,15 +639,15 @@ O progresso vira XP, nível, sequência de dias e conquistas, em um ambiente que
 
 | Integrante | GitHub |
 |---|---|
-| Anna Beatriz Moura de Oliveira |[@bibimoura](https://github.com/bibimoura)|
-| Cauê Piragé Dias de Oliveira |[@Pirangue](https://github.com/Pirangue)| 
-| João Gabriel Lustosa Novaes Gomes |[@JoaogabX123](https://github.com/JoaogabX123)|
-| Maria Luiza Pinheiro Higashi |[@Higashi-Maria](https://github.com/Higashi-Maria)|
-| Kayran Marcos Silva Galdino |[@KayranSilva](https://github.com/KayranSilva)|
+| **Anna Beatriz Moura de Oliveira** | [@bibimoura](https://github.com/bibimoura) |
+| **Cauê Piragé Dias de Oliveira** | [@Pirangue](https://github.com/Pirangue) |
+| **João Gabriel Lustosa Novaes Gomes** | [@JoaogabX123](https://github.com/JoaogabX123) |
+| **Maria Luiza Pinheiro Higashi** | [@Higashi-Maria](https://github.com/Higashi-Maria) |
+| **Kayran Marcos Silva Galdino** | [@KayranSilva](https://github.com/KayranSilva) |
 
 #### 📦 Repositório e documentação
 
-| Recurso | Link |
+| Recurso | Onde acessar |
 |---|---|
 | **Código-fonte** | [Repositório oficial](https://github.com/The-Instrumentalist/The_instrumentalist) |
 | **Landing page** | [Acesse aqui](https://the-instrumentalist.github.io/) |
@@ -618,7 +657,10 @@ O progresso vira XP, nível, sequência de dias e conquistas, em um ambiente que
 
 #### 📸 Registro da equipe
 
-*Adicione aqui a fotografia da equipe The Instrumentalist.*
+<p align="center">
+  <img src="assets/grupo-5/images/grupo-1.JPG" alt="" width="400">
+  <img src="assets/grupo-5/images/grupo-2.JPG" alt="" width="400">
+</p>  
 
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
@@ -666,13 +708,6 @@ O nome vem de *aluno* + *lumina* (luz): iluminar o caminho, não andar por ele.
 | **04 · Estudar com o tutor** | Chat com IA sobre cada tópico, com envio de foto da questão e fórmulas matemáticas renderizadas. Na trilha, o tutor ensina o método e não entrega a resposta final. |
 | **05 · O professor acompanha** | Painel da turma com o resumo das dúvidas e dos pontos em que os alunos travam, sem mostrar a conversa crua. |
 
-#### 💡 Proposta de valor
-
-| Público | Benefícios |
-|---|---|
-| **Escola** | Uma IA sob o controle da escola, com a própria marca, no lugar de ferramentas genéricas que entregam a resposta pronta. |
-| **Professor** | Visão clara de onde a turma trava, para planejar a próxima aula sem ler conversa por conversa. |
-| **Aluno** | Um tutor disponível a qualquer hora, que explica no ritmo dele e o ajuda a aprender em vez de copiar. |
 
 #### 🛠️ Tecnologias
 
@@ -696,7 +731,7 @@ O nome vem de *aluno* + *lumina* (luz): iluminar o caminho, não andar por ele.
 
 #### 📦 Repositório e documentação
 
-| Recurso | Link |
+| Recurso | Onde acessar |
 |---|---|
 | **Código-fonte** | [Repositório oficial](https://github.com/BECKMAN700/Aluma) |
 | **Configuração e execução local** | [Guia de instalação](https://github.com/BECKMAN700/Aluma#como-rodar) |
@@ -708,7 +743,10 @@ O nome vem de *aluno* + *lumina* (luz): iluminar o caminho, não andar por ele.
 
 #### 📸 Registro da equipe
 
-*Adicione aqui a fotografia da equipe Aluma.*
+<p align="center">
+  <img src="assets/grupo-6/images/grupo-1.JPG" alt="" width="400">
+  <img src="assets/grupo-6/images/grupo-2.JPG" alt="" width="400">
+</p>  
 
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
@@ -741,15 +779,12 @@ Para as empresas, o sistema busca padronizar medições de campo, reduzir retrab
 
 > **Nosso propósito:** tornar o acompanhamento das obras mais organizado para as construtoras e mais transparente para seus clientes.
 
-#### 🧭 Como funciona
-
-| Etapa | Descrição |
+#### 🧭 Da planta à entrega do imóvel
+| Etapa | O que o sistema oferece |
 |---|---|
 | **01 · Cadastro e contratos** | Cadastrar a obra, estruturar o cronograma físico-financeiro e relacionar contratos. |
 | **02 · Medição em campo** | Registrar o avanço da obra e evidências, como fotografias. |
 | **03 · Acompanhamento** | Consultar o progresso no painel e disponibilizar atualizações aos compradores. |
-
-O pitch apresenta exemplos visuais e dados simulados. A revisão formal e a publicação ponta a ponta das atualizações para clientes ainda fazem parte da visão do produto; nem todos os fluxos estão implementados integralmente.
 
 #### 🛠️ Tecnologias
 
@@ -762,6 +797,7 @@ O pitch apresenta exemplos visuais e dados simulados. A revisão formal e a publ
 | **Workspace JavaScript** | `pnpm` · pacote compartilhado TypeScript |
 
 #### 👥 Integrantes
+
 | Integrante | GitHub |
 |---|---|
 | **@jcarlos721** | [@jcarlos721](https://github.com/jcarlos721) |
@@ -773,32 +809,58 @@ O pitch apresenta exemplos visuais e dados simulados. A revisão formal e a publ
 
 #### 📦 Repositório e documentação
 
-| Recurso | Link |
+| Recurso | Onde acessar |
 |---|---|
 | **Código-fonte** | [Repositório oficial](https://github.com/startups-sg-org/Constructo) |
 | **Pitch executivo** | [Apresentação completa em PDF](assets/grupo-7/constructo-pitch-executivo.pdf) |
 | **Documentação geral** | [README do Constructo](https://github.com/startups-sg-org/Constructo/blob/HEAD/README.md) |
 
-
 #### 📸 Registro da equipe
 
-*Adicione aqui a fotografia da equipe Constructo.*
+<p align="center">
+  <img src="assets/grupo-7/images/grupo-1.JPG" alt="" width="400">
+  <img src="assets/grupo-7/images/grupo-2.JPG" alt="" width="400">
+</p>  
 
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
 ---
+
 <a name="secao-8"></a>
-## 8. 🧑‍⚖️ Banca avaliadora
+## 8. 🤝 Apoio SEBRAE e Banca Avaliadora
 
-Para avaliar os projetos, a disciplina recebeu três profissionais que conhecem bem os desafios da inovação.
+A realização do **Startup-SE** contou com o apoio de profissionais do **SEBRAE Tocantins**, parceiros da UFT ao longo da jornada, e com a participação de especialistas convidados para avaliar os projetos apresentados pelas equipes.
 
-| Avaliador | Atuação |
+<a name="apoio-sebrae"></a>
+### 8.1. Apoio SEBRAE
+
+O Startup-SE foi possível graças ao apoio do **SEBRAE Tocantins**, parceiro da UFT durante o desenvolvimento das atividades, contribuindo com orientações, acompanhamento e incentivo ao empreendedorismo e à inovação.
+
+| Nome | Atuação |
 |---|---|
-| **Divino Eterno Silva** | CEO da DIX Digital e especialista em negócios digitais, inteligência artificial, estratégia e escalonamento. Mestre em Tecnologia da Informação aplicada à Gestão Estratégica e com MBA em estratégias, une o conhecimento técnico à visão de mercado para criar negócios inteligentes e processos automatizados, voltados ao crescimento e à eficiência. |
-| **Edglei Rodrigues** | Analista Técnico do Sebrae Tocantins. Graduado em Design Industrial pela Universidade Federal da Paraíba e mestre em Desenvolvimento Regional pela UFT, é especialista em Inovação e Tecnologia pela Unitins, em Gestão de Pequenos Negócios pela FIA/USP e em Design Estratégico pelo Instituto Europeu de Design. Sua experiência passa pelo design de produto, gráfico e estratégico, pela gestão da inovação e pela propriedade intelectual. |
-| **João Nascimento** | Fundador e CTO da Impeto AI, empresa de software e assessoria em tecnologia para o agronegócio, e Diretor de Inovação e Tecnologia da Innovagro. Em sua empresa, pessoas e inteligência artificial trabalham juntas para reduzir prazos de meses para dias. Também se dedica a transformar processos de negócio em sistemas confiáveis, rastreáveis e duradouros. |
+| **Antônia Gelma Pereira da Silva Carvalho** | Analista Técnico — Gestora dos Programas Educação Empreendedora e Inovação da Regional Metropolitana (Sebrae/TO) |
+| **Adelice Thomaz Soares Novak** | Coordenadora Estadual do Programa de Inovação do Sebrae Tocantins |
+| **Hildebrando Silva dos Reis** | Agente Local de Inovação — ELI/Palmas (SEBRAE Tocantins) |
+| **Augusto César Rodrigues Santos** | Apoio Sebrae/Estagiário |
 
-Agradecemos aos três por dedicarem seu tempo e sua experiência a estes estudantes. Suas observações contribuem para o crescimento dos projetos.
+<a name="banca-avaliadora"></a>
+### 8.2. Banca Avaliadora
+
+A avaliação dos projetos apresentados no Startup-SE contou com três profissionais convidados, com experiência nas áreas de tecnologia, inovação, empreendedorismo e negócios.
+
+| Nome | Atuação | Função |
+|---|---|---|
+| **Divino Eterno Silva** | CEO da DIX Digital; especialista em negócios digitais, inteligência artificial, estratégia e escalonamento. | Avaliador |
+| **Edglei Rodrigues** | Analista Técnico do Sebrae Tocantins; especialista em inovação, design estratégico e propriedade intelectual. | Avaliador |
+| **João Nascimento** | Fundador e CTO da Impeto AI; Diretor de Inovação e Tecnologia da Innovagro. | Avaliador |
+
+Agradecemos aos profissionais do **SEBRAE Tocantins** pelo apoio, acompanhamento e contribuição ao longo da jornada, bem como aos integrantes da banca avaliadora pela disponibilidade e pelas considerações apresentadas. Suas experiências e orientações contribuíram para o desenvolvimento e o aprimoramento dos projetos.
+
+### 📸 Registros
+
+<p align="center">
+  <img src="assets/images/startup-evento/banca-avaliadora.JPG" alt="Equipe do Sebrae" width="600">
+</p>  
 
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
@@ -807,12 +869,48 @@ Agradecemos aos três por dedicarem seu tempo e sua experiência a estes estudan
 <a name="secao-9"></a>
 ## 9. ⭐ Registros e Fotografias
 
+Confira os registros fotográficos dos principais momentos e atividades desenvolvidas ao longo do projeto.
+| Registros fotográficos | Acesso |
+|:---|:---:|
+| Registros fotográficos dos momentos vivenciados durante o evento Startup-SE, reunindo imagens da participação da equipe, das atividades realizadas, das apresentações e das experiências compartilhadas ao longo do evento. | [📷 Visualizar álbum](https://drive.google.com/drive/folders/1pBUdJXdzAFtxXE0ZuAPFZd7zd0qeEDJX?usp=drive_link)|
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
 ---
 
 <a name="secao-10"></a>
 ## 10. 💭 Relatos dos Alunos
+
+Depoimentos dos estudantes sobre as experiências vivenciadas durante o **Startup Day**, compartilhando suas percepções sobre os projetos, as apresentações e o aprendizado ao longo da disciplina de **Projeto de Sistemas 2026/2**.
+
+> 💬 *"Foi um projeto muito legal de participar, já que a gente está desde o início do semestre organizando e projetando esses projetos, no caso, de uma startup, e construindo uma ideia de futuro para os nossos negócios. Então é um projeto muito legal. O meu projeto é o Mech, que é uma assistência veicular.*
+>
+> *Estar na plateia vendo todos os projetos é uma situação gratificante, porque a gente acompanha tudo desde o início, e ver o que se concretizou foi algo muito legal."*
+>
+> — **Arthur Bispo** · StartUP Mech: Assistência Veicular
+
+<br>
+
+> 💬 *"A gente apresentou o The Instrumentalist, a plataforma que ensina a usar a música como forma de expressão. Quando a gente sobe, sempre sente aquela ansiedade, aquela pressão de estar se apresentando. Mas, mesmo assim, foi uma experiência bem interessante: conhecer pessoas, mostrar a nossa ideia e mostrar de verdade que a gente acredita nela, e quem sabe até atrair um investimento. Foi uma sensação muito boa.*
+>
+> *Iria de novo, com certeza, com outras ideias e em outros momentos. Tem uma margem enorme de ideias para serem exploradas."*
+>
+> — **Kayran Marcos** · StartUP The Instrumentalist
+
+<br>
+
+> 💬 *"Apresentamos o ReviraApp, projeto que incentiva a reciclagem. O que eu senti foi uma mistura de medo com ansiedade, mas acho que é normal quando se apresenta em um evento. Foi legal ver a interpretação dos jurados e dos outros envolvidos sobre o nosso projeto, é de fato um diferencial no processo de aprendizagem.*
+>
+> *Sim, acho que quanto mais nos esforçamos nesse tipo de projeto, cada vez mais os projetos seguintes saem polidos."*
+>
+> — **Gabriel Henrique** · StartUP ReviraApp
+
+<br>
+
+> 💬 *"Achei uma iniciativa muito legal e importante pois nós leva a pensar mais longe e também a exercitar melhor nossos conhecimentos e no melhor lugar que séria um palco, apresentando nossas ideias além de que foi muito reconfortante ver nosso trabalho do semestre ganhando vida e sendo apresentado de forma prática.*
+>
+> *Foi um dia muito incrível onde foram apresentadas muitas ideias criativas e inovadoras, consegui adquirir muitos conhecimentos e a cada apresentação eu só conseguia ficar ansioso para a próxima, foi um verdadeiro show."*
+>
+> — **Samuel Felipe** · StartUP ReviraApp
 
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
@@ -865,4 +963,5 @@ Agradecemos aos três por dedicarem seu tempo e sua experiência a estes estudan
 <p align="center">
   <img src="assets/images/rodape.svg" alt="Projeto de Sistemas — 2026/2 · UFT · Câmpus de Palmas · Bacharelado em Ciência da Computação" width="100%">
 </p>
+
 </div>
