@@ -300,7 +300,7 @@ Cada projeto contém uma descrição da solução, suas principais funcionalidad
 ### 7.1. ♻️ StartUP Mech: Assistência veicular
 
 <div align="center">
-  <img src="assets/grupo-1/Logo-Mech-old.jpeg" alt="Mech: Assistência veicular" width="400">
+  <img src="assets/grupo-1/Logo-Mech-old.jpeg" alt="Mech: Assistência veicular" width="300">
 
   **Mech: Assistência veicular**
 </div>
