@@ -132,6 +132,26 @@ Coordena o Laboratório EPIC de Aprendizagem Colaborativa, espaço dedicado à i
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td width="40%" align="center">
+      <img src="assets/images/noticias/noticias-3.png" alt="Relato dos alunos sobre a vivência no Startup-SE" width="300">
+    </td>
+    <td valign="middle">
+      <h3>🎙️ Quem viveu o Startup-SE conta como foi!</h3>
+      <p>
+        <code>📅 2026</code> · <code>📷 Instagram</code> · <code>🎬 Reel</code>
+      </p>
+      <p>
+        Mais do que desenvolver um sistema, a apresentação final foi sobre transformar ideias em soluções reais, testar limites e apresentar projetos na prática diante da banca avaliadora. O reel reúne o relato de quem participou dessa jornada na disciplina de <strong>Projeto de Sistemas</strong>.
+      </p>
+      <a href="https://www.instagram.com/reel/DgxKpK_qC6I/?fqnt=MWkzeWNhdWJmM2EzYQ==">
+        <img src="https://img.shields.io/badge/VER%20NO%20INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Ver no Instagram">
+      </a>
+    </td>
+  </tr>
+</table>
+
 <p align="right">(<a href="#readme-top">voltar ao topo</a>)</p>
 
 ---

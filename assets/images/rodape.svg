@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="170" viewBox="0 0 900 170">
   <rect width="900" height="170" rx="14" fill="#1B3A5B"/>
-  <text x="450" y="58" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">🎓 Projeto de Sistemas — 2026/2</text>
+  <text x="450" y="58" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">Projeto de Sistemas — 2026/2</text>
   <text x="450" y="98" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Universidade Federal do Tocantins (UFT) · Câmpus de Palmas</text>
   <text x="450" y="132" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#CFE3F5">Bacharelado em Ciência da Computação</text>
 </svg>
